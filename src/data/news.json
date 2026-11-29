@@ -1,8 +1,260 @@
 {
  "schema_version": 1,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "Xt4UsdRsBim3SqWw",
+   "headline": "Bengals vs. Saints News and Pregame Discussion",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-saints-news-pregame-111000629.html",
+   "timestamp": "2026-11-29T11:10:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN",
+    "NO"
+   ]
+  },
+  {
+   "id": "KKu36rTMwnXdroPg",
+   "headline": "Why isn't Brock Purdy playing today? Injury update on 49ers QB",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/why-isnt-brock-purdy-playing-110723816.html",
+   "timestamp": "2026-11-29T11:07:23.000Z",
+   "category": "injury",
+   "player_ids": [
+    "brock-purdy"
+   ],
+   "team_abbrs": [
+    "SF"
+   ]
+  },
+  {
+   "id": "sH3LGAVlUwj-_mTy",
+   "headline": "What NFL game is on TV in your area today? Week 12 coverage map",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-game-tv-area-today-110521120.html",
+   "timestamp": "2026-11-29T11:05:21.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "3c_wLCkJe-Y_tZD0",
+   "headline": "What NFL games are on today? Week 12 TV channels, Sunday schedule, results",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-12-110514422.html",
+   "timestamp": "2026-11-29T11:05:14.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "5yrHMQ6jpNYbXOux",
+   "headline": "Is Brock Bowers playing tonight? Injury update for Raiders TE",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-playing-tonight-injury-045420645.html",
+   "timestamp": "2026-11-29T11:04:46.000Z",
+   "category": "injury",
+   "player_ids": [
+    "brock-bowers"
+   ],
+   "team_abbrs": [
+    "LV"
+   ]
+  },
+  {
+   "id": "jUmYHbftS3zPSCW_",
+   "headline": "Broncos face a defining stretch after getting humbled by the Steelers",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-face-defining-stretch-getting-110000614.html",
+   "timestamp": "2026-11-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DEN",
+    "PIT"
+   ]
+  },
+  {
+   "id": "GMWFM9x5N59Z0Xq6",
+   "headline": "Las Vegas Raiders vs. Cleveland Browns: How to watch, TV schedule, history, betting odds and more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/las-vegas-raiders-vs-cleveland-110000927.html",
+   "timestamp": "2026-11-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "LV"
+   ]
+  },
+  {
+   "id": "ACJ984Zfm8gobiDc",
+   "headline": "Patriots fans see youth development, not playoff push, as top priority the rest of the season",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-fans-see-youth-development-103000076.html",
+   "timestamp": "2026-11-29T10:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "sMcdCqdsBtvKl-pN",
+   "headline": "Prisco's Week 12 NFL picks: Browns over Raiders on 'SNF,' Vikings roll",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-12-nfl-picks-odds-expert-picks/",
+   "timestamp": "2026-11-29T10:00:40.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "WY6tlECkeiUL1vkx",
+   "headline": "Three years in, the NFL’s hip-drop tackle ban is finally working—just not on Sundays",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/three-years-nfl-hip-drop-100000653.html",
+   "timestamp": "2026-11-29T10:00:00.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "tqEyctUmi-2SFAmv",
+   "headline": "Jets, Aaron Glenn have chance to end some frustrating milestones",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jets-aaron-glenn-chance-end-075244041.html",
+   "timestamp": "2026-11-29T07:52:44.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYJ"
+   ]
+  },
+  {
+   "id": "xmbPcJ9qPLGcHb6h",
+   "headline": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/mason-taylor-revenge-torching-dolphins-055853741.html",
+   "timestamp": "2026-11-29T05:58:53.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIA",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "z1VCGuaXx6U9j_my",
+   "headline": "Giants gearing up to face underwhelming Anthony Richardson in Colts matchup",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-gearing-face-underwhelming-anthony-054949921.html",
+   "timestamp": "2026-11-29T05:49:49.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "IND",
+    "NYG"
+   ]
+  },
+  {
+   "id": "mFN-gO72u4gu-T7X",
+   "headline": "Falcons Waive QB Tua Tagovailoa",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa",
+   "timestamp": "2026-11-29T05:38:20.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "ATL"
+   ]
+  },
+  {
+   "id": "m8wfrEFtfSu9fQDy",
+   "headline": "NFL predictions: Patriots vs. Chargers in Week 12",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/nfl-predictions-patriots-vs-chargers-051654243.html",
+   "timestamp": "2026-11-29T05:16:54.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAC",
+    "NE"
+   ]
+  },
+  {
+   "id": "6SrVfx_04YgpR0_L",
+   "headline": "Falcons Among Daniel Jones’ Potential Landing Spots?",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/falcons-among-daniel-jones-potential-landing-spots",
+   "timestamp": "2026-11-29T04:00:30.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "daniel-jones"
+   ],
+   "team_abbrs": [
+    "ATL"
+   ]
+  },
+  {
+   "id": "JjyRCpnklEZksgoL",
+   "headline": "NFL Mailbag: Steelers, McCarthy, HCs, Patriots, QBs, No. 1 Seeds",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/nfl-mailbag-steelers-mccarthy-hcs-patriots-qbs-no-1-seeds",
+   "timestamp": "2026-11-29T03:44:12.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NE",
+    "PIT"
+   ]
+  },
+  {
+   "id": "96RXYRV6UKbkdXvH",
+   "headline": "New York Jets activate run stuffing defensive lineman ahead of Miami Dolphins game",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/york-jets-activate-run-stuffing-033225103.html",
+   "timestamp": "2026-11-29T03:32:25.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIA",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "w6SXSmfvyAGKw1B4",
+   "headline": "Patriots Place WR A.J. Brown On IR, Activate G Alijah Vera-Tucker",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/patriots-place-wr-a-j-brown-on-ir-activate-g-alijah-vera-tucker",
+   "timestamp": "2026-11-29T03:30:56.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "d4pnL2q4HgfFXbsU",
+   "headline": "Unclear When WR Brandon Aiyuk Will Make Commanders Debut",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/unclear-when-wr-brandon-aiyuk-will-make-commanders-debut",
+   "timestamp": "2026-11-29T03:24:52.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "WAS"
+   ]
+  },
+  {
+   "id": "4sgkOqYs3qwMWVeI",
+   "headline": "Texans T Blake Fisher Inactive For Week 12",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/11/texans-t-blake-fisher-inactive-for-week-12",
+   "timestamp": "2026-11-29T02:32:52.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU"
+   ]
+  },
+  {
+   "id": "1GZvXzvCP3Kg89Vm",
+   "headline": "Aaron Rodgers comments sparked game-changing Steelers meeting that ‘humbled’ Mike McCarthy",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-comments-sparked-game-023249863.html",
+   "timestamp": "2026-11-29T02:32:49.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PIT"
+   ]
+  },
   {
    "id": "1y4HPYKN-Mb-SM9m",
    "headline": "Giants still have everything in front of them after years of 10-game juncture being low point",
@@ -34,20 +286,6 @@
    "category": "injury",
    "team_abbrs": [
     "NE"
-   ]
-  },
-  {
-   "id": "6SrVfx_04YgpR0_L",
-   "headline": "Falcons Among Daniel Jones’ Potential Landing Spots?",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/falcons-among-daniel-jones-potential-landing-spots",
-   "timestamp": "2026-11-29T01:00:30.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ],
-   "team_abbrs": [
-    "ATL"
    ]
   },
   {
@@ -430,17 +668,6 @@
    ]
   },
   {
-   "id": "w6SXSmfvyAGKw1B4",
-   "headline": "Patriots Place WR A.J. Brown On IR, Activate G Alijah Vera-Tucker",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/patriots-place-wr-a-j-brown-on-ir-activate-g-alijah-vera-tucker",
-   "timestamp": "2026-11-28T21:08:56.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
    "id": "SneR83gtlaknhogo",
    "headline": "The Good, The Bad, and The Ugly: Boston College Eagles 2026 Edition",
    "source": "Yahoo Sports",
@@ -784,17 +1011,6 @@
    ]
   },
   {
-   "id": "mFN-gO72u4gu-T7X",
-   "headline": "Falcons Waive QB Tua Tagovailoa",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa",
-   "timestamp": "2026-11-28T18:38:20.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "ATL"
-   ]
-  },
-  {
    "id": "tUM8T-PLRx3uyXQS",
    "headline": "Tua Tagovailoa released by Falcons after 12 weeks, 1 appearance",
    "source": "Yahoo Sports",
@@ -1097,18 +1313,6 @@
    ],
    "team_abbrs": [
     "DAL"
-   ]
-  },
-  {
-   "id": "JjyRCpnklEZksgoL",
-   "headline": "NFL Mailbag: Steelers, McCarthy, HCs, Patriots, QBs, No. 1 Seeds",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/nfl-mailbag-steelers-mccarthy-hcs-patriots-qbs-no-1-seeds",
-   "timestamp": "2026-11-28T13:00:12.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NE",
-    "PIT"
    ]
   },
   {
@@ -1536,205 +1740,6 @@
    "category": "breaking",
    "team_abbrs": [
     "NE"
-   ]
-  },
-  {
-   "id": "gd4YCzzvrOwmoXJG",
-   "headline": "NFL Week 12 injury report: Brock Purdy, Justin Herbert out as QB health dwindles across league",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/",
-   "timestamp": "2026-11-28T02:36:32.000Z",
-   "category": "injury",
-   "player_ids": [
-    "justin-herbert",
-    "brock-purdy"
-   ]
-  },
-  {
-   "id": "4mARlxdlHvyfGHNC",
-   "headline": "Raiders vs. Browns Week 12 picks: Cleveland’s chances still being viewed as a toss-up",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/raiders-vs-browns-week-12-023505046.html",
-   "timestamp": "2026-11-28T02:35:05.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE",
-    "LV"
-   ]
-  },
-  {
-   "id": "AiV2Wg9b-a8PmUWc",
-   "headline": "NFL Practice Squad Updates: 11/27/26",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/nfl-practice-squad-updates-11-27-26",
-   "timestamp": "2026-11-28T02:20:50.000Z",
-   "category": "practice"
-  },
-  {
-   "id": "OkacElKo2-eqhs3v",
-   "headline": "Brock Purdy ruled out vs. Seahawks. Can Mac Jones carry 49ers offense?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-ruled-vs-seahawks-015045378.html",
-   "timestamp": "2026-11-28T01:50:45.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "brock-purdy"
-   ],
-   "team_abbrs": [
-    "SEA",
-    "SF"
-   ]
-  },
-  {
-   "id": "RRNf6Fgdh3LVRX98",
-   "headline": "Minor NFL Transactions: 11/27/26",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-27-26",
-   "timestamp": "2026-11-28T01:50:02.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "o9MoeLAjlrEvklGs",
-   "headline": "Steelers players express support for Mike McCarthy after winning first game since Aaron Rodgers divorce",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/steelers-players-express-support-for-mike-mccarthy-after-winning-first-game-since-aaron-rodgers-divorce-014433345.html",
-   "timestamp": "2026-11-28T01:44:33.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "gHts2nmlBiskwlyT",
-   "headline": "Steelers credit T.J. Watt, Cam Heyward for leadership amidst adverse week",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-credit-t-j-watt-012701174.html",
-   "timestamp": "2026-11-28T01:27:01.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "syZBGZEg4cyyta_l",
-   "headline": "Rams snag 49ers tight end from practice squad amid injury crisis",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-snag-49ers-tight-end-012547454.html",
-   "timestamp": "2026-11-28T01:25:47.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "LAR",
-    "SF"
-   ]
-  },
-  {
-   "id": "egbEyxC_QsxhWZT6",
-   "headline": "Undrafted rookie could be the Rams best option at tight end",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/undrafted-rookie-could-rams-best-011500594.html",
-   "timestamp": "2026-11-28T01:15:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "pmjWwBJPwNFLdt-l",
-   "headline": "Steelers locker room 'prideful' but muted after win amid Aaron Rodgers firestorm",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-locker-room-prideful-muted-011037103.html",
-   "timestamp": "2026-11-28T01:10:37.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "C4TDZJGp5e8UVrau",
-   "headline": "John Harbaugh’s wife perfectly sums up NFL Thanksgiving Day drama",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-wife-perfectly-sums-010619133.html",
-   "timestamp": "2026-11-28T01:06:19.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "7HYaRXDa3GASNvPH",
-   "headline": "Kyle Shanahan: Brock Purdy's ankle sprain is \"more mid than low\"",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-brock-purdys-ankle-010029930.html",
-   "timestamp": "2026-11-28T01:00:29.000Z",
-   "category": "injury",
-   "player_ids": [
-    "brock-purdy"
-   ]
-  },
-  {
-   "id": "tBGzvd7YAr2p0K8L",
-   "headline": "5 questions with a Chargers expert: What to expect from D.J. Uiagalelei?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/5-questions-chargers-expert-expect-005417275.html",
-   "timestamp": "2026-11-28T00:54:17.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAC"
-   ]
-  },
-  {
-   "id": "Qcdr69BWjpMV6ck5",
-   "headline": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-sam-darnold-healthy-004440846.html",
-   "timestamp": "2026-11-28T00:44:40.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "sam-darnold"
-   ]
-  },
-  {
-   "id": "4UKmutw_DsaL957_",
-   "headline": "Jaylen Warren held to 46 rushing yards in Week 12",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaylen-warren-held-46-rushing-003626266.html",
-   "timestamp": "2026-11-28T00:36:26.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "jaylen-warren"
-   ]
-  },
-  {
-   "id": "MEYRK9hxGzEeIdpX",
-   "headline": "Chargers’ Justin Herbert To Miss Week 12",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/11/chargers-justin-herbert-to-miss-week-12",
-   "timestamp": "2026-11-28T00:30:57.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "justin-herbert"
-   ],
-   "team_abbrs": [
-    "LAC"
-   ]
-  },
-  {
-   "id": "HQEw_41BYLqCTnni",
-   "headline": "DK Metcalf: Finds end zone against Broncos",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/dk-metcalf-13424",
-   "timestamp": "2026-11-28T00:27:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN"
-   ]
-  },
-  {
-   "id": "aEb273yNHJRo7z2o",
-   "headline": "Jaylen Warren: Held in check against Denver",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/jaylen-warren-15984",
-   "timestamp": "2026-11-28T00:18:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "jaylen-warren"
    ]
   }
  ]
