@@ -1,8 +1,323 @@
 {
  "schema_version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "1-pQy8NpIASVLLv2",
+   "headline": "Since Week 6 loss to 49ers, Commanders have surged",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/since-week-6-loss-49ers-035724839.html",
+   "timestamp": "2026-12-06T03:57:24.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SF",
+    "WAS"
+   ]
+  },
+  {
+   "id": "lJJNoBPzE77uuUUW",
+   "headline": "The Falcoholic Reacts: Belief in Daniel Jones as the short-term option",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/falcoholic-reacts-belief-daniel-jones-023430202.html",
+   "timestamp": "2026-12-06T02:34:30.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "daniel-jones"
+   ]
+  },
+  {
+   "id": "IUzvVyh5jb1bAKAM",
+   "headline": "Bobby Wagner Unlikely To Make Lions Debut In Week 13",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/bobby-wagner-unlikely-to-make-lions-debut-in-week-13",
+   "timestamp": "2026-12-06T02:20:16.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "khmg24K7EiYzEyvK",
+   "headline": "Ultimate Fans: Pressure by the defense, patience from the offense get Broncos back on track",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ultimate-fans-pressure-defense-patience-021746669.html",
+   "timestamp": "2026-12-06T02:17:46.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DEN"
+   ]
+  },
+  {
+   "id": "Z37WWrjGe_Vp-VQ_",
+   "headline": "What Romeo Doubs activation, Greg Van Roten release mean for the Patriots",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/romeo-doubs-activation-greg-van-020634807.html",
+   "timestamp": "2026-12-06T02:06:34.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "p6Av67EAJBGEaUfO",
+   "headline": "Buccaneers Activate WR Jalen McMillan",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/buccaneers-activate-wr-jalen-mcmillan",
+   "timestamp": "2026-12-06T01:30:37.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "TB"
+   ]
+  },
+  {
+   "id": "EL-ZhbajVP9ZEIGq",
+   "headline": "NFL predictions: Scores and picks for Week 13 between the Buccaneers and Chargers",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-scores-picks-week-010430646.html",
+   "timestamp": "2026-12-06T01:04:30.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAC",
+    "TB"
+   ]
+  },
+  {
+   "id": "xr2z7QScUf65hMQZ",
+   "headline": "Miami Dolphins Fans: Your Week 13 Game Vs Denver Broncos Predictions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-fans-week-13-010000373.html",
+   "timestamp": "2026-12-06T01:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DEN",
+    "MIA"
+   ]
+  },
+  {
+   "id": "K6T8HAcjrU1Yv_vQ",
+   "headline": "Seahawks-Cowboys game designations: Abe Lucas, Jarran Reed ruled out",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-cowboys-game-designations-abe-005411751.html",
+   "timestamp": "2026-12-06T00:54:11.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL",
+    "SEA"
+   ]
+  },
+  {
+   "id": "V-cy-oanBN5EI1Bw",
+   "headline": "Packers CEO Ed Policy: Loss to Rams was \"very disappointing\"",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-ceo-ed-policy-loss-004255690.html",
+   "timestamp": "2026-12-06T00:42:55.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB",
+    "LAR"
+   ]
+  },
+  {
+   "id": "cIwXsKtXTOacTti0",
+   "headline": "Brock Purdy joining 49ers for Sunday’s game vs. Giants",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-joining-49ers-sunday-215242419.html",
+   "timestamp": "2026-12-06T00:33:52.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "brock-purdy"
+   ],
+   "team_abbrs": [
+    "NYG",
+    "SF"
+   ]
+  },
+  {
+   "id": "dQd6-BsAQ2NEvLlB",
+   "headline": "WCG Picks and Predicts the Chicago Bears vs. Jacksonville Jaguars game",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/wcg-picks-predicts-chicago-bears-003000914.html",
+   "timestamp": "2026-12-06T00:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "JAX"
+   ]
+  },
+  {
+   "id": "VPkbAEsW-3VO2AOK",
+   "headline": "Eagles elevate A.J. Dillon for Cardinals game, rule out Tank Bigsby",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-elevate-j-dillon-cardinals-171500183.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "PHI"
+   ]
+  },
+  {
+   "id": "TjuwK5_NHeQ8z3m-",
+   "headline": "Eagles injury update: DeVonta Smith returns to practice",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-devonta-smith-returns-150314749.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "injury",
+   "player_ids": [
+    "devonta-smith"
+   ],
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "hpxsK9s1FOlsZX0x",
+   "headline": "Joe Milton has ‘that dawg' in him – it's spreading in Eagles locker room",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/joe-milton-dawg-him-spreading-070000789.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "likERVHpW2ki_p3O",
+   "headline": "Eagles at Cardinals predictions for Week 13 of 2026 NFL season",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-predictions-week-13-070000152.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "PHI"
+   ]
+  },
+  {
+   "id": "FmqTaJgm1UxPtRs2",
+   "headline": "Updating Eagles' 2027 draft pick after Week 12",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-080358369.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "fQcdFRYihQGU9tNc",
+   "headline": "Eagles vs Cardinals betting guide: Odds, props and picks",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/eagles-vs-cardinals-betting-guide-151847261.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "PHI"
+   ]
+  },
+  {
+   "id": "dLRt3C7qLSStfMFw",
+   "headline": "TD vs. Cowboys erased a lot of disappointment and frustration for Kenny Moore",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/td-vs-cowboys-erased-lot-070000299.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "nLRH7v9Ptt7nl6pC",
+   "headline": "Future Eagles Fits: Five quarterbacks to know in the 2027 NFL Draft",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-five-quarterbacks-070000673.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "bTivIfubbCWSfZqB",
+   "headline": "Two snaps into his NFL career, Cole Wisniewski had already made a huge impact",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/two-snaps-nfl-career-cole-070000738.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "IC08mO4tqLC1m2wq",
+   "headline": "DeVonta Smith had a ‘miserable' morning after painful injury",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-had-miserable-morning-070000780.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "injury",
+   "player_ids": [
+    "devonta-smith"
+   ]
+  },
+  {
+   "id": "EciRk3MyDc2IT1iM",
+   "headline": "Eagles-Cardinals matchups to watch in Week 13",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-matchups-watch-week-070000706.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "PHI"
+   ]
+  },
+  {
+   "id": "0jde-AZ9Ba62A1T3",
+   "headline": "Eagles injury report: Game statuses for DeVonta Smith, Tank Bigsby",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-game-statuses-140844855.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "injury",
+   "player_ids": [
+    "devonta-smith"
+   ],
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "FWHhFLwlsB3ad4gX",
+   "headline": "In Roob's Eagles Observations: Why Sean Mannion could be back in 2027",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-why-sean-070000109.html",
+   "timestamp": "2026-12-06T00:08:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "PtGbl2N5d6aQHpjX",
+   "headline": "Into the Lions Den: 5 Falcons vs. Lions questions with Pride of Detroit",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/lions-den-5-falcons-vs-235746695.html",
+   "timestamp": "2026-12-05T23:57:46.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ATL",
+    "DET"
+   ]
+  },
+  {
+   "id": "KEriLyOdZ8IY3eM9",
+   "headline": "Week 13 injury report for Seahawks",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/week-13-injury-report-seahawks-233930799.html",
+   "timestamp": "2026-12-05T23:39:30.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
   {
    "id": "j0bZ8_oaYBNUmctt",
    "headline": "Saints, Tyler Shough hit with massive fines for ‘unfair act’ vs. Bengals in Week 12",
@@ -236,21 +551,6 @@
    "category": "injury",
    "team_abbrs": [
     "DEN"
-   ]
-  },
-  {
-   "id": "cIwXsKtXTOacTti0",
-   "headline": "Brock Purdy joining 49ers for Sunday’s game vs. Giants",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-joining-49ers-sunday-215242419.html",
-   "timestamp": "2026-12-05T21:52:42.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "brock-purdy"
-   ],
-   "team_abbrs": [
-    "NYG",
-    "SF"
    ]
   },
   {
@@ -1455,311 +1755,6 @@
    "team_abbrs": [
     "JAX",
     "SF"
-   ]
-  },
-  {
-   "id": "s-jQiE-ltc8NHY_Z",
-   "headline": "Miami Dolphins offensive line review: Tracking the guards in Week 12",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-offensive-line-review-011500801.html",
-   "timestamp": "2026-12-05T01:15:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "cjoPc-1M9KsrSLFk",
-   "headline": "Is It Finally Time for the Chicago Bears to Feed Rome Odunze?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/finally-time-chicago-bears-feed-010000732.html",
-   "timestamp": "2026-12-05T01:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "SwIDt0gg4jQ3Kk12",
-   "headline": "Jeremiyah Love: 'Looked good' in return to practice",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
-   "timestamp": "2026-12-05T00:46:00.000Z",
-   "category": "practice",
-   "player_ids": [
-    "jeremiyah-love"
-   ]
-  },
-  {
-   "id": "4tw6jDRotGnkiYpd",
-   "headline": "NFL Practice Squad Updates: 12/4/26",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-updates-12-4-26",
-   "timestamp": "2026-12-05T00:41:20.000Z",
-   "category": "practice"
-  },
-  {
-   "id": "EyLfThwrH3oKW4Zj",
-   "headline": "Seahawks-Cowboys injury report: Good news on Quenton Nelson, bad news on Cooper Kupp",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/seahawks-cowboys-injury-report-good-003514664.html",
-   "timestamp": "2026-12-05T00:35:14.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "3FkqwCQdgs8qTYnf",
-   "headline": "Hello, old friend — How former Miami Dolphins WR Jaylen Waddle has fared with Denver",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/hello-old-friend-former-miami-003000704.html",
-   "timestamp": "2026-12-05T00:30:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "jaylen-waddle"
-   ],
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "L7z__LA0KZmKOBsK",
-   "headline": "49ers QB Brock Purdy ruled questionable for Sunday due to 'personal reasons' with wife expecting second child",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/49ers-qb-brock-purdy-ruled-questionable-for-sunday-due-to-personal-reasons-with-wife-expecting-second-child-001505186.html",
-   "timestamp": "2026-12-05T00:15:05.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "brock-purdy"
-   ],
-   "team_abbrs": [
-    "SF"
-   ]
-  },
-  {
-   "id": "dihhHYh4zs89AhfE",
-   "headline": "CSC Reacts Results: Will the Saints beat the Packers the Sunday?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-results-saints-beat-000816744.html",
-   "timestamp": "2026-12-05T00:08:16.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB",
-    "NO"
-   ]
-  },
-  {
-   "id": "UtjI1oy6YFr-77ny",
-   "headline": "5 Things I Think I Think About the Miami Dolphins After Week 12",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/5-things-think-think-miami-000630143.html",
-   "timestamp": "2026-12-05T00:06:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "TYte6XLHrZyuVv4C",
-   "headline": "What is your confidence in Rams after latest loss?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/confidence-rams-latest-loss-235900925.html",
-   "timestamp": "2026-12-04T23:59:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "QriZ2rbdst_TRoMC",
-   "headline": "Packers Add S Jason Pinnock To P-Squad",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/packers-add-s-jason-pinnock-to-p-squad",
-   "timestamp": "2026-12-04T23:50:18.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
-   "id": "WqfUJl3T8JNQR7Qp",
-   "headline": "Rams could lose another key player to injury",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-could-lose-another-key-234419485.html",
-   "timestamp": "2026-12-04T23:44:19.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "FY4kKRkAoYc2ba2n",
-   "headline": "The young Raiders that need to play and be evaluated in final 5 games",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/young-raiders-play-evaluated-final-234300538.html",
-   "timestamp": "2026-12-04T23:43:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LV"
-   ]
-  },
-  {
-   "id": "fIyuHlIjjZKHvVZp",
-   "headline": "Rams star Myles Garrett considered week-to-week with hamstring strain",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-star-myles-garrett-considered-233716459.html",
-   "timestamp": "2026-12-04T23:37:16.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "dxkx-msc7SVeGcyc",
-   "headline": "Steelers could face shorthanded Texans WR room on Sunday Night Football",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-could-face-shorthanded-texans-233109863.html",
-   "timestamp": "2026-12-04T23:31:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PIT"
-   ]
-  },
-  {
-   "id": "RSnp7T_2b70y5mJk",
-   "headline": "Jaguars Anthony Campanile On Chicago Matchup Prep: ‘We Have To Work Like Maniacs’",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-anthony-campanile-chicago-matchup-233000521.html",
-   "timestamp": "2026-12-04T23:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "JAX"
-   ]
-  },
-  {
-   "id": "_18n7XMf_14jjhAm",
-   "headline": "Matthew Stafford did not require imaging on his throwing arm Friday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-did-not-require-231100005.html",
-   "timestamp": "2026-12-04T23:11:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "matthew-stafford"
-   ]
-  },
-  {
-   "id": "DhTnwlOzvRtlEY6n",
-   "headline": "Rams face another special teams disaster with latest injury update",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-face-another-special-teams-230921548.html",
-   "timestamp": "2026-12-04T23:09:21.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "4eX99rs8WCfys7YX",
-   "headline": "Jaguars offense decimated ahead of key Bears matchup",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-offense-decimated-ahead-key-230542731.html",
-   "timestamp": "2026-12-04T23:05:42.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "JAX"
-   ]
-  },
-  {
-   "id": "kwvT5QpDR8NdMb36",
-   "headline": "Jaguars Activate Patrick Mekari; Parker Washington, Bhayshul Tuten, Brenton Strange To Miss Week 13",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jaguars-activate-patrick-mekari-parker-washington-bhayshul-tuten-brenton-strange-to-miss-week-13",
-   "timestamp": "2026-12-04T23:04:09.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "brenton-strange",
-    "bhayshul-tuten",
-    "parker-washington"
-   ],
-   "team_abbrs": [
-    "JAX"
-   ]
-  },
-  {
-   "id": "Uo72hsGAkZJVQGNt",
-   "headline": "Pros and Cons: Debating whether Commanders WR Brandon Aiyuk should play Titans",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/pros-cons-debating-whether-commanders-230000784.html",
-   "timestamp": "2026-12-04T23:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "TEN",
-    "WAS"
-   ]
-  },
-  {
-   "id": "khsNFML_B9EYxH8K",
-   "headline": "Cowboys offensive line versus Seahawks defensive line",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cowboys-offensive-line-versus-seahawks-230000788.html",
-   "timestamp": "2026-12-04T23:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "nuW57bSNI3xx_leg",
-   "headline": "NFL Predictions: Bears vs Jaguars will come down to who runs it best",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-bears-vs-jaguars-230000200.html",
-   "timestamp": "2026-12-04T23:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "JAX"
-   ]
-  },
-  {
-   "id": "3E9tY4_rLujPwylB",
-   "headline": "Broncos vs. Dolphins practice participation report: Friday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-practice-participation-225424828.html",
-   "timestamp": "2026-12-04T22:54:24.000Z",
-   "category": "practice",
-   "team_abbrs": [
-    "DEN",
-    "MIA"
-   ]
-  },
-  {
-   "id": "Lzfh5KkBB2JdDt-n",
-   "headline": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
-   "timestamp": "2026-12-04T22:39:01.000Z",
-   "category": "injury",
-   "player_ids": [
-    "joe-burrow"
-   ],
-   "team_abbrs": [
-    "CIN"
-   ]
-  },
-  {
-   "id": "-8_pMITkhd0hLEiL",
-   "headline": "Myles Garrett’s latest injury threatens to derail Rams’ playoff push",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-latest-injury-threatens-223800311.html",
-   "timestamp": "2026-12-04T22:38:00.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "LAR"
    ]
   }
  ]
