@@ -1,8 +1,576 @@
 {
  "schema_version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "_GQADwMGFuNV67ho",
+   "headline": "NFL Week 14 picks, predictions, best bets: Packers further Josh Allen's slump, Jets stun Broncos",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/",
+   "timestamp": "2026-12-09T12:54:03.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "DEN",
+    "GB",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "ulPgzEeHM8T4NhFn",
+   "headline": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-week-14-2026/",
+   "timestamp": "2026-12-09T12:52:42.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CAR",
+    "LAC"
+   ]
+  },
+  {
+   "id": "TEC-PSGrgGaI5ig8",
+   "headline": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+   "timestamp": "2026-12-09T12:50:46.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "GB",
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "WFQBMsYEOkrqXsz3",
+   "headline": "Lions scouting report: Titans finding their groove",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/lions-scouting-report-titans-finding-123000063.html",
+   "timestamp": "2026-12-09T12:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "TEN"
+   ]
+  },
+  {
+   "id": "d29OKB-cjyam41Tt",
+   "headline": "NFL Boilers: Week 13",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-boilers-week-13-122122129.html",
+   "timestamp": "2026-12-09T12:21:22.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "Q0g1U-66Lwu3G7q8",
+   "headline": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers/",
+   "timestamp": "2026-12-09T12:16:09.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "NE"
+   ]
+  },
+  {
+   "id": "6UVKyH6F8AOsBKqz",
+   "headline": "4 key matchups to watch in Bengals vs. Chiefs",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/4-key-matchups-watch-bengals-120500767.html",
+   "timestamp": "2026-12-09T12:05:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "zQdSoihQDNCNKVNM",
+   "headline": "Tennessee Titans news: Lions matchup offers great test",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-lions-matchup-120000544.html",
+   "timestamp": "2026-12-09T12:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "TEN"
+   ]
+  },
+  {
+   "id": "1KLeIWhP8FnLIB69",
+   "headline": "NFL Secret Superstars, Week 13: Tommy DeVito, and 2 more surprise standouts in the AFC",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-secret-superstars-week-13-120000657.html",
+   "timestamp": "2026-12-09T12:00:00.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "VW-Wv0ZnWS-QAtDL",
+   "headline": "Cowboys news: Jerry Jones won’t say why he’s keeping Brian Schottenheimer",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-won-120000831.html",
+   "timestamp": "2026-12-09T12:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "NR0chnNQCHrtQnDY",
+   "headline": "New York Jets News: NYJ is Getting the Right People Back at the Right Time",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-nyj-getting-120000963.html",
+   "timestamp": "2026-12-09T12:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYJ"
+   ]
+  },
+  {
+   "id": "Nn965Gbi5Db52zhd",
+   "headline": "The Bills looked like they had a parlay on Tommy DeVito stats",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-looked-had-parlay-tommy-114947612.html",
+   "timestamp": "2026-12-09T11:49:47.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "FKhpG81Y0vWeSNpY",
+   "headline": "Bengals Film Room: Joe Burrow takes a beating vs. Browns",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-film-room-joe-burrow-113000515.html",
+   "timestamp": "2026-12-09T11:30:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "joe-burrow"
+   ],
+   "team_abbrs": [
+    "CIN",
+    "CLE"
+   ]
+  },
+  {
+   "id": "QOi_qd48XK_AuLHV",
+   "headline": "Survey: Will the Lions beat the Titans in Week 14?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/survey-lions-beat-titans-week-113000932.html",
+   "timestamp": "2026-12-09T11:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "TEN"
+   ]
+  },
+  {
+   "id": "98w0jITMNn71ZLnM",
+   "headline": "NFL playoff bracket with AFC, NFC playoff pictures, projected matchups",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-afc-nfc-110430658.html",
+   "timestamp": "2026-12-09T11:04:30.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "rqdFaN3D6r3hbaA_",
+   "headline": "Examining the roster ties between Patriots, Vikings ahead of Week 14",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/examining-roster-ties-between-patriots-110233527.html",
+   "timestamp": "2026-12-09T11:02:33.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "RnGYQU2em3k1Briw",
+   "headline": "NY Giants news: Eli Manning advances in Hall Of Fame voting, running game woes, more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-eli-manning-110000237.html",
+   "timestamp": "2026-12-09T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "YITIFtk7rDe7GtxB",
+   "headline": "Cleveland Browns news: Welcoming back an old friend on Sunday",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-welcoming-back-110000810.html",
+   "timestamp": "2026-12-09T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "UmUTa_J9uMulnpii",
+   "headline": "Chiefs News: L’Jarius Sneed designated to return from IR",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-l-jarius-sneed-110000650.html",
+   "timestamp": "2026-12-09T11:00:00.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "KC"
+   ]
+  },
+  {
+   "id": "MEabVeuXRsUSKqeW",
+   "headline": "Bengals News: Joe Mixon returns to the NFL",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-news-joe-mixon-returns-110000635.html",
+   "timestamp": "2026-12-09T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN"
+   ]
+  },
+  {
+   "id": "KCZ-D8Qm9Dh61KCv",
+   "headline": "The Number Crunch: Patriots sweep Bills in stunning fashion",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/number-crunch-patriots-sweep-bills-103033058.html",
+   "timestamp": "2026-12-09T10:30:33.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "NE"
+   ]
+  },
+  {
+   "id": "j4Vvwba7qsbKwvQk",
+   "headline": "Former Vikings defender among Patriots’ latest tryout group",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/former-vikings-defender-among-patriots-100604092.html",
+   "timestamp": "2026-12-09T10:06:04.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "YtfFp-lyQ4icTep5",
+   "headline": "Bobby Wagner could make his Lions debut on Sunday",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bobby-wagner-could-lions-debut-090811176.html",
+   "timestamp": "2026-12-09T09:08:11.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "mJG_uOzT6_ZD4NmS",
+   "headline": "Looking into Eagles' late-game offensive collapse against Cardinals",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/looking-eagles-game-offensive-collapse-070000259.html",
+   "timestamp": "2026-12-09T07:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "PHI"
+   ]
+  },
+  {
+   "id": "ItzkuXIQawgH7AFf",
+   "headline": "Jerry Jones Confirms Support Of Brian Schottenheimer; Cowboys Floated As Bill Belichick Suitor",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/jerry-jones-confirms-support-of-brian-schottenheimer-cowboys-floated-as-bill-belichick-suitor",
+   "timestamp": "2026-12-09T04:58:40.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "JhAHb6ftUBTtzs0Q",
+   "headline": "Former Chicago Bears Head Coach Has High Praise For Caleb Williams",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/former-chicago-bears-head-coach-044948942.html",
+   "timestamp": "2026-12-09T04:49:48.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "XogWAOPvOZLAcfcf",
+   "headline": "Bears Waive CB Tyrique Stevenson",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/bears-to-waive-cb-tyrique-stevenson",
+   "timestamp": "2026-12-09T04:45:09.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "Y3P99X3I37tgFBbS",
+   "headline": "Tag Candidate: Parker Washington",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/tag-candidate-parker-washington",
+   "timestamp": "2026-12-09T04:09:16.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "parker-washington"
+   ]
+  },
+  {
+   "id": "ybp96AVOeoglLffK",
+   "headline": "Seahawks To Sign RB Joe Mixon",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/seahawks-to-sign-rb-joe-mixon-2",
+   "timestamp": "2026-12-09T04:05:12.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "uBHKCMtyQLPECQUc",
+   "headline": "Vikings’ Andrew Van Ginkel To Undergo Season-Ending Shoulder Surgery",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/vikings-andrew-van-ginkel-to-undergo-season-ending-shoulder-surgery",
+   "timestamp": "2026-12-09T04:00:38.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "MIN"
+   ]
+  },
+  {
+   "id": "LeBEF72bn7OReoaA",
+   "headline": "Andrew Thomas has returned to elite form in time for Giants’ stretch run",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/andrew-thomas-returned-elite-form-034607403.html",
+   "timestamp": "2026-12-09T03:46:07.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "YQhPrG2ccx-UWZN8",
+   "headline": "Enemy Reaction, 2026 NFL season: Dallas Cowboys fan meltdowns!",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/enemy-reaction-2026-nfl-season-033205820.html",
+   "timestamp": "2026-12-09T03:32:05.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "z7ICxjWqVJSTxPNt",
+   "headline": "Colts WR great Reggie Wayne announced among 25 modern-era semifinalists for Pro Football HoF Class of 2027",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/colts-wr-great-reggie-wayne-032039482.html",
+   "timestamp": "2026-12-09T03:20:39.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "IND"
+   ]
+  },
+  {
+   "id": "JjVWZgwJ5IJsgGtO",
+   "headline": "Ravens reunite with WR/KR Devin Duvernay",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-reunite-wr-kr-devin-031446280.html",
+   "timestamp": "2026-12-09T03:14:46.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BAL"
+   ]
+  },
+  {
+   "id": "KOS19WnB4y7IhcHG",
+   "headline": "Chicago Bears week 14 power rankings roundup",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-14-power-031302150.html",
+   "timestamp": "2026-12-09T03:13:02.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "2Uvqdxpsu9zGHCXG",
+   "headline": "Chiefs Designate CB L’Jarius Sneed For Return",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/chiefs-designate-cb-ljarius-sneed-for-return",
+   "timestamp": "2026-12-09T03:00:06.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC"
+   ]
+  },
+  {
+   "id": "WH0n0VKl1mv2Ehu4",
+   "headline": "Colts claim former Saints offensive tackle off waivers; Waive veteran wideout",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/colts-claim-former-saints-offensive-025830506.html",
+   "timestamp": "2026-12-09T02:58:30.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "IND",
+    "NO"
+   ]
+  },
+  {
+   "id": "Z-DL9uOCZbbK3kCJ",
+   "headline": "Confidence and Expectations Check for the Chicago Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/confidence-expectations-check-chicago-bears-023248881.html",
+   "timestamp": "2026-12-09T02:32:48.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "tO_Cr13BH_3Xek6c",
+   "headline": "CSC Reacts Survey: Will the Saints beat the Panthers on Sunday?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-survey-saints-beat-023000612.html",
+   "timestamp": "2026-12-09T02:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CAR",
+    "NO"
+   ]
+  },
+  {
+   "id": "grkII85zEMon88rf",
+   "headline": "Minor NFL Transactions: 12/8/26",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-8-26",
+   "timestamp": "2026-12-09T02:26:42.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "zaQb-fKTZVBm4nqF",
+   "headline": "Seahawks signing two-time Pro Bowler Joe Mixon to bolster running back depth",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-signing-two-time-pro-015851259.html",
+   "timestamp": "2026-12-09T01:58:51.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "lb6mylzwSFUq5XCb",
+   "headline": "Browns vote Deshaun Watson recipient of award commending courage and compassion",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/browns-vote-deshaun-watson-recipient-015314140.html",
+   "timestamp": "2026-12-09T01:53:14.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "Fc956_AWAxqJNP-X",
+   "headline": "The uphill battle facing Brian Schottenheimer, Cowboys means Jerry Jones must make a decision",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/the-uphill-battle-facing-brian-schottenheimer-cowboys-means-jerry-jones-must-make-a-decision-013541029.html",
+   "timestamp": "2026-12-09T01:35:41.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "aaron-jones"
+   ],
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "lkLdBiBwuVjV_OlM",
+   "headline": "Patriots add QB Tommy DeVito to injury report as full participant",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-add-qb-tommy-devito-013124078.html",
+   "timestamp": "2026-12-09T01:31:24.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "NG46oiLzscCGTBOf",
+   "headline": "Seahawks add big-name RB Joe Mixon in surprising practice squad move",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-add-big-name-rb-012654014.html",
+   "timestamp": "2026-12-09T01:26:54.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "mpHiz32Fk_RqGs05",
+   "headline": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
+   "timestamp": "2026-12-09T01:23:35.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "83puAnhCgjtxgpb-",
+   "headline": "Joe Mixon signing with the Seahawks' practice squad",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/joe-mixon-signing-seahawks-practice-012037797.html",
+   "timestamp": "2026-12-09T01:20:37.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "pWpQNZSDV_N73GjK",
+   "headline": "Joe Mixon joins Seahawks' practice squad",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/joe-mixon-joins-seahawks-practice-011257259.html",
+   "timestamp": "2026-12-09T01:12:57.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "XImfU3IoFILm6Fc8",
+   "headline": "Patriots Power Rankings, Week 14: Pats vs. prognostications of doom",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-power-rankings-week-14-010914341.html",
+   "timestamp": "2026-12-09T01:09:14.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "ydFiX7oLeJqdsGQ6",
+   "headline": "Seahawks News: Joe Mixon signing to practice squad",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-news-joe-mixon-signing-010811737.html",
+   "timestamp": "2026-12-09T01:08:11.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
   {
    "id": "D_I8HK-fuBXQ8aA-",
    "headline": "Jets’ Geno Smith ready to celebrate cousin Jeremiah Smith’s likely Heisman win",
@@ -27,6 +595,20 @@
    ]
   },
   {
+   "id": "JjfQC4kN6W1xnpVD",
+   "headline": "A closer look at Josh Downs’ ascension in the Chiefs’ offense",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/closer-look-josh-downs-ascension-010000375.html",
+   "timestamp": "2026-12-09T01:00:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-downs"
+   ],
+   "team_abbrs": [
+    "KC"
+   ]
+  },
+  {
    "id": "6Nuj2FNoFXGUzviY",
    "headline": "Javonte Williams: Managing ankle issue but should be fine",
    "source": "RotoWire",
@@ -35,17 +617,6 @@
    "category": "breaking",
    "player_ids": [
     "javonte-williams"
-   ]
-  },
-  {
-   "id": "ybp96AVOeoglLffK",
-   "headline": "Seahawks To Sign RB Joe Mixon",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/seahawks-to-sign-rb-joe-mixon-2",
-   "timestamp": "2026-12-09T00:49:12.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "SEA"
    ]
   },
   {
@@ -81,6 +652,14 @@
    "player_ids": [
     "ceedee-lamb"
    ]
+  },
+  {
+   "id": "hw19Myd1yjdhLLkP",
+   "headline": "NFL Practice Squad Updates: 12/8/26",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-updates-12-8-26",
+   "timestamp": "2026-12-09T00:40:14.000Z",
+   "category": "practice"
   },
   {
    "id": "5PPjnUb7shylshrc",
@@ -424,17 +1003,6 @@
    ]
   },
   {
-   "id": "XogWAOPvOZLAcfcf",
-   "headline": "Bears Waive CB Tyrique Stevenson",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/bears-to-waive-cb-tyrique-stevenson",
-   "timestamp": "2026-12-08T21:45:09.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
    "id": "HnvzbkDanSwrRe6B",
    "headline": "Seahawks worked out Joe Mixon, again",
    "source": "Yahoo Sports",
@@ -699,17 +1267,6 @@
    ]
   },
   {
-   "id": "uBHKCMtyQLPECQUc",
-   "headline": "Vikings’ Andrew Van Ginkel To Undergo Season-Ending Shoulder Surgery",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/vikings-andrew-van-ginkel-to-undergo-season-ending-shoulder-surgery",
-   "timestamp": "2026-12-08T16:16:38.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "MIN"
-   ]
-  },
-  {
    "id": "eyz4muM0l83lhXvy",
    "headline": "Historic OPOY race: Jahmyr Gibbs, Jaxon Smith-Njigba battle for award as both look to rewrite record books",
    "source": "CBS Sports",
@@ -719,17 +1276,6 @@
    "player_ids": [
     "jahmyr-gibbs",
     "jaxon-smith-njigba"
-   ]
-  },
-  {
-   "id": "ItzkuXIQawgH7AFf",
-   "headline": "Jerry Jones Confirms Support Of Brian Schottenheimer; Cowboys Floated As Bill Belichick Suitor",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jerry-jones-confirms-support-of-brian-schottenheimer-cowboys-floated-as-bill-belichick-suitor",
-   "timestamp": "2026-12-08T15:58:40.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
    ]
   },
   {
@@ -1153,561 +1699,6 @@
    "category": "breaking",
    "team_abbrs": [
     "CLE"
-   ]
-  },
-  {
-   "id": "3dDYj88uQfH6N-SO",
-   "headline": "Jets 2027 first-round pick tracker: Where things stand right now",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jets-2027-first-round-pick-131121053.html",
-   "timestamp": "2026-12-08T13:11:21.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "oN6z84IFVCI_Sv6i",
-   "headline": "Week 14 NFL Power Rankings: Examining Each Team’s Unexpected All-Star",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/week-14-nfl-power-rankings-130000383.html",
-   "timestamp": "2026-12-08T13:00:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "nqEZNLgKVMejd2dN",
-   "headline": "New Orleans Saints News: Despite their record, the playoffs are still in reach for the Saints",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/orleans-saints-news-despite-record-130000233.html",
-   "timestamp": "2026-12-08T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "bwaBN1WTfmWduLyi",
-   "headline": "Getting Defensive: Week 14 fantasy plays led by Vikings, Bears; top streaming defenses",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/articles/getting-defensive-week-14-fantasy-123634244.html",
-   "timestamp": "2026-12-08T12:36:34.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "MIN"
-   ]
-  },
-  {
-   "id": "fXPdnJPnkenmPu_C",
-   "headline": "Patriots injury analysis: Pats dodge a bullet in win over Bills",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-injury-analysis-pats-dodge-123300334.html",
-   "timestamp": "2026-12-08T12:33:00.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "BUF",
-    "NE"
-   ]
-  },
-  {
-   "id": "EEE00M5lY0nwcfoa",
-   "headline": "Miami Dolphins news roundup: Denver Broncos game grades, Chicago Bears preview, Malik Willis injury update, more",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-news-roundup-denver-123005497.html",
-   "timestamp": "2026-12-08T12:30:05.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "CHI",
-    "DEN",
-    "MIA"
-   ]
-  },
-  {
-   "id": "G60TuRxDPn63D0cL",
-   "headline": "Detroit Lions’ playoff odds climb despite little help across NFC",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/betting/articles/detroit-lions-playoff-odds-climb-123000034.html",
-   "timestamp": "2026-12-08T12:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET"
-   ]
-  },
-  {
-   "id": "UY-sUvN9GlFsNBah",
-   "headline": "NFL power rankings Week 14: Whither Cowboys, Seahawks after Monday night meeting?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html",
-   "timestamp": "2026-12-08T12:00:11.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "Wzsbud619xj1Ko6z",
-   "headline": "Cowboys news: Season all but ends in Seattle with blowout loss",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-season-ends-seattle-120000518.html",
-   "timestamp": "2026-12-08T12:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "1RhJAsA9TyXiA30B",
-   "headline": "Kenyatta Jackson is the type of depth piece the Panthers should take on Day 2 of the Draft",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/kenyatta-jackson-type-depth-piece-120000288.html",
-   "timestamp": "2026-12-08T12:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CAR"
-   ]
-  },
-  {
-   "id": "5gTQOrmbFvJPseht",
-   "headline": "Tennessee Titans news: Cam Ward feels more like a franchise QB",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-cam-ward-120000474.html",
-   "timestamp": "2026-12-08T12:00:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "cam-ward"
-   ],
-   "team_abbrs": [
-    "TEN"
-   ]
-  },
-  {
-   "id": "y9YTOhL00gpTNQ7s",
-   "headline": "Bengals Tuesday Trenches: Calamity in Cleveland",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-tuesday-trenches-calamity-cleveland-120000170.html",
-   "timestamp": "2026-12-08T12:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CIN"
-   ]
-  },
-  {
-   "id": "3ikTh8qYswyafjyu",
-   "headline": "New York Jets News: QB Austin Simmons Entering the 2027 NFL Draft Changes Everything",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-qb-austin-120000727.html",
-   "timestamp": "2026-12-08T12:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "pgBZr4kgBK7uShHI",
-   "headline": "Terps in the NFL Week 13: Chad Ryland continues impressive season in win over Eagles",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/terps-nfl-week-13-chad-114000546.html",
-   "timestamp": "2026-12-08T11:40:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "OizIjt2iDRgnvVv4",
-   "headline": "Jerry Jones on Troy Aikman's future: \"He will be a commentator\"",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-troy-aikmans-future-113602342.html",
-   "timestamp": "2026-12-08T11:36:02.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "aaron-jones"
-   ]
-  },
-  {
-   "id": "0uxcvj0NjZ_lnRJt",
-   "headline": "Here is where the Lions fit in the NFC playoff picture after Week 13",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/where-lions-fit-nfc-playoff-213554931.html",
-   "timestamp": "2026-12-08T11:28:44.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET"
-   ]
-  },
-  {
-   "id": "QHl3p6NOF8pSLvvW",
-   "headline": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/",
-   "timestamp": "2026-12-08T09:59:24.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "PIT"
-   ]
-  },
-  {
-   "id": "jNLzrLsUpU7myQBv",
-   "headline": "Sam Darnold: Efficient in low-volume night",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
-   "timestamp": "2026-12-08T05:23:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "sam-darnold"
-   ]
-  },
-  {
-   "id": "ldfI2N5sRaLo5sBw",
-   "headline": "Chargers Fire OC Mike McDaniel",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/chargers-fire-oc-mike-mcdaniel",
-   "timestamp": "2026-12-08T05:19:17.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAC"
-   ]
-  },
-  {
-   "id": "O04gaT_FxhF7RCW1",
-   "headline": "Jaguars, RB J.K. Dobbins Agree To Deal",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jaguars-rb-j-k-dobbins-agree-to-deal",
-   "timestamp": "2026-12-08T05:18:31.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "JAX"
-   ]
-  },
-  {
-   "id": "Ni8fSXczyM2OUicL",
-   "headline": "Updated 2027 NFL Draft Order",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/updated-2027-nfl-draft-order-2",
-   "timestamp": "2026-12-08T05:17:15.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "FbmPE8GYR4fWgkoG",
-   "headline": "George Pickens: Stonewalled by Seahawks in loss",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/george-pickens-15853",
-   "timestamp": "2026-12-08T05:16:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "george-pickens"
-   ],
-   "team_abbrs": [
-    "SEA"
-   ]
-  },
-  {
-   "id": "Z9hir1kX3ddBnMF0",
-   "headline": "Dak Prescott: Fizzles after fast start in loss",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/dak-prescott-11008",
-   "timestamp": "2026-12-08T05:06:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "dak-prescott"
-   ]
-  },
-  {
-   "id": "149CU7eP6_4VsrzG",
-   "headline": "Mickey Loomis Likely To Remain With Saints Regardless Of 2027 Title?",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/mickey-loomis-likely-to-remain-with-saints-regardless-of-2027-title",
-   "timestamp": "2026-12-08T05:00:12.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "sOvPMUwBbmdEh1C6",
-   "headline": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
-   "timestamp": "2026-12-08T04:55:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "NYJ"
-   ]
-  },
-  {
-   "id": "cHBLJOWbqk_IO6mz",
-   "headline": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
-   "timestamp": "2026-12-08T04:46:22.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "brock-purdy"
-   ],
-   "team_abbrs": [
-    "CIN",
-    "DEN"
-   ]
-  },
-  {
-   "id": "mBiVtNicJNT_FuEJ",
-   "headline": "Missouri QB Austin Simmons To Declare For 2027 NFL Draft",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/missouri-qb-austin-simmons-to-declare-for-2027-nfl-draft",
-   "timestamp": "2026-12-08T04:40:25.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "J8o9wuoW0OhZqRiy",
-   "headline": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-   "timestamp": "2026-12-08T04:20:03.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "KC",
-    "SEA"
-   ]
-  },
-  {
-   "id": "PezIhbXOW7JNy5gN",
-   "headline": "NFC Coaching Notes: McDaniel, 49ers, Giants, Eagles, Cowboys",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/nfc-coaching-notes-mcdaniel-49ers-giants-eagles-cowboys",
-   "timestamp": "2026-12-08T04:12:45.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "NYG",
-    "PHI",
-    "SF"
-   ]
-  },
-  {
-   "id": "qcwdCBH1uveXjCh6",
-   "headline": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
-   "timestamp": "2026-12-08T04:10:20.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "DAL",
-    "SF"
-   ]
-  },
-  {
-   "id": "HO-dnWligQG0xIws",
-   "headline": "What if the Rams moved away from heavy tight end usage?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-moved-away-heavy-tight-034430725.html",
-   "timestamp": "2026-12-08T03:44:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "CNZp8MJDoOgMNk9p",
-   "headline": "Thoughts on Bengals defense after loss to Browns",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/thoughts-bengals-defense-loss-browns-032703812.html",
-   "timestamp": "2026-12-08T03:27:03.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CIN",
-    "CLE"
-   ]
-  },
-  {
-   "id": "SO6agN5WWfJ_ffSu",
-   "headline": "Rams To Place P Ethan Evans On IR; WR Davante Adams To Miss Week 14",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/rams-to-place-p-ethan-evans-on-ir-wr-davante-adams-to-miss-week-14",
-   "timestamp": "2026-12-08T03:23:50.000Z",
-   "category": "injury",
-   "player_ids": [
-    "davante-adams"
-   ],
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "QMiWqGrP-Uu9rhje",
-   "headline": "Eagles-Cardinals Film Review: Pathetically conservative offense at the very end",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-film-review-pathetically-031847669.html",
-   "timestamp": "2026-12-08T03:18:47.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ARI",
-    "PHI"
-   ]
-  },
-  {
-   "id": "bdqU_WFkIVM3egR2",
-   "headline": "Joe Buck, Troy Aikman rip Cowboys for 'embarrassing' penalties on 'Monday Night Football'",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/joe-buck-troy-aikman-rip-031605095.html",
-   "timestamp": "2026-12-08T03:16:05.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "i6KQBLhLQEbCQ7Aa",
-   "headline": "Cowboys commit 7 offside penalties in the first half vs. Seahawks, setting a new mark in NFL futility for this century",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-commit-7-offside-penalties-in-the-first-half-vs-seahawks-setting-a-new-mark-in-nfl-futility-for-this-century-031146383.html",
-   "timestamp": "2026-12-08T03:11:46.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "irZTRlqUGleB4ElZ",
-   "headline": "Monday Night Football: Seahawks pummel Cowboys in first half, lead 30-10",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/monday-night-football-seahawks-pummel-025628742.html",
-   "timestamp": "2026-12-08T02:56:28.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "SLLrjLjcAAtZlDYH",
-   "headline": "49ers injury update: CJ West, Mustapha out for weeks, Deebo day-to-day",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-cj-west-mustapha-025108647.html",
-   "timestamp": "2026-12-08T02:51:08.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "SF"
-   ]
-  },
-  {
-   "id": "hSgGmyvXB4ySsxjR",
-   "headline": "Ravens Sign WR/KR Devin Duvernay",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/ravens-sign-wr-kr-devin-duvernay",
-   "timestamp": "2026-12-08T02:49:00.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "BAL"
-   ]
-  },
-  {
-   "id": "VzFM02pBxa8fUlg-",
-   "headline": "Dallas Cowboys defense makes embarrassing history against Seattle",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-defense-makes-embarrassing-024500491.html",
-   "timestamp": "2026-12-08T02:45:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "yKWHOxdP8XvASiLf",
-   "headline": "49ers lure provocative rap star with cheeky Rams game pitch",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-lure-provocative-rap-star-021619475.html",
-   "timestamp": "2026-12-08T02:16:19.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR",
-    "SF"
-   ]
-  },
-  {
-   "id": "5dDvWeAMd4P6WyzX",
-   "headline": "The ‘unfair’ QB question Aaron Glenn won’t even entertain for Jets",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/unfair-qb-aaron-glenn-won-021031238.html",
-   "timestamp": "2026-12-08T02:10:31.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "Q7XX7Ne9iX_tioe5",
-   "headline": "Giants trying to find the ‘fine line’ with Malik Nabers after sideline drama",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-trying-fine-line-malik-020936036.html",
-   "timestamp": "2026-12-08T02:09:36.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "malik-nabers"
-   ],
-   "team_abbrs": [
-    "NYG"
-   ]
-  },
-  {
-   "id": "849bzUSX4pRoci5Z",
-   "headline": "Seahawks lead Cowboys 14-10 after the first quarter",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/seahawks-lead-cowboys-14-10-015642376.html",
-   "timestamp": "2026-12-08T01:56:42.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
-   ]
-  },
-  {
-   "id": "Npyl7GXKevaI5pE7",
-   "headline": "NFL Practice Squad Updates: 12/7/26",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-updates-12-7-26",
-   "timestamp": "2026-12-08T01:53:46.000Z",
-   "category": "practice"
-  },
-  {
-   "id": "5jYaG2tKRW6VSUbq",
-   "headline": "CeeDee Lamb scores on third play from scrimmage for 7-0 Dallas lead",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/ceedee-lamb-scores-third-play-012411962.html",
-   "timestamp": "2026-12-08T01:24:11.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "ceedee-lamb"
-   ]
-  },
-  {
-   "id": "oNokC99w-B_EZGNn",
-   "headline": "MNF live chat, discussion: What Seahawks vs. Cowboys means for Lions",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/mnf-live-chat-discussion-seahawks-010835376.html",
-   "timestamp": "2026-12-08T01:08:35.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "DET",
-    "SEA"
-   ]
-  },
-  {
-   "id": "5ajNn0N7U1qg0so0",
-   "headline": "Seattle Seahawks vs. Dallas Cowboys, Week 13 ‘MNF’ game thread",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/seattle-seahawks-vs-dallas-cowboys-010801516.html",
-   "timestamp": "2026-12-08T01:08:01.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "SEA"
    ]
   }
  ]
