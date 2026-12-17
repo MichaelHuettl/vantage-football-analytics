@@ -1,8 +1,165 @@
 {
  "schema_version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "MAghSnRvKqnKApOe",
+   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
+   "timestamp": "2026-12-17T09:00:35.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "sYHQ6w2osGKjilC-",
+   "headline": "Dan Campbell expects Minnesota to be the loudest place the Lions have played",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-expects-minnesota-loudest-085013027.html",
+   "timestamp": "2026-12-17T08:50:13.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "Xakgo7n887qU8SS6",
+   "headline": "Matt LaFleur disputes assessment that Packers' defensive line was \"dying morally\" vs. Bills",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/matt-lafleur-disputes-assessment-packers-083235794.html",
+   "timestamp": "2026-12-17T08:32:35.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "GB"
+   ]
+  },
+  {
+   "id": "PpcLFcoP5VLeLDZD",
+   "headline": "Colts make roster moves, including anticipated one regarding CB Sauce Gardner",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/colts-roster-moves-including-anticipated-054903487.html",
+   "timestamp": "2026-12-17T05:49:03.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "IND"
+   ]
+  },
+  {
+   "id": "AZbh1rcFPn6QZAAI",
+   "headline": "Buccaneers RB Bucky Irving To Retire?",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/buccaneers-rb-bucky-irving-to-retire",
+   "timestamp": "2026-12-17T05:33:36.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "bucky-irving"
+   ],
+   "team_abbrs": [
+    "TB"
+   ]
+  },
+  {
+   "id": "Fe_EQaNstXIS3K5m",
+   "headline": "Anthony Richardson Wants To Stay With Colts",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/anthony-richardson-wants-to-stay-with-colts",
+   "timestamp": "2026-12-17T05:04:29.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "IND"
+   ]
+  },
+  {
+   "id": "H4V5pNFlco-w1WIx",
+   "headline": "Latest On Bill Belichick’s NFL Path; Buccaneers, Texans Join Cowboys On Radar?",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/latest-on-bill-belichicks-nfl-path-buccaneers-texans-join-cowboys-on-radar",
+   "timestamp": "2026-12-17T04:35:36.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL",
+    "HOU",
+    "TB"
+   ]
+  },
+  {
+   "id": "ZueI_BI9SihAEzJD",
+   "headline": "Latest On Eagles HC Nick Sirianni; DC Vic Fangio Plans To Coach In 2027",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/latest-on-eagles-hc-nick-sirianni-dc-vic-fangio-plans-to-coach-in-2027",
+   "timestamp": "2026-12-17T04:30:59.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "etwDByv8wVEBtNOL",
+   "headline": "Lions' fans support Caleb Williams for the Pro Bowl — to drive up his 2028 cap number",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/lions-fans-support-caleb-williams-042549321.html",
+   "timestamp": "2026-12-17T04:25:49.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "R66-VR49cNCVPaYD",
+   "headline": "Lions blogger concocts diabolical plan to hurt Bears by voting Caleb Williams into the Pro Bowl, but it might backfire",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/lions-blogger-concocts-diabolical-plan-to-hurt-bears-by-voting-caleb-williams-into-the-pro-bowl-but-it-might-backfire-041917456.html",
+   "timestamp": "2026-12-17T04:18:03.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "CHI",
+    "DET"
+   ]
+  },
+  {
+   "id": "dznI0pFpnrx1r5lw",
+   "headline": "Buccaneers Holding Out Hope For RB Bucky Irving",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/buccaneers-holding-out-hope-for-rb-bucky-irving",
+   "timestamp": "2026-12-17T03:22:13.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "bucky-irving"
+   ],
+   "team_abbrs": [
+    "TB"
+   ]
+  },
+  {
+   "id": "nE5oPeMqx1-wdoH9",
+   "headline": "Riq Woolen revenge game in Seahawks-Eagles? It’s probably not happening.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/riq-woolen-revenge-game-seahawks-031714287.html",
+   "timestamp": "2026-12-17T03:17:14.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
+   ]
+  },
+  {
+   "id": "o7CxwgS7xN01YIT6",
+   "headline": "Jaxon Smith-Njigba sits out Wednesday's practice",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-sits-wednesdays-024923601.html",
+   "timestamp": "2026-12-17T02:49:23.000Z",
+   "category": "practice",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ]
+  },
   {
    "id": "RmKtpNMRqPjrZcjT",
    "headline": "Matthew Stafford a full go at practice Wednesday",
@@ -123,6 +280,18 @@
    "team_abbrs": [
     "DAL",
     "LAR"
+   ]
+  },
+  {
+   "id": "TMzAwf0e5mEYmh8W",
+   "headline": "Seahawks-Eagles injury report: Abe Lucas, Jarran Reed take big steps toward return",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-eagles-injury-report-abe-005553547.html",
+   "timestamp": "2026-12-17T00:55:53.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
    ]
   },
   {
@@ -825,19 +994,6 @@
    ]
   },
   {
-   "id": "H4V5pNFlco-w1WIx",
-   "headline": "Latest On Bill Belichick’s NFL Path; Buccaneers, Texans Join Cowboys On Radar?",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/latest-on-bill-belichicks-nfl-path-buccaneers-texans-join-cowboys-on-radar",
-   "timestamp": "2026-12-16T21:35:36.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "HOU",
-    "TB"
-   ]
-  },
-  {
    "id": "N5C3B_lEpRXbiPzw",
    "headline": "Cowboys Injuries: Only one Dallas player does not practice on Wednesday",
    "source": "Yahoo Sports",
@@ -1160,17 +1316,6 @@
    ]
   },
   {
-   "id": "Fe_EQaNstXIS3K5m",
-   "headline": "Anthony Richardson Wants To Stay With Colts",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/anthony-richardson-wants-to-stay-with-colts",
-   "timestamp": "2026-12-16T19:04:29.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
    "id": "8NJcloLXRoDk1YXs",
    "headline": "'Freaky Friday' NFL-edition: Steelers are king of dumpster-fire losses, Ravens could further prove it",
    "source": "CBS Sports",
@@ -1230,20 +1375,6 @@
    ]
   },
   {
-   "id": "AZbh1rcFPn6QZAAI",
-   "headline": "Buccaneers RB Bucky Irving To Retire?",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/buccaneers-rb-bucky-irving-to-retire",
-   "timestamp": "2026-12-16T17:33:36.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bucky-irving"
-   ],
-   "team_abbrs": [
-    "TB"
-   ]
-  },
-  {
    "id": "M7OumBPV1xtxGM_r",
    "headline": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North",
    "source": "CBS Sports",
@@ -1275,17 +1406,6 @@
    "category": "breaking",
    "team_abbrs": [
     "IND"
-   ]
-  },
-  {
-   "id": "ZueI_BI9SihAEzJD",
-   "headline": "Latest On Eagles HC Nick Sirianni; DC Vic Fangio Plans To Coach In 2027",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/latest-on-eagles-hc-nick-sirianni-dc-vic-fangio-plans-to-coach-in-2027",
-   "timestamp": "2026-12-16T15:58:59.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
    ]
   },
   {
@@ -1643,123 +1763,6 @@
    "team_abbrs": [
     "BUF",
     "DEN"
-   ]
-  },
-  {
-   "id": "MbCEkPVFd47smFSy",
-   "headline": "Lions scouting report: Vikings will test Detroit’s trenches",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-scouting-report-vikings-test-133000818.html",
-   "timestamp": "2026-12-16T13:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "2RBRIFMSNBvM5IRi",
-   "headline": "Miami Dolphins fan confidence survey: Week 15 vs. Green Bay Packers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-fan-confidence-survey-133000879.html",
-   "timestamp": "2026-12-16T13:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB",
-    "MIA"
-   ]
-  },
-  {
-   "id": "azTVuA1DL2AGnjRN",
-   "headline": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
-   "timestamp": "2026-12-16T13:23:30.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bucky-irving"
-   ],
-   "team_abbrs": [
-    "TB"
-   ]
-  },
-  {
-   "id": "AzzuDFosNZbLoMhk",
-   "headline": "Carolina Panthers playoff rooting guide: Week 15",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-playoff-rooting-guide-130000664.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CAR"
-   ]
-  },
-  {
-   "id": "a39pw5rCtNrD2bqo",
-   "headline": "Week 15 AP NFL Power Rankings: Chiefs are the biggest fallers this week",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/week-15-ap-nfl-power-130000909.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC"
-   ]
-  },
-  {
-   "id": "ZtgbU-yk6PuhmZEu",
-   "headline": "Broncos at Raiders preview: Denver hunts for a sweep",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-raiders-preview-denver-hunts-130000070.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "LV"
-   ]
-  },
-  {
-   "id": "uFteJt8dxf0dgRHJ",
-   "headline": "Patriots’ once-foundational pairing split up with Christian Barmore release",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-once-foundational-pairing-split-130000579.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
-   "id": "TifLsYK2ireM-xOG",
-   "headline": "New Orleans Saints News: Several Saints rank high in Pro Bowl voting",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/orleans-saints-news-several-saints-130000033.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "lCXXgcgqIrM6bD_-",
-   "headline": "There’s still time, but the Colts essentially set two first-round picks on fire",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/still-time-colts-essentially-set-130000251.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "6VywX6KaixkttLuu",
-   "headline": "Was the officiating for Bills at Packers really that bad?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/officiating-bills-packers-really-bad-130000945.html",
-   "timestamp": "2026-12-16T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "GB"
    ]
   }
  ]
