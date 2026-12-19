@@ -1,8 +1,358 @@
 {
  "schema_version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "aHyGm4JCgb5o0Aip",
+   "headline": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+   "timestamp": "2026-12-19T05:29:27.000Z",
+   "category": "injury",
+   "player_ids": [
+    "jahmyr-gibbs"
+   ],
+   "team_abbrs": [
+    "DET",
+    "LAR"
+   ]
+  },
+  {
+   "id": "n9fHQTSS5nYi3TzO",
+   "headline": "NFL predictions: New York Jets face the Arizona Cardinals as another lost season winds down",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-york-jets-face-051844437.html",
+   "timestamp": "2026-12-19T05:18:44.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "FZRjyn-45lTLtJ56",
+   "headline": "Giants debuting injury-necessitated offensive line shake-up against Browns",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-debuting-injury-necessitated-offensive-040958981.html",
+   "timestamp": "2026-12-19T04:09:58.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "CLE",
+    "NYG"
+   ]
+  },
+  {
+   "id": "7f2nywCqFXd2LH4q",
+   "headline": "C.J. Gardner-Johnson Takes High School Defensive Coordinator Job",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/c-j-gardner-johnson-takes-high-school-defensive-coordinator-job",
+   "timestamp": "2026-12-19T03:23:24.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "juwan-johnson"
+   ]
+  },
+  {
+   "id": "-TMM89H5sN3wqODE",
+   "headline": "Sean McVay addresses speculation over future with Rams",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-addresses-speculation-over-024148919.html",
+   "timestamp": "2026-12-19T02:41:48.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "YSl_AAiplFU03ZVH",
+   "headline": "Giants fans are ready to answer Abdul Carter’s call to action — and lose their voices",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-fans-ready-answer-abdul-021922771.html",
+   "timestamp": "2026-12-19T02:19:22.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "h-hRaTKNmtY5PztM",
+   "headline": "Arizona State WR Reed Harris Declares For 2027 NFL Draft",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/arizona-state-wr-reed-harris-declares-for-2027-nfl-draft",
+   "timestamp": "2026-12-19T02:16:17.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "yTM2PuoyCw2HQy31",
+   "headline": "Former NFL QB Derek Carr named head coach of California high school team",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/former-nfl-qb-derek-carr-021454705.html",
+   "timestamp": "2026-12-19T02:14:54.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "3ii5USSsx3PHO36J",
+   "headline": "Minor NFL Transactions: 12/18/26",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-18-26",
+   "timestamp": "2026-12-19T02:02:28.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "49YX663RxLiPFNL3",
+   "headline": "Cam Skattebo laughs off dad’s deleted Giants post — but doesn’t completely disagree",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-laughs-off-dad-015645250.html",
+   "timestamp": "2026-12-19T01:56:45.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ],
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "zERDzzF0VyLEoZ8P",
+   "headline": "NFL Practice Squad Updates: 12/18/26",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-updates-12-18-26",
+   "timestamp": "2026-12-19T01:52:46.000Z",
+   "category": "practice"
+  },
+  {
+   "id": "SyfsmzoV2e1VtQDj",
+   "headline": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-saints-final-injury-014201098.html",
+   "timestamp": "2026-12-19T01:42:01.000Z",
+   "category": "injury",
+   "player_ids": [
+    "bucky-irving"
+   ],
+   "team_abbrs": [
+    "NO",
+    "TB"
+   ]
+  },
+  {
+   "id": "7PSO75cpChNeRTl6",
+   "headline": "Cleveland Browns vs. New York Giants Week 15 TV Map",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-york-giants-012610473.html",
+   "timestamp": "2026-12-19T01:26:10.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "NYG"
+   ]
+  },
+  {
+   "id": "29T6XIdmcKdQi6_h",
+   "headline": "5 quick hitters with Big Blue View: What do the Giants have in J.J. McCarthy and Cam Skattebo?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/5-quick-hitters-big-blue-012212264.html",
+   "timestamp": "2026-12-19T01:22:12.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ],
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "99DwRrVOm2Cm-hsA",
+   "headline": "Giants tried to poach PK Justin Tucker from the Kansas City Chiefs",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-tried-poach-pk-justin-010349625.html",
+   "timestamp": "2026-12-19T01:03:49.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC",
+    "NYG"
+   ]
+  },
+  {
+   "id": "DpQBSRsJ5jq0lcQD",
+   "headline": "Browns vs. Giants Week 15 picks: Cleveland and New York are both getting respect",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/browns-vs-giants-week-15-010103094.html",
+   "timestamp": "2026-12-19T01:01:03.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "NYG"
+   ]
+  },
+  {
+   "id": "kEpLQ2-LWd-c7HUn",
+   "headline": "Bears vs. Bills: How to Watch, Odds, Previews, Milestones and More",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-vs-bills-watch-odds-010000894.html",
+   "timestamp": "2026-12-19T01:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "k3EP7FWS8ByUyxnx",
+   "headline": "Miami Dolphins Discussion: Week 15 Game Vs Green Bay Packers Predictions Edition",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-15-010000330.html",
+   "timestamp": "2026-12-19T01:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB",
+    "MIA"
+   ]
+  },
+  {
+   "id": "ZK4pc8WXX8zkBQhp",
+   "headline": "Survey results: Seahawks fans back Jaxon Smith-Njigba to break Megatron’s yardage record",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/survey-results-seahawks-fans-back-005812318.html",
+   "timestamp": "2026-12-19T00:58:12.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ],
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "RaJOUywFkndSxrDY",
+   "headline": "Steelers Try Out Six Kickers, Add Michael Badgley To Practice Squad",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/steelers-try-out-six-kickers-add-michael-badgley-to-practice-squad",
+   "timestamp": "2026-12-19T00:58:00.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "PIT"
+   ]
+  },
+  {
+   "id": "n4n4SW7-IIxRhLll",
+   "headline": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+   "timestamp": "2026-12-19T00:39:50.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI",
+    "DET",
+    "MIN"
+   ]
+  },
+  {
+   "id": "p2s0vr6qS99a16yu",
+   "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+   "timestamp": "2026-12-19T00:37:43.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen",
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "WcB9vXPKStYsMXjR",
+   "headline": "Cowboys fans decide on a big 2027 free agent question",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cowboys-fans-decide-big-2027-003000423.html",
+   "timestamp": "2026-12-19T00:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "W-72gYQJX6x7YV0g",
+   "headline": "Myles Garrett looking forward to ‘mean mugging’ with a win over Cowboys",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-looking-forward-mean-001624585.html",
+   "timestamp": "2026-12-19T00:16:24.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "Tuszdy90Cil-eZ7m",
+   "headline": "313-pound Jowon Briggs is the latest standout on Jets defense",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/313-pound-jowon-briggs-latest-001148938.html",
+   "timestamp": "2026-12-19T00:11:48.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYJ"
+   ]
+  },
+  {
+   "id": "QAkJUWwENkoKiEH7",
+   "headline": "NFL unveils Super Bowl 61 Girls High School Flag Football Showcase roster",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/nfl-unveils-super-bowl-61-000824933.html",
+   "timestamp": "2026-12-19T00:08:24.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "jC-W7TrrX1czN2zw",
+   "headline": "Bills vs. Bears in Week 15 should bring plenty of fireworks",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-week-15-000823235.html",
+   "timestamp": "2026-12-19T00:08:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "hSUFY30iKCPkPjLT",
+   "headline": "What is your confidence level as Rams face Cowboys?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/confidence-level-rams-face-cowboys-000700864.html",
+   "timestamp": "2026-12-19T00:07:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL",
+    "LAR"
+   ]
+  },
+  {
+   "id": "_HAdNaNj3N3ZHM7d",
+   "headline": "5 Bills to watch vs. Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/5-bills-watch-vs-bears-000000796.html",
+   "timestamp": "2026-12-19T00:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "We2VoGIlG9kUQFZQ",
+   "headline": "David Bailey has impressed Jets as he nears NFL history — but his focus hasn’t wavered",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/david-bailey-impressed-jets-nears-235840482.html",
+   "timestamp": "2026-12-18T23:58:40.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYJ"
+   ]
+  },
   {
    "id": "Kx4YhekxDPktoIbW",
    "headline": "Ravens To Activate K Tyler Loop, Waive Riley Patterson",
@@ -15,6 +365,20 @@
    ],
    "team_abbrs": [
     "BAL"
+   ]
+  },
+  {
+   "id": "Ej4BAxwu_g36nRgP",
+   "headline": "Trevor Lawrence to miss Week 15 with concussion in Jaguars crusher",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-miss-week-15-235022683.html",
+   "timestamp": "2026-12-18T23:50:22.000Z",
+   "category": "injury",
+   "player_ids": [
+    "trevor-lawrence"
+   ],
+   "team_abbrs": [
+    "JAX"
    ]
   },
   {
@@ -96,22 +460,6 @@
    "team_abbrs": [
     "PHI",
     "SEA"
-   ]
-  },
-  {
-   "id": "p2s0vr6qS99a16yu",
-   "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
-   "timestamp": "2026-12-18T23:00:18.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "josh-allen",
-    "caleb-williams"
-   ],
-   "team_abbrs": [
-    "BUF",
-    "CHI"
    ]
   },
   {
@@ -1442,361 +1790,6 @@
    "team_abbrs": [
     "IND",
     "TEN"
-   ]
-  },
-  {
-   "id": "A9k0xsO1Z-PVHaDS",
-   "headline": "Jaguars games as Christmas movies",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-games-christmas-movies-140400026.html",
-   "timestamp": "2026-12-18T14:04:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "JAX"
-   ]
-  },
-  {
-   "id": "BIPIL6v5YCspunBT",
-   "headline": "How many kickers will Rams use against Cowboys?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/many-kickers-rams-against-cowboys-140100845.html",
-   "timestamp": "2026-12-18T14:01:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "LAR"
-   ]
-  },
-  {
-   "id": "5kJTVf23lfVcHIHe",
-   "headline": "Bills news: Key matchups to know and players to watch vs. Bears",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-news-key-matchups-know-140047307.html",
-   "timestamp": "2026-12-18T14:00:47.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "YSWBFoQhrUjx6LgI",
-   "headline": "Vance Joseph and Broncos’ defense preparing for rematch versus Raiders",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/vance-joseph-broncos-defense-preparing-140000632.html",
-   "timestamp": "2026-12-18T14:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "LV"
-   ]
-  },
-  {
-   "id": "DmF9rbR1yYm7a6eC",
-   "headline": "Detroit Lions vs. Minnesota Vikings preview, prediction: On Paper",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-vs-minnesota-vikings-140000615.html",
-   "timestamp": "2026-12-18T14:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "ZEvDi_U-GkKqGmQ6",
-   "headline": "The strange failure despite a historic Cowboys offense",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/strange-failure-despite-historic-cowboys-140000483.html",
-   "timestamp": "2026-12-18T14:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "bE-vXDM4XmeYkIEo",
-   "headline": "Saints vs. Bucs Prediction: Righting the Ship or Sinking in the NFC South",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/saints-vs-bucs-prediction-righting-140000590.html",
-   "timestamp": "2026-12-18T14:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "uEF5PwvE1AUMd0ww",
-   "headline": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
-   "timestamp": "2026-12-18T13:51:30.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "josh-allen",
-    "caleb-williams"
-   ],
-   "team_abbrs": [
-    "WAS"
-   ]
-  },
-  {
-   "id": "vjzOAQTJJUJW44bC",
-   "headline": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
-   "timestamp": "2026-12-18T13:46:43.000Z",
-   "category": "injury",
-   "player_ids": [
-    "mike-evans"
-   ]
-  },
-  {
-   "id": "xuXELO4RQJx1XvAo",
-   "headline": "Packers’ familiarity with Dolphins cuts both ways",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-familiarity-dolphins-cuts-both-134000870.html",
-   "timestamp": "2026-12-18T13:40:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB",
-    "MIA"
-   ]
-  },
-  {
-   "id": "hPFn5qicAUvFg7lW",
-   "headline": "Browns schedule, playoffs: Week 15 versus Giants important, but least important game left",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/browns-schedule-playoffs-week-15-133331334.html",
-   "timestamp": "2026-12-18T13:33:31.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE",
-    "NYG"
-   ]
-  },
-  {
-   "id": "pXE6dR76BbTeX2-k",
-   "headline": "Chiefs News: George Karlaftis leads the NFL in QB pressures",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-george-karlaftis-leads-133000001.html",
-   "timestamp": "2026-12-18T13:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC"
-   ]
-  },
-  {
-   "id": "j5pk6dafmCKgPda1",
-   "headline": "Bengals vs. Panthers odds, expert picks, and our prediction for Week 15 matchup",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/betting/articles/bengals-vs-panthers-odds-expert-130500573.html",
-   "timestamp": "2026-12-18T13:05:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CAR",
-    "CIN"
-   ]
-  },
-  {
-   "id": "HH8XSdAYymd-1Gj_",
-   "headline": "Question of the Day: Would you rather the Bears be the 2-seed or 5-seed?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/day-rather-bears-2-seed-130000499.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "vOzWIjsePvq9sfYf",
-   "headline": "Richardson is lucky to be playing football, let alone for the Colts",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/richardson-lucky-playing-football-let-130000658.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "gAgMyqHdKv09GBXn",
-   "headline": "Chins up, Giants fans! Your team is leading in a playoff race",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chins-giants-fans-team-leading-130000707.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYG"
-   ]
-  },
-  {
-   "id": "OpLA27KoEHahO0_A",
-   "headline": "Broncos at Raiders 5 questions: What the heck happened against the Chargers?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-raiders-5-questions-heck-130000184.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "LAC",
-    "LV"
-   ]
-  },
-  {
-   "id": "-GGajfxOwMgCnN0s",
-   "headline": "Buccaneers, Saints: Week 15 game preview",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/buccaneers-saints-week-15-game-130000885.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO",
-    "TB"
-   ]
-  },
-  {
-   "id": "fYodeMtpKmWj6xxK",
-   "headline": "Giants vs. Browns: Can the Giants’ offense find traction against the Browns?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-vs-browns-giants-offense-130000244.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE",
-    "NYG"
-   ]
-  },
-  {
-   "id": "8BOXe3TYNW4-OBz0",
-   "headline": "New Orleans Saints News: Jordyn Tyson and Oscar Delp could have big games in Week 15",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/orleans-saints-news-jordyn-tyson-130000842.html",
-   "timestamp": "2026-12-18T13:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "n4n4SW7-IIxRhLll",
-   "headline": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
-   "timestamp": "2026-12-18T12:51:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "W1JTeVlb7iLkupUH",
-   "headline": "NFL odds, picks, predictions: Bears, Rams part of Week 15 parlays for favorites, underdogs",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
-   "timestamp": "2026-12-18T12:45:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "LAR"
-   ]
-  },
-  {
-   "id": "HZf_fDVPkYk8_66U",
-   "headline": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
-   "timestamp": "2026-12-18T12:40:35.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "joe-burrow"
-   ],
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "CIN"
-   ]
-  },
-  {
-   "id": "Q2ZQdqh4N4wQIpS-",
-   "headline": "Kyle Shanahan: I've never heard a stadium as loud for the road team as 49ers fans made SoFi",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-ive-never-heard-100242582.html",
-   "timestamp": "2026-12-18T10:02:42.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "SF"
-   ]
-  },
-  {
-   "id": "d_afENASzO6cvwCP",
-   "headline": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-race-bears-v-100004276.html",
-   "timestamp": "2026-12-18T10:00:04.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "FBNGUzWKoCacQYq5",
-   "headline": "6 teams, 6 flaws: Where Shedeur Sanders' Browns and NFL's wild-card hopefuls could fall short",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/6-teams-6-flaws-where-shedeur-sanders-browns-and-nfls-wild-card-hopefuls-could-fall-short-095446774.html",
-   "timestamp": "2026-12-18T09:54:46.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE"
-   ]
-  },
-  {
-   "id": "MAghSnRvKqnKApOe",
-   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
-   "timestamp": "2026-12-18T09:00:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "O8PJMH61s313Hi6k",
-   "headline": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
-   "timestamp": "2026-12-18T08:19:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "fjCvnvoIa0n1yvJk",
-   "headline": "49ers’ fan invasion of Chargers on another level: ‘Even stronger’ than vs. Rams",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-fan-invasion-chargers-another-080924346.html",
-   "timestamp": "2026-12-18T08:09:24.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAC",
-    "LAR",
-    "SF"
-   ]
-  },
-  {
-   "id": "klofPTMhV5bYYbqr",
-   "headline": "Does former Raiders QB Derek Carr have future as a coach? What to know",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/does-former-raiders-qb-derek-055710996.html",
-   "timestamp": "2026-12-18T05:57:10.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LV"
    ]
   }
  ]
