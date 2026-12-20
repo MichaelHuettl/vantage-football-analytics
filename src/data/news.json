@@ -1,8 +1,624 @@
 {
  "schema_version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "6Z6aE79FwWUv2eRU",
+   "headline": "Luther Burden reawakens with big game in Week 15",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/luther-burden-reawakens-big-game-071751194.html",
+   "timestamp": "2026-12-20T07:17:51.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "luther-burden"
+   ]
+  },
+  {
+   "id": "JYwhWBYNY_ARYBzV",
+   "headline": "The Good, The Bad, and The Ugly: Texas Tech Red Raiders College Football Playoff 2026 Edition",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/articles/good-bad-ugly-texas-tech-070109936.html",
+   "timestamp": "2026-12-20T07:01:09.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LV"
+   ]
+  },
+  {
+   "id": "yv1h4cgvXaiDYzki",
+   "headline": "Buffalo Bills fans’ GIF reactions to Week 15 win over Chicago Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-fans-gif-reactions-064304965.html",
+   "timestamp": "2026-12-20T06:55:37.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "DPVL7WVzqQY2GwJQ",
+   "headline": "Is C.J. Gardner-Johnson looking to reunite with the Bears?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/c-j-gardner-johnson-looking-065526469.html",
+   "timestamp": "2026-12-20T06:55:26.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "juwan-johnson"
+   ],
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "IYcaxPi-cVCbIhUT",
+   "headline": "Bills vs. Bears, Week 15 analysis: Buffalo turns it on after halftime",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-week-15-065323414.html",
+   "timestamp": "2026-12-20T06:53:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "8G7q7XSmkQW6U8re",
+   "headline": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
+   "timestamp": "2026-12-20T06:00:17.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL",
+    "DET",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "OSLhgMYesHzYbsu_",
+   "headline": "Words of Prey, Seahawks-Eagles: Seattle workin’ 9-5",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/words-prey-seahawks-eagles-seattle-054752934.html",
+   "timestamp": "2026-12-20T05:47:52.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
+   ]
+  },
+  {
+   "id": "k6r1Q57QjYmcN7jU",
+   "headline": "Caleb Williams' career-best passing day not enough against Bills",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-career-best-passing-054310429.html",
+   "timestamp": "2026-12-20T05:43:10.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "UxIrqoXAEnwRRowk",
+   "headline": "Luther Burden: Productive performance in loss",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/luther-burden-18548",
+   "timestamp": "2026-12-20T05:41:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "luther-burden"
+   ]
+  },
+  {
+   "id": "Qlf02PE93Z8mCfd8",
+   "headline": "DJ Moore: Season-best showing in win",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/dj-moore-12477",
+   "timestamp": "2026-12-20T05:38:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "dj-moore"
+   ]
+  },
+  {
+   "id": "1wagKVjiOk_T30Aq",
+   "headline": "Just two names left for James Cook III to catch",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/just-two-names-left-james-052816291.html",
+   "timestamp": "2026-12-20T05:28:16.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "james-cook"
+   ]
+  },
+  {
+   "id": "LklDg2OMp-kggAkn",
+   "headline": "The Vikings can move into the NFC North lead on Sunday",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/vikings-move-nfc-north-lead-052238239.html",
+   "timestamp": "2026-12-20T05:22:38.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN"
+   ]
+  },
+  {
+   "id": "my214FjD_L10nPxo",
+   "headline": "Bucky Irving Returns To Buccaneers’ Facility; ‘Positive Communication’ Ongoing Over RB’s Situation",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/bucky-irving-returns-to-buccaneers-facility-positive-communication-ongoing-over-rbs-situation",
+   "timestamp": "2026-12-20T05:11:41.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "bucky-irving"
+   ],
+   "team_abbrs": [
+    "TB"
+   ]
+  },
+  {
+   "id": "70fIwU3cspK3JEtF",
+   "headline": "Bills one win from top AFC seed after key win over Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-one-win-top-afc-050418259.html",
+   "timestamp": "2026-12-20T05:04:18.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "ex2CUk4KthUJWzno",
+   "headline": "What the Bills’ win over the Bears means for the NFL playoff picture",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-win-over-bears-means-050416622.html",
+   "timestamp": "2026-12-20T05:04:16.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "n4n4SW7-IIxRhLll",
+   "headline": "NFL Week 15 expert picks, best bets, odds: Will Vikings get revenge vs. Lions? Take Browns over Giants?",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+   "timestamp": "2026-12-20T05:00:47.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "DET",
+    "MIN",
+    "NYG"
+   ]
+  },
+  {
+   "id": "DeWkqKoadOZa99y4",
+   "headline": "Shorthanded Bears fall to Bills in Shootout",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/shorthanded-bears-fall-bills-shootout-045624597.html",
+   "timestamp": "2026-12-20T04:56:24.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "l1pWvnqeHLfdZx47",
+   "headline": "Where do the Bears stand in the NFC playoff picture after their game Saturday?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-bears-stand-nfc-playoff-045413474.html",
+   "timestamp": "2026-12-20T04:54:13.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "lFt0z_oRRP1g5DXU",
+   "headline": "The 49ers are in first, but what’s the rest of the NFC playoff picture look like?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-first-rest-nfc-playoff-045134774.html",
+   "timestamp": "2026-12-20T04:51:34.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SF"
+   ]
+  },
+  {
+   "id": "ssrRbrmfkQgXnOf2",
+   "headline": "Josh Allen delivers as Bills down Bears in potential Super Bowl preview: Winners, losers",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-delivers-bills-down-044745245.html",
+   "timestamp": "2026-12-20T04:47:45.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "kdJxMu9BsT0aiV6e",
+   "headline": "Bills clinch AFC East with 34-28 win over Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-clinch-afc-east-34-044451893.html",
+   "timestamp": "2026-12-20T04:44:51.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "oWxhXXMIApKUkoDW",
+   "headline": "Buffalo Bills stock report in AFC East Division-clinching victory vs. Chicago Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-stock-report-afc-043925477.html",
+   "timestamp": "2026-12-20T04:39:25.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "wuy8Cx-sFfMnsjh-",
+   "headline": "Were the Patriots eliminated from the AFC East race on Saturday?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html",
+   "timestamp": "2026-12-20T04:35:35.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NE"
+   ]
+  },
+  {
+   "id": "DyFDrgQonYh21dE4",
+   "headline": "The Bills have clinched the AFC East and are in the driver’s seat for the 1 seed",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-clinched-afc-east-driver-043510488.html",
+   "timestamp": "2026-12-20T04:35:10.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "xsxSEMN9K2M5S8Ao",
+   "headline": "How far back of the 1 seed are the Chiefs after Saturday night’s Bills game?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/far-back-1-seed-chiefs-043500994.html",
+   "timestamp": "2026-12-20T04:35:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "KC"
+   ]
+  },
+  {
+   "id": "t-PYY1KrORjUfWV2",
+   "headline": "NFC North standings: How did the Bears game impact the Lions in the NFC playoff picture?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfc-north-standings-did-bears-043457598.html",
+   "timestamp": "2026-12-20T04:34:57.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "DET"
+   ]
+  },
+  {
+   "id": "wTbGwErNgn1RO72B",
+   "headline": "Where the Broncos stand in the AFC playoff picture after the Bills game Saturday",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-043447485.html",
+   "timestamp": "2026-12-20T04:34:47.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "DEN"
+   ]
+  },
+  {
+   "id": "MAghSnRvKqnKApOe",
+   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
+   "timestamp": "2026-12-20T04:31:00.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "IhCkaAqgSgBsNENi",
+   "headline": "Josh Allen's fourth TD throw has Bills back up by 10",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allens-fourth-td-throw-041516729.html",
+   "timestamp": "2026-12-20T04:15:16.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "9rQYYsbMoPcopfbE",
+   "headline": "D'Andre Swift's TD run has Bears back to within 24-21",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dandre-swifts-td-run-bears-040703810.html",
+   "timestamp": "2026-12-20T04:07:03.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "dandre-swift"
+   ],
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "4t5yDghJMqURIy2h",
+   "headline": "NFL Mailbag: Sirianni, LaFleur, Moore, Thibodeaux, Chargers",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/nfl-mailbag-sirianni-lafleur-moore-thibodeaux-chargers",
+   "timestamp": "2026-12-20T04:00:10.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAC"
+   ]
+  },
+  {
+   "id": "HEwESwUo3JPFczZ5",
+   "headline": "Josh Allen throws third TD as Bills take 24-14 lead",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-throws-third-td-035916389.html",
+   "timestamp": "2026-12-20T03:59:16.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "wekL5ROIosSJ1lS8",
+   "headline": "Josh Allen passes Jim Kelly for another Bills franchise record",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-passes-jim-kelly-035638806.html",
+   "timestamp": "2026-12-20T03:56:38.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "BUF"
+   ]
+  },
+  {
+   "id": "fWLgcg2lXAMY-oY2",
+   "headline": "Packers Place DT Karl Brooks On IR",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/packers-place-dt-karl-brooks-on-ir",
+   "timestamp": "2026-12-20T03:38:29.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "tnB4uAOQ44tR_uuG",
+   "headline": "Seahawks get huge playoff boost with win while dealing fatal blow to Eagles",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-huge-playoff-boost-win-033213627.html",
+   "timestamp": "2026-12-20T03:32:13.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
+   ]
+  },
+  {
+   "id": "cvR1XUKqCPmi_aoY",
+   "headline": "Winners and Losers from Seahawks vs. Eagles: Byron Murphy II is gonna get paid",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-vs-eagles-032808290.html",
+   "timestamp": "2026-12-20T03:28:08.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
+   ]
+  },
+  {
+   "id": "NdAAVqLBoIgSGeIO",
+   "headline": "Joe Milton injury: Eagles quarterback gives postgame update",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/joe-milton-injury-eagles-quarterback-032420952.html",
+   "timestamp": "2026-12-20T03:24:20.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "bZgh9viCqTTdSvyc",
+   "headline": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cade-klubnik-grown-much-jets-032234970.html",
+   "timestamp": "2026-12-20T03:22:34.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYJ"
+   ]
+  },
+  {
+   "id": "wKgQFD4AFF29ZnUa",
+   "headline": "Zac Taylor had a great play-calling day vs. the Chiefs, and the balance needs to continue",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/zac-taylor-had-great-play-031851340.html",
+   "timestamp": "2026-12-20T03:18:51.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC"
+   ]
+  },
+  {
+   "id": "NC550RsGW9qHaznW",
+   "headline": "Bears' Dillon Thieneman interception upheld despite fencing response",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-dillon-thieneman-interception-upheld-031134969.html",
+   "timestamp": "2026-12-20T03:11:34.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "FwkcH_Zawu_2LDLy",
+   "headline": "Bears safety Dillon Thieneman ruled out with concussion after controversial interception on Josh Allen is upheld",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/bears-safety-dillon-thieneman-ruled-out-with-concussion-after-controversial-interception-on-josh-allen-is-upheld-032058477.html",
+   "timestamp": "2026-12-20T03:08:29.000Z",
+   "category": "injury",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "Gne9P77qu39Qnwin",
+   "headline": "Bills injuries 2026: In-game updates vs. Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-bears-both-defensive-injuries-014317165.html",
+   "timestamp": "2026-12-20T03:08:01.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "nV4-cHlzkDDdZ6fb",
+   "headline": "Bears dominate first half but lead Bills only 14-9 at halftime",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-dominate-first-half-lead-025655544.html",
+   "timestamp": "2026-12-20T02:56:55.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "aJ1Z9SC9N7h96H1V",
+   "headline": "Jets ready to prove their worth against a flawed Cardinals team",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jets-ready-prove-worth-against-025618890.html",
+   "timestamp": "2026-12-20T02:56:18.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "qyuaJsReKSuTPrKU",
+   "headline": "Minor NFL Transactions: 12/19/26",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-19-26",
+   "timestamp": "2026-12-20T02:49:07.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "MpPZaEDdoLT4fnVZ",
+   "headline": "Seahawks CB Josh Jobe has sprained MCL",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-cb-josh-jobe-sprained-024057915.html",
+   "timestamp": "2026-12-20T02:40:57.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "OC-SvovKDnykyQBT",
+   "headline": "Ravens place WR Devontez Walker on IR, activate K Tyler Loop",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-place-wr-devontez-walker-021249259.html",
+   "timestamp": "2026-12-20T02:12:49.000Z",
+   "category": "injury",
+   "player_ids": [
+    "kenneth-walker",
+    "tyler-loop"
+   ],
+   "team_abbrs": [
+    "BAL"
+   ]
+  },
+  {
+   "id": "GvOZrLzpQ3y3mn-x",
+   "headline": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dj-moore-scores-td-vs-020446506.html",
+   "timestamp": "2026-12-20T02:04:46.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "dj-moore"
+   ],
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "4OAHmn_mbKi-7RUf",
+   "headline": "Dolphins at Packers, Week 15: Opponent Preview",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-packers-week-15-opponent-020000450.html",
+   "timestamp": "2026-12-20T02:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB",
+    "MIA"
+   ]
+  },
+  {
+   "id": "p5bcVuaUUd5HTvTY",
+   "headline": "Slumping Giants defense up for big challenge against surging Browns",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/slumping-giants-defense-big-challenge-015245731.html",
+   "timestamp": "2026-12-20T01:52:45.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE",
+    "NYG"
+   ]
+  },
+  {
+   "id": "WAaKQoI1_ZRVorxn",
+   "headline": "Eagles vs. Seahawks: The good, the bad, and the ugly",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-seahawks-good-bad-014525757.html",
+   "timestamp": "2026-12-20T01:45:25.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI",
+    "SEA"
+   ]
+  },
   {
    "id": "p2s0vr6qS99a16yu",
    "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams, Josh Allen duel in Saturday night showdown",
@@ -85,20 +701,6 @@
    "team_abbrs": [
     "BUF",
     "CHI"
-   ]
-  },
-  {
-   "id": "my214FjD_L10nPxo",
-   "headline": "Bucky Irving Returns To Buccaneers’ Facility; ‘Positive Communication’ Ongoing Over RB’s Situation",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/bucky-irving-returns-to-buccaneers-facility-positive-communication-ongoing-over-rbs-situation",
-   "timestamp": "2026-12-20T01:11:41.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bucky-irving"
-   ],
-   "team_abbrs": [
-    "TB"
    ]
   },
   {
@@ -245,14 +847,6 @@
    "team_abbrs": [
     "LAR"
    ]
-  },
-  {
-   "id": "MAghSnRvKqnKApOe",
-   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
-   "timestamp": "2026-12-20T00:53:00.000Z",
-   "category": "breaking"
   },
   {
    "id": "23OwoGGJxWKMOEsV",
@@ -506,6 +1100,18 @@
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-week-15-inactives-235253853.html",
    "timestamp": "2026-12-19T23:52:53.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "CITI--TRZRNdha-a",
+   "headline": "Bills clinch AFC East and continue to look like a Super Bowl threat as they beat Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/live/bears-bills-score-live-updates-week-15-highlights-stats-235000233.html",
+   "timestamp": "2026-12-19T23:50:00.000Z",
    "category": "breaking",
    "team_abbrs": [
     "BUF",
@@ -1173,602 +1779,6 @@
    "team_abbrs": [
     "ATL",
     "WAS"
-   ]
-  },
-  {
-   "id": "KYFzJZ3hH9CIRf5S",
-   "headline": "Regular-Season Return In Play For Patriots’ Drake Maye",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/regular-season-return-in-play-for-patriots-drake-maye",
-   "timestamp": "2026-12-19T19:30:58.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "drake-maye"
-   ],
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
-   "id": "taMuwlh52qJqA0fh",
-   "headline": "Will the Chiefs keep the same OL for Monday night? ‘We’ll see’",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-keep-same-ol-monday-193000623.html",
-   "timestamp": "2026-12-19T19:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC"
-   ]
-  },
-  {
-   "id": "rf9GxZwxS7PnQlVG",
-   "headline": "Bears go for their first nine-game winning streak since 1985-86",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bears-first-nine-game-winning-192448702.html",
-   "timestamp": "2026-12-19T19:24:48.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "ibf5UGkenzD9SvcT",
-   "headline": "Bills Work Out OL Mekhi Becton",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/bills-work-out-ol-mekhi-becton",
-   "timestamp": "2026-12-19T19:19:41.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF"
-   ]
-  },
-  {
-   "id": "nt_a1rwmVcBuVsRT",
-   "headline": "Patrick Mahomes: No restrictions expected Monday",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/patrick-mahomes-11839",
-   "timestamp": "2026-12-19T19:16:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "patrick-mahomes"
-   ]
-  },
-  {
-   "id": "7ZbV1Ef9iRhFByog",
-   "headline": "Is there a Case for the Colts to Extend Anthony Richardson?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/case-colts-extend-anthony-richardson-191126441.html",
-   "timestamp": "2026-12-19T19:11:26.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "A3xp5Kj3P6ckuT1T",
-   "headline": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
-   "timestamp": "2026-12-19T19:05:25.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bucky-irving"
-   ]
-  },
-  {
-   "id": "BmFGruI3LwfDqOYu",
-   "headline": "Falcons vs. Commanders injury report: DeMarcco Hellams questionable to play on Sunday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-injury-report-190334705.html",
-   "timestamp": "2026-12-19T19:03:34.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "ATL",
-    "WAS"
-   ]
-  },
-  {
-   "id": "TYAg1dLkZ7zyABQk",
-   "headline": "Can the Vikings Get it Done?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/vikings-done-190000368.html",
-   "timestamp": "2026-12-19T19:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIN"
-   ]
-  },
-  {
-   "id": "hvLK51PW-Ou9lYmu",
-   "headline": "Steelers Week 15 keys to victory vs. Ravens",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-week-15-keys-victory-190000160.html",
-   "timestamp": "2026-12-19T19:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BAL",
-    "PIT"
-   ]
-  },
-  {
-   "id": "BoRyrON3g-BH2qLQ",
-   "headline": "Bill Croskey-Merritt among five Commanders key to beating the Falcons in vital Week 15 matchup",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bill-croskey-merritt-among-five-190000369.html",
-   "timestamp": "2026-12-19T19:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ATL",
-    "WAS"
-   ]
-  },
-  {
-   "id": "_aeR599KSggVfh1-",
-   "headline": "Malik Willis activated from IR and is already expected to start vs. Packers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/malik-willis-activated-ir-already-185751293.html",
-   "timestamp": "2026-12-19T18:57:51.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
-   "id": "HDYikBwPKAKe0lY0",
-   "headline": "Dolphins activate Malik Willis for Sunday vs. Packers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-malik-willis-sunday-185114862.html",
-   "timestamp": "2026-12-19T18:51:14.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB",
-    "MIA"
-   ]
-  },
-  {
-   "id": "EC7aTrhfvr6DdD1y",
-   "headline": "Use FanDuel promo code to get $150 bonus bets for College Football Playoff, Bills-Bears, NFL on Saturday",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-for-college-football-playoff-bills-bears-nfl-saturday/",
-   "timestamp": "2026-12-19T18:46:46.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "YcKqCfZjoRcjGVqH",
-   "headline": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
-   "timestamp": "2026-12-19T18:45:35.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "L6QFK-yVnZGQyfGU",
-   "headline": "Bills will outsmart Bears using creative looks out of 11 personnel",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-outsmart-bears-using-creative-184530983.html",
-   "timestamp": "2026-12-19T18:45:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "awsKwLjWS7wCKRzg",
-   "headline": "Philadelphia Eagles Week 15 rooting guide",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/philadelphia-eagles-week-15-rooting-184521799.html",
-   "timestamp": "2026-12-19T18:45:21.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "SBKk6txMtnlfUO5_",
-   "headline": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/prediction/news/bears-vs-bills-odds-nfl-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
-   "timestamp": "2026-12-19T18:42:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "2DfGiJCWNT83rDB0",
-   "headline": "Patriots get good Drake Maye news in battle for playoff spot",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-good-drake-maye-news-184134335.html",
-   "timestamp": "2026-12-19T18:41:34.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "drake-maye"
-   ],
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
-   "id": "dKBk0YkE9XlTh43R",
-   "headline": "Steelers WR sees bright future for Drew Allar",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-wr-sees-bright-future-184052468.html",
-   "timestamp": "2026-12-19T18:40:52.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "VbEApuDTh4IlFH_Y",
-   "headline": "Colts sign kicker Spencer Shrader to contract extension",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/colts-sign-kicker-spencer-shrader-183908187.html",
-   "timestamp": "2026-12-19T18:39:08.000Z",
-   "category": "transaction",
-   "player_ids": [
-    "spencer-shrader"
-   ],
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "B3ntvL7d4y8RhAK0",
-   "headline": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bears-Bills, Seahawks-Eagles on Saturday",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-miami-texas-tech-bears-bills-seahawks-eagles-on-saturday/",
-   "timestamp": "2026-12-19T18:37:54.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "PHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "VAegUpMNoA_RJldP",
-   "headline": "Dolphins activate quarterback Malik Willis — with No. 1 pick in 2027 NFL Draft up for grabs",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-quarterback-malik-willis-183634804.html",
-   "timestamp": "2026-12-19T18:36:34.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "78nXlvUt-hh6Yljg",
-   "headline": "Cowboys at Rams: 3 causes for concern in Los Angeles",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cowboys-rams-3-causes-concern-183000864.html",
-   "timestamp": "2026-12-19T18:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "LAR"
-   ]
-  },
-  {
-   "id": "mob8t8E9XnvgmWCG",
-   "headline": "Dolphins activate QB Malik Willis from IR, will face former Packers team Sunday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-activate-qb-malik-willis-from-ir-will-face-former-packers-team-sunday-182326616.html",
-   "timestamp": "2026-12-19T18:17:59.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "GB",
-    "MIA"
-   ]
-  },
-  {
-   "id": "-wDM_zPILai-LGPS",
-   "headline": "Dolphins To Activate Malik Willis From IR",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/dolphins-to-activate-qb-malik-willis-from-ir",
-   "timestamp": "2026-12-19T18:05:15.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "eDlcp3df0cTWu3iJ",
-   "headline": "Raiders Mailbag: Should general manager John Spytek be on hot seat this offseason?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/raiders-mailbag-general-manager-john-180200654.html",
-   "timestamp": "2026-12-19T18:02:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LV"
-   ]
-  },
-  {
-   "id": "5-6QeA84UPFIJj7M",
-   "headline": "How to watch Commanders vs Falcons: TV, radio, streaming, Week 15 injury report",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/watch-commanders-vs-falcons-tv-180000342.html",
-   "timestamp": "2026-12-19T18:00:00.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "ATL",
-    "WAS"
-   ]
-  },
-  {
-   "id": "esZI5a3x_L3Kkf7b",
-   "headline": "Where to watch Seahawks vs. Eagles for free: Start time, livestream",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/where-watch-seahawks-vs-eagles-180000437.html",
-   "timestamp": "2026-12-19T18:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "dv40NvFGIw0g3YjI",
-   "headline": "Three Things I’m Looking at in the New York Jets vs Arizona Cardinals Game",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/three-things-m-looking-york-180000025.html",
-   "timestamp": "2026-12-19T18:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ARI",
-    "NYJ"
-   ]
-  },
-  {
-   "id": "jjD4fojCjIxR0ftA",
-   "headline": "Colts announce roster moves ahead of Sunday’s road game against Titans",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/colts-announce-roster-moves-ahead-175513235.html",
-   "timestamp": "2026-12-19T17:55:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "IND",
-    "TEN"
-   ]
-  },
-  {
-   "id": "qoY957ZWx1qLV7i2",
-   "headline": "Giants’ Pat Ricard gets candid about carving out career as NFL enforcer: ‘Different identity’",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-pat-ricard-gets-candid-175348628.html",
-   "timestamp": "2026-12-19T17:53:48.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYG"
-   ]
-  },
-  {
-   "id": "plkb9ABc3qOdflYM",
-   "headline": "Eagles-Seahawks Game Preview: 5 questions and answers with the Week 15 enemy",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-seahawks-game-preview-5-175123985.html",
-   "timestamp": "2026-12-19T17:51:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "xtY_BiW2Kc6Zq2WW",
-   "headline": "5Qs, 5As: Seahawks fans wouldn’t be surprised by Riq Woolen’s performance for Eagles",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/5qs-5as-seahawks-fans-wouldn-174222642.html",
-   "timestamp": "2026-12-19T17:42:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "VvtWi0lYkFJ1IoFs",
-   "headline": "Colts announce contract extension with breakout PK Spencer Shrader",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/colts-announce-contract-extension-breakout-173627581.html",
-   "timestamp": "2026-12-19T17:36:27.000Z",
-   "category": "transaction",
-   "player_ids": [
-    "spencer-shrader"
-   ],
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "qgWWUME0fy28C4Hi",
-   "headline": "Eagles News: Zach Ertz talks about Harold Carmichael’s greatness",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-news-zach-ertz-talks-173538243.html",
-   "timestamp": "2026-12-19T17:35:38.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "NTMruagh78MVM0aG",
-   "headline": "Detroit Lions vs Minnesota Vikings Week 15 preview: 3 key stats",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-vs-minnesota-vikings-173000364.html",
-   "timestamp": "2026-12-19T17:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "XUjH78FrJe4qv7PA",
-   "headline": "Eric Bieniemy calls apologetic Travis Kelce’s outburst ‘wrong’ after stunning sideline meltdown",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eric-bieniemy-calls-apologetic-travis-171518277.html",
-   "timestamp": "2026-12-19T17:15:18.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "travis-kelce"
-   ]
-  },
-  {
-   "id": "ryTQTW2J6GYdLz33",
-   "headline": "Colts Sign K Spencer Shrader To Extension",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/colts-sign-k-spencer-shrader-to-extension",
-   "timestamp": "2026-12-19T17:04:53.000Z",
-   "category": "transaction",
-   "player_ids": [
-    "spencer-shrader"
-   ],
-   "team_abbrs": [
-    "IND"
-   ]
-  },
-  {
-   "id": "DpDVfl0iICAGEwAm",
-   "headline": "Michael Irvin says George Pickens wants to stay in Dallas",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/michael-irvin-says-george-pickens-170000742.html",
-   "timestamp": "2026-12-19T17:00:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "george-pickens"
-   ]
-  },
-  {
-   "id": "tA5cXAnuC6BsAW6K",
-   "headline": "How are you feeling about the Chicago Bears’ Super Bowl window?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/feeling-chicago-bears-super-bowl-170000546.html",
-   "timestamp": "2026-12-19T17:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "9r7z4kVhWybakhmb",
-   "headline": "NFL Week 15 betting advice: Eagles-Seahawks pick and props",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/betting/articles/nfl-week-15-betting-advice-164423235.html",
-   "timestamp": "2026-12-19T16:44:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "dMJM0f2hr5c16YOS",
-   "headline": "Cowboys TE Jake Ferguson Suffered Torn PCL, Sprained MCL In Week 9",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/cowboys-te-jake-ferguson-suffered-torn-pcl-sprained-mcl-in-week-9",
-   "timestamp": "2026-12-19T16:39:16.000Z",
-   "category": "injury",
-   "player_ids": [
-    "jake-ferguson"
-   ],
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "LVJyEEOd1wGhcYi6",
-   "headline": "Conflicting reports surface about Greg Rousseau’s availability vs. Bears",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/report-bills-feel-optimistic-greg-162943954.html",
-   "timestamp": "2026-12-19T16:38:32.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "1xa6wY3D9RylNaFG",
-   "headline": "Matthew Stafford must play mistake-free football versus Cowboys",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-must-play-mistake-163227755.html",
-   "timestamp": "2026-12-19T16:32:27.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "matthew-stafford"
-   ],
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "hGJFtAs9ivpl0hac",
-   "headline": "Cam Newton makes bold Tom Brady, Patrick Mahomes career ‘totality’ comparison",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cam-newton-makes-bold-tom-163102646.html",
-   "timestamp": "2026-12-19T16:31:02.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "patrick-mahomes"
-   ]
-  },
-  {
-   "id": "MNrzsDH6PWV8_xXI",
-   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-bears-bills-miami-texas-tech-nfl-betting/",
-   "timestamp": "2026-12-19T16:22:32.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "3zoQFv1aY9p4j3Z9",
-   "headline": "Bills and Bears will battle as near mirror images",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-bears-battle-near-mirror-162008405.html",
-   "timestamp": "2026-12-19T16:20:08.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI"
-   ]
-  },
-  {
-   "id": "HWaDPoK-hzua-D-I",
-   "headline": "Jaguars vs Texans key matchups: Can Ewers attack Houston’s secondary?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-vs-texans-key-matchups-154851862.html",
-   "timestamp": "2026-12-19T15:48:51.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "JAX"
-   ]
-  },
-  {
-   "id": "cNmQeJ3QAHBKI03P",
-   "headline": "Eagles vs. Seahawks Week 15 game information",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-seahawks-week-15-153609136.html",
-   "timestamp": "2026-12-19T15:36:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SEA"
    ]
   }
  ]
