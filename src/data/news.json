@@ -1,8 +1,297 @@
 {
  "schema_version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "A8heXBirHqZA6pHf",
+   "headline": "Bengals Film Room: Joe Burrow’s struggles continue in Carolina",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-film-room-joe-burrow-113000199.html",
+   "timestamp": "2026-12-23T11:30:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "joe-burrow"
+   ],
+   "team_abbrs": [
+    "CIN"
+   ]
+  },
+  {
+   "id": "-T2ouDiN_ONJHq-d",
+   "headline": "The Broncos have been part of some of Buffalo’s best - and worst - memories",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-part-buffalo-best-worst-113000950.html",
+   "timestamp": "2026-12-23T11:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DEN"
+   ]
+  },
+  {
+   "id": "mI-vqMaMfM28LlmA",
+   "headline": "Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-andre-cisco-josh-111017463.html",
+   "timestamp": "2026-12-23T11:10:17.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-downs"
+   ]
+  },
+  {
+   "id": "u0Hj1U0HHsHrjoxK",
+   "headline": "Are there any NFL games on Christmas Eve? Holiday schedule for Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-games-christmas-eve-holiday-110511036.html",
+   "timestamp": "2026-12-23T11:05:11.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "TIB4Sund4PokyFp-",
+   "headline": "Darren Waller on handling uncertainty before Panthers, continuing music",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/darren-waller-handling-uncertainty-panthers-110406500.html",
+   "timestamp": "2026-12-23T11:04:06.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "darren-waller"
+   ],
+   "team_abbrs": [
+    "CAR"
+   ]
+  },
+  {
+   "id": "r2tHfLQorO1nNJh_",
+   "headline": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+   "timestamp": "2026-12-23T11:00:18.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI",
+    "SEA"
+   ]
+  },
+  {
+   "id": "x-iSWvQ1SjdtieAH",
+   "headline": "Giants news: Paulson Adebo injury concern, Colton Hood film review, more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-news-paulson-adebo-injury-110000192.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "HVbQAzvmptCKCXrc",
+   "headline": "Horse Tracks: Injuries abound for the Broncos",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/horse-tracks-injuries-abound-broncos-110000196.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "DEN"
+   ]
+  },
+  {
+   "id": "ZKDUJYhoTPZa4GVF",
+   "headline": "Bengals News: Crunch time for Dax Hill",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-news-crunch-time-dax-110000615.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN"
+   ]
+  },
+  {
+   "id": "638CIATkP6lcS9xF",
+   "headline": "CSC Reacts Survey: Will the Saints defeat the Cardinals on Sunday?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-survey-saints-defeat-110000671.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI",
+    "NO"
+   ]
+  },
+  {
+   "id": "vvZRptMAmxtzA5jv",
+   "headline": "The Cardinals have discovered a hidden roster gem",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cardinals-discovered-hidden-roster-gem-110000711.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI"
+   ]
+  },
+  {
+   "id": "BV3fcn-eWSQ-6Omx",
+   "headline": "Cleveland Browns news: Turning the page to Baltimore",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-turning-page-110000237.html",
+   "timestamp": "2026-12-23T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "V3gcjABclgaJmVGt",
+   "headline": "Caleb Williams rises in Pro Bowl voting after Lions' fan's sneaky plan",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-rises-pro-bowl-103132083.html",
+   "timestamp": "2026-12-23T10:31:32.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "caleb-williams"
+   ],
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "lCRVA8KwaHTxY2GJ",
+   "headline": "Patriots game ball: Who stood out vs. the Chiefs?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-game-ball-stood-vs-100432544.html",
+   "timestamp": "2026-12-23T10:04:32.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC",
+    "NE"
+   ]
+  },
+  {
+   "id": "ihvtIiPdWC9CycLL",
+   "headline": "Tuesday’s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
+   "timestamp": "2026-12-23T09:27:24.000Z",
+   "category": "injury",
+   "player_ids": [
+    "tyler-shough"
+   ],
+   "team_abbrs": [
+    "ARI",
+    "NO"
+   ]
+  },
+  {
+   "id": "0fXYdOKPw9ZYqrbz",
+   "headline": "Texans have lost an NFL-high eight games they were favored to win",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/texans-lost-nfl-high-eight-091614380.html",
+   "timestamp": "2026-12-23T09:16:14.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU"
+   ]
+  },
+  {
+   "id": "IP1JdXHA2lQdHtgq",
+   "headline": "Baseball wants to be the NFL. It should be careful what it wishes for",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/mlb/articles/baseball-wants-nfl-careful-wishes-090031333.html",
+   "timestamp": "2026-12-23T09:00:31.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "xLJcxK_hymisEnIw",
+   "headline": "NFL Christmas week games: Ranking the 4 weekday games by what's on the line",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-week-games-ranking-the-4-weekday-games-by-whats-on-the-line-074236128.html",
+   "timestamp": "2026-12-23T07:42:36.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "kDX0N5QBuu1TXWcH",
+   "headline": "Terms of Colts PK Spencer Shrader’s contract extension revealed",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/terms-colts-pk-spencer-shrader-054036689.html",
+   "timestamp": "2026-12-23T05:40:36.000Z",
+   "category": "transaction",
+   "player_ids": [
+    "spencer-shrader"
+   ],
+   "team_abbrs": [
+    "IND"
+   ]
+  },
+  {
+   "id": "Qocf_Wep7Eb_l8dL",
+   "headline": "Bryce Young Completing Journey From Historically Quick Demotion To High-End QB Payday",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/430222",
+   "timestamp": "2026-12-23T05:19:23.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "bryce-young"
+   ]
+  },
+  {
+   "id": "5c8yu_Hl5zFHlAEi",
+   "headline": "Chicago Bears week 16 power rankings roundup",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-16-power-050000176.html",
+   "timestamp": "2026-12-23T05:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "hogv2WrsGS4tQkF5",
+   "headline": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-worked-qbs-mark-gronowski-044034742.html",
+   "timestamp": "2026-12-23T04:40:34.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PIT"
+   ]
+  },
+  {
+   "id": "HAmEoDnd5f_47ws1",
+   "headline": "George Kittle’s battle back from injury vaults him into Comeback Player of Year conversation",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/george-kittle-battle-back-injury-043420775.html",
+   "timestamp": "2026-12-23T04:34:20.000Z",
+   "category": "injury",
+   "player_ids": [
+    "george-kittle"
+   ]
+  },
+  {
+   "id": "x1lPdAH_722qokaN",
+   "headline": "Falcons To Start Daniel Jones In Week 16",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/falcons-to-start-daniel-jones-in-week-16",
+   "timestamp": "2026-12-23T04:30:32.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "daniel-jones"
+   ],
+   "team_abbrs": [
+    "ATL"
+   ]
+  },
+  {
+   "id": "7M0EAe8J_4jjnkzI",
+   "headline": "Youth hockey player stuns everyone at Penguins game by calling for Steelers to fire Mike McCarthy",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/youth-hockey-player-stuns-everyone-042854064.html",
+   "timestamp": "2026-12-23T04:28:54.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PIT"
+   ]
+  },
   {
    "id": "W6WwJAXBt4PLYr4G",
    "headline": "Bears Week 16 Confidence Survey",
@@ -49,7 +338,7 @@
   },
   {
    "id": "i5kwk-CXiUZxKIin",
-   "headline": "What can Steelers expect from Will Howard’s debut? From footwork shift to processing, Howard’s QB coach compares him to Brock Purdy",
+   "headline": "What can Steelers expect from Will Howard's debut? From footwork shift to processing, Howard's QB coach compares him to Brock Purdy",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/article/what-can-steelers-expect-from-will-howards-debut-from-footwork-shift-to-processing-howards-qb-coach-compares-him-to-brock-purdy-024630033.html",
    "timestamp": "2026-12-23T02:46:30.000Z",
@@ -169,17 +458,6 @@
    "category": "breaking",
    "team_abbrs": [
     "DAL"
-   ]
-  },
-  {
-   "id": "Qocf_Wep7Eb_l8dL",
-   "headline": "Bryce Young Completing Journey From Historically Quick Demotion To High-End QB Payday",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/430222",
-   "timestamp": "2026-12-23T01:19:23.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bryce-young"
    ]
   },
   {
@@ -1459,288 +1737,6 @@
    "team_abbrs": [
     "ATL",
     "TB"
-   ]
-  },
-  {
-   "id": "7klgIHiY3qUxl2PX",
-   "headline": "Daniel Jones to start for Falcons on Sunday vs. Buccaneers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-start-falcons-sunday-163253021.html",
-   "timestamp": "2026-12-22T16:32:53.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ],
-   "team_abbrs": [
-    "ATL",
-    "TB"
-   ]
-  },
-  {
-   "id": "mGGOaIe2GckbtFXx",
-   "headline": "Daniel Jones gets another starting chance in free agency audition",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-gets-another-starting-163136365.html",
-   "timestamp": "2026-12-22T16:31:36.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ]
-  },
-  {
-   "id": "bh48Xg9ah6nkAPLe",
-   "headline": "Daniel Jones: Taking over as Atlanta's starter",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/daniel-jones-13491",
-   "timestamp": "2026-12-22T16:31:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ]
-  },
-  {
-   "id": "OGzvjK9q_c-mvizv",
-   "headline": "Daniel Jones will start at QB in Falcons vs. Bucs this week",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-start-qb-falcons-163003928.html",
-   "timestamp": "2026-12-22T16:30:03.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ],
-   "team_abbrs": [
-    "ATL"
-   ]
-  },
-  {
-   "id": "tm6XON3_qaMSW3z6",
-   "headline": "10 Thoughts on the NFL, Week 15: Coal and Oranges",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/10-thoughts-nfl-week-15-163000045.html",
-   "timestamp": "2026-12-22T16:30:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "CX-eOMUJtc1k3BGF",
-   "headline": "NFL Week 16 power rankings: Detroit Lions on the rise following sweep of Vikings",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-power-rankings-163000642.html",
-   "timestamp": "2026-12-22T16:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "MIN"
-   ]
-  },
-  {
-   "id": "x1lPdAH_722qokaN",
-   "headline": "Falcons To Start Daniel Jones In Week 16",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/falcons-to-start-daniel-jones-in-week-16",
-   "timestamp": "2026-12-22T16:27:32.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "daniel-jones"
-   ],
-   "team_abbrs": [
-    "ATL"
-   ]
-  },
-  {
-   "id": "CA002hjXc29ya4le",
-   "headline": "NFL flexes 49ers-Eagles out of SNF in Week 17 to showcase AFC playoff teams",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-flexes-49ers-eagles-snf-162636640.html",
-   "timestamp": "2026-12-22T16:26:36.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SF"
-   ]
-  },
-  {
-   "id": "5DIEYKbQ0uZVA70N",
-   "headline": "Ravens WR Rashod Bateman placed on NFL's commissioner exempt list after being indicted on charges for alleged domestic violence incident",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-wr-rashod-bateman-placed-on-nfls-commissioner-exempt-list-after-being-indicted-on-charges-for-alleged-domestic-violence-incident-162442808.html",
-   "timestamp": "2026-12-22T16:24:42.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BAL"
-   ]
-  },
-  {
-   "id": "mFDyIhn3N3vNIMWI",
-   "headline": "NFL announces Flex schedule change for Broncos vs. Patriots in Week 17",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-announces-flex-schedule-change-162359450.html",
-   "timestamp": "2026-12-22T16:23:59.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "NE"
-   ]
-  },
-  {
-   "id": "coP5SGPdfzcWmzJu",
-   "headline": "Eagles’ Week 16 opponent eliminated from playoff contention",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-week-16-opponent-eliminated-162215961.html",
-   "timestamp": "2026-12-22T16:22:15.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "ZboymEnZLjAzELPJ",
-   "headline": "Ravens WR Rashod Bateman Placed On Commissioner’s Exempt List",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/ravens-wr-rashod-bateman-placed-on-commissioners-exempt-list",
-   "timestamp": "2026-12-22T16:21:21.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BAL"
-   ]
-  },
-  {
-   "id": "eEktaNbGAW6lr-kk",
-   "headline": "Broncos-Patriots moved to primetime as NFL flexes Week 17",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-patriots-moved-primetime-nfl-161836387.html",
-   "timestamp": "2026-12-22T16:18:36.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "NE"
-   ]
-  },
-  {
-   "id": "AznrvEOiPKTiJxfq",
-   "headline": "The Bills may go a month between meaningful games after Jaguars flex",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-may-month-between-meaningful-161834868.html",
-   "timestamp": "2026-12-22T16:18:34.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "JAX"
-   ]
-  },
-  {
-   "id": "BMjDrl6HhZwCYw4K",
-   "headline": "Ravens WR Rashod Bateman Indicted In Family Violence Case",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/ravens-wr-rashod-bateman-indicted-in-family-violence-case",
-   "timestamp": "2026-12-22T16:15:41.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BAL"
-   ]
-  },
-  {
-   "id": "jzje-5lC3frnoDKq",
-   "headline": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
-   "timestamp": "2026-12-22T16:14:51.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "hYqRP8GEI3C6HhL-",
-   "headline": "Eagles-49ers game flexed out of Sunday Night Football",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-49ers-game-flexed-sunday-161313130.html",
-   "timestamp": "2026-12-22T16:13:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SF"
-   ]
-  },
-  {
-   "id": "gX7O2Z43_VOfdATK",
-   "headline": "49ers Week 17 game against the Eagles gets moved to a different time slot",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-week-17-game-against-161242654.html",
-   "timestamp": "2026-12-22T16:12:42.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI",
-    "SF"
-   ]
-  },
-  {
-   "id": "GrDmpjN3bWCo7YQ6",
-   "headline": "Chase Brown reportedly in danger of missing Week 16 due to ankle sprain",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/chase-brown-reportedly-in-danger-of-missing-week-16-due-to-ankle-sprain-153313147.html",
-   "timestamp": "2026-12-22T15:33:13.000Z",
-   "category": "injury",
-   "player_ids": [
-    "chase-brown"
-   ]
-  },
-  {
-   "id": "GEK5FvPHKnHe6RpD",
-   "headline": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026/",
-   "timestamp": "2026-12-22T15:25:41.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB",
-    "LAR"
-   ]
-  },
-  {
-   "id": "2SaXRMd7QaVRdBun",
-   "headline": "Vikings To Sign WR Darius Slayton",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/vikings-to-sign-wr-darius-slayton",
-   "timestamp": "2026-12-22T15:25:11.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "MIN"
-   ]
-  },
-  {
-   "id": "iLuZODMuRrpUJDV3",
-   "headline": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
-   "timestamp": "2026-12-22T15:13:06.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET"
-   ]
-  },
-  {
-   "id": "FL0vRF_mXi_InwMK",
-   "headline": "Eagles To Start Tanner McKee In Week 16",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/eagles-to-start-qb-tanner-mckee-in-week-16",
-   "timestamp": "2026-12-22T15:01:34.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "8DUD1tgtuO95U-Mn",
-   "headline": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-   "timestamp": "2026-12-22T15:00:06.000Z",
-   "category": "injury",
-   "player_ids": [
-    "amon-ra-st-brown"
-   ],
-   "team_abbrs": [
-    "DET"
    ]
   }
  ]
