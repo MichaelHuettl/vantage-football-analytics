@@ -1,8 +1,194 @@
 {
  "schema_version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "F7QxVm4ZJaD6nyGN",
+   "headline": "POLL: Should the NFL have games on Christmas?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/poll-nfl-games-christmas-111532817.html",
+   "timestamp": "2026-12-24T11:15:32.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "67Qm9cYCVPismhTS",
+   "headline": "NFL playoff bracket, matchups entering Christmas week games",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-matchups-entering-110535763.html",
+   "timestamp": "2026-12-24T11:05:35.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "L9FoyNd_ti8K_Z82",
+   "headline": "Grading NFL's 10 first-year coaches: Who got tough marks in 2026?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/grading-nfls-10-first-coaches-110514503.html",
+   "timestamp": "2026-12-24T11:05:14.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "zw1AUdmF1slp_nse",
+   "headline": "Is there a 'Thursday Night Football' game tonight? NFL Christmas week schedule",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110244891.html",
+   "timestamp": "2026-12-24T11:02:44.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "4DK8AZlinMm-BvcU",
+   "headline": "NFL Week 16 picks: Seahawks defeat the Rams; Lions beat Giants",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-picks-seahawks-110000031.html",
+   "timestamp": "2026-12-24T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "LAR",
+    "NYG",
+    "SEA"
+   ]
+  },
+  {
+   "id": "YqN14B1tU7cHI581",
+   "headline": "Giants news: Key matchups for Giants-Lions, Arvell Reese, Jaxson Dart, more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-news-key-matchups-giants-110000403.html",
+   "timestamp": "2026-12-24T11:00:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxson-dart"
+   ],
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "p7SkmtuFBO-bzEr4",
+   "headline": "The Bear’s Den: Will the Green Bay Packers be Grinches?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bear-den-green-bay-packers-110000604.html",
+   "timestamp": "2026-12-24T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "B4QeUpcR0hHkvUMe",
+   "headline": "Cleveland Browns news: A tale of two teams headed in opposite directions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-tale-two-110000584.html",
+   "timestamp": "2026-12-24T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "Fyq3qRR0McGqkk-V",
+   "headline": "Cardinals Race to the Bottom 4.0: Can they achieve the first overall pick?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cardinals-race-bottom-4-0-110000651.html",
+   "timestamp": "2026-12-24T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI"
+   ]
+  },
+  {
+   "id": "4D1HnVn1oPDmTthy",
+   "headline": "NFL Christmas games 2026 schedule highlighted by Bills vs. Broncos showdown",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-games-2026-schedule-103055512.html",
+   "timestamp": "2026-12-24T10:30:55.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "DEN"
+   ]
+  },
+  {
+   "id": "CuTJqAQINXAand1k",
+   "headline": "Sick, short-handed and facing Josh Allen. Merry Christmas, Broncos defense | Opinion",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/sick-short-handed-facing-josh-101531124.html",
+   "timestamp": "2026-12-24T10:15:31.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ],
+   "team_abbrs": [
+    "DEN"
+   ]
+  },
+  {
+   "id": "Ai0-TURsW74MaD_e",
+   "headline": "Christian Gonzalez plans to appeal fine for hit on Patrick Mahomes",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/christian-gonzalez-plans-appeal-fine-100000802.html",
+   "timestamp": "2026-12-24T10:00:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "patrick-mahomes"
+   ]
+  },
+  {
+   "id": "R131BbGGZkaFrmgH",
+   "headline": "Josh Allen closing in on 6,000 career rushing yards",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html",
+   "timestamp": "2026-12-24T09:11:57.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ]
+  },
+  {
+   "id": "NPCy419E8Ql2Gpam",
+   "headline": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch Manning with the Saints",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
+   "timestamp": "2026-12-24T05:36:32.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NO"
+   ]
+  },
+  {
+   "id": "GGBpYf39MGSDOQjv",
+   "headline": "Latest On Steelers, Mike McCarthy",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/latest-on-steelers-mike-mccarthy",
+   "timestamp": "2026-12-24T05:35:30.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PIT"
+   ]
+  },
+  {
+   "id": "3I0sq9o9gocxSdz3",
+   "headline": "Jags ‘Prepared’ To Tag WR Parker Washington In Offseason",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/jags-prepared-to-tag-wr-parker-washington-in-offseason",
+   "timestamp": "2026-12-24T05:00:44.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "parker-washington"
+   ]
+  },
+  {
+   "id": "A2dtvf-e8kfh7cT2",
+   "headline": "Are Commanders really over-achieving with a limited roster? – All aTwitter",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/commanders-really-over-achieving-limited-050000421.html",
+   "timestamp": "2026-12-24T05:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "WAS"
+   ]
+  },
   {
    "id": "EDnUC25jh8CiMpMQ",
    "headline": "Buccaneers Hold ‘Optimism’ For Return Of RB Bucky Irving",
@@ -26,6 +212,17 @@
    "category": "breaking",
    "team_abbrs": [
     "GB"
+   ]
+  },
+  {
+   "id": "bv5burufRsZleInk",
+   "headline": "Raiders Sign Aidan O’Connell To Extension",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/raiders-sign-qb-aidan-oconnell-to-3-year-contract-extension",
+   "timestamp": "2026-12-24T03:55:03.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "LV"
    ]
   },
   {
@@ -163,13 +360,17 @@
   },
   {
    "id": "H2tfXDDa1qMtf5Kl",
-   "headline": "Myles Garrett wants to make Sam Darnold see ghosts on Christmas Day",
+   "headline": "Rams’ Myles Garrett reveals plan to disrupt Sam Darnold in must-win Seahawks showdown",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-wants-sam-darnold-012340745.html",
    "timestamp": "2026-12-24T01:23:40.000Z",
    "category": "breaking",
    "player_ids": [
     "sam-darnold"
+   ],
+   "team_abbrs": [
+    "LAR",
+    "SEA"
    ]
   },
   {
@@ -317,17 +518,6 @@
    "team_abbrs": [
     "MIN",
     "WAS"
-   ]
-  },
-  {
-   "id": "GGBpYf39MGSDOQjv",
-   "headline": "Latest On Steelers, Mike McCarthy",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/latest-on-steelers-mike-mccarthy",
-   "timestamp": "2026-12-23T23:35:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
    ]
   },
   {
@@ -1026,17 +1216,6 @@
    ]
   },
   {
-   "id": "bv5burufRsZleInk",
-   "headline": "Raiders Sign QB Aidan O’Connell To 3-Year Contract Extension",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/raiders-sign-qb-aidan-oconnell-to-3-year-contract-extension",
-   "timestamp": "2026-12-23T19:55:03.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "LV"
-   ]
-  },
-  {
    "id": "vb9-q7G2jNUHaaiJ",
    "headline": "Season-Ending Surgery On Table For Lions LT Penei Sewell; C Cade Mays Likely Done For Season",
    "source": "Pro Football Rumors",
@@ -1559,195 +1738,6 @@
    "category": "breaking",
    "team_abbrs": [
     "LAR"
-   ]
-  },
-  {
-   "id": "05d0DDQdmpwHVodl",
-   "headline": "Trevor Lawrence set to practice Wednesday, remains in concussion protocol",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-set-practice-wednesday-163750100.html",
-   "timestamp": "2026-12-23T16:37:50.000Z",
-   "category": "injury",
-   "player_ids": [
-    "trevor-lawrence"
-   ]
-  },
-  {
-   "id": "N4dH8IXvFrJezQX9",
-   "headline": "Eagles News: Landon Dickerson says Jordan Mailata never making a Pro Bowl is “absurd”",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-news-landon-dickerson-says-163336611.html",
-   "timestamp": "2026-12-23T16:33:36.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "32Bpy915_mT23H5w",
-   "headline": "Festivus 2026: Airing our Detroit Lions, NFL grievances",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/festivus-2026-airing-detroit-lions-163000637.html",
-   "timestamp": "2026-12-23T16:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET"
-   ]
-  },
-  {
-   "id": "_z37tf6JOnrbFIXt",
-   "headline": "Steelers tight end terminates contract with team",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-tight-end-terminates-contract-163000308.html",
-   "timestamp": "2026-12-23T16:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "nAccXTdjjmNgspi7",
-   "headline": "Eagles QB Joe Milton Out For Season With High Ankle Sprain",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/eagles-qb-joe-milton-likely-out-for-season-with-high-ankle-sprain",
-   "timestamp": "2026-12-23T16:23:57.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "2918WkeKbzHk98Q_",
-   "headline": "EDGE Kingsley Enagbare Interested In Staying With Jets; Likely To Reach Free Agency?",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/edge-kingsley-enagbare-interested-in-staying-with-jets-likely-to-reach-free-agency",
-   "timestamp": "2026-12-23T16:19:37.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "Lm5gKYcitzZmmpsD",
-   "headline": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
-   "timestamp": "2026-12-23T16:17:51.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "KC"
-   ]
-  },
-  {
-   "id": "3I0sq9o9gocxSdz3",
-   "headline": "Jags ‘Prepared’ To Tag WR Parker Washington In Offseason",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jags-prepared-to-tag-wr-parker-washington-in-offseason",
-   "timestamp": "2026-12-23T15:00:44.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "parker-washington"
-   ]
-  },
-  {
-   "id": "iqAi52-8thIJcxk9",
-   "headline": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
-   "timestamp": "2026-12-23T14:41:31.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NE"
-   ]
-  },
-  {
-   "id": "QRzGjVJEMlZ6huI2",
-   "headline": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
-   "timestamp": "2026-12-23T14:41:07.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE",
-    "DAL",
-    "JAX",
-    "MIN"
-   ]
-  },
-  {
-   "id": "83wlSfqVu0Z972Q1",
-   "headline": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
-   "timestamp": "2026-12-23T14:20:51.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN",
-    "NE"
-   ]
-  },
-  {
-   "id": "r2tHfLQorO1nNJh_",
-   "headline": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "timestamp": "2026-12-23T13:57:15.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "SEA"
-   ]
-  },
-  {
-   "id": "3bbkEuipUDCvAV38",
-   "headline": "AFC playoff picture: Ranking wild card contenders in Week 16 after Patriots stun Chiefs",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16/",
-   "timestamp": "2026-12-23T12:42:10.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC",
-    "NE"
-   ]
-  },
-  {
-   "id": "xxNQ1tYuf9N5bgQo",
-   "headline": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
-   "timestamp": "2026-12-23T12:40:04.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CIN",
-    "DET"
-   ]
-  },
-  {
-   "id": "A8heXBirHqZA6pHf",
-   "headline": "Bengals Film Room: Joe Burrow’s struggles continue in Carolina",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-film-room-joe-burrow-113000199.html",
-   "timestamp": "2026-12-23T11:30:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "joe-burrow"
-   ],
-   "team_abbrs": [
-    "CIN"
-   ]
-  },
-  {
-   "id": "-T2ouDiN_ONJHq-d",
-   "headline": "The Broncos have been part of some of Buffalo’s best - and worst - memories",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-part-buffalo-best-worst-113000950.html",
-   "timestamp": "2026-12-23T11:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DEN"
    ]
   }
  ]
