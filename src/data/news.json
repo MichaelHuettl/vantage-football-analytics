@@ -1,8 +1,324 @@
 {
  "schema_version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "bLlBB9OWb0PfKx4x",
+   "headline": "Green Bay Packers vs. Chicago Bears: How to watch the Christmas Day NFL game",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/green-bay-packers-vs-chicago-bears-how-to-watch-the-christmas-day-nfl-game-113000918.html",
+   "timestamp": "2026-12-25T11:30:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "GB"
+   ]
+  },
+  {
+   "id": "_PzBFC85mmvoGn3X",
+   "headline": "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/buffalo-bills-vs-denver-broncos-how-to-watch-the-christmas-day-nfl-game-111500490.html",
+   "timestamp": "2026-12-25T11:15:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "DEN"
+   ]
+  },
+  {
+   "id": "P58mvnywB7cN8wIk",
+   "headline": "What channel are the NFL Christmas games on? Schedule, start time",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/channel-nfl-christmas-games-schedule-110251570.html",
+   "timestamp": "2026-12-25T11:02:51.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "rS5chKoFu6QVQZtE",
+   "headline": "Who are the announcers for NFL Christmas Day games? Netflix, Fox full list",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/announcers-nfl-christmas-day-games-110051919.html",
+   "timestamp": "2026-12-25T11:00:51.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "Y1aBLgiiKh8VFFGZ",
+   "headline": "Broncos look to make home-field advantage count on Christmas",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-look-home-field-advantage-110000238.html",
+   "timestamp": "2026-12-25T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DEN"
+   ]
+  },
+  {
+   "id": "bcsiCg0rhKHusksy",
+   "headline": "NY Giants news: J.J. McCarthy, Cam Skattebo, more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-j-j-110000508.html",
+   "timestamp": "2026-12-25T11:00:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ],
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "_QmUA63sBfHGEUzu",
+   "headline": "Cleveland Browns news: Merry Christmas to all!",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-merry-christmas-110000091.html",
+   "timestamp": "2026-12-25T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "iMlHP3KGIDKZ04Mw",
+   "headline": "Bengals vs. Colts: How to watch, game time, TV info, online stream, radio, and more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-colts-watch-game-110000833.html",
+   "timestamp": "2026-12-25T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN",
+    "IND"
+   ]
+  },
+  {
+   "id": "mamcEY8tXJ7rANYb",
+   "headline": "Seahawks playoff picture: Odds, remaining schedule, wild-card chances",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/seahawks-playoff-picture-odds-remaining-105942258.html",
+   "timestamp": "2026-12-25T10:59:42.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "7fnM5gIKYjfJO7qM",
+   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+   "timestamp": "2026-12-25T10:48:04.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "i4q7tLNvU_oVhjjF",
+   "headline": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-race-rams-put-104550112.html",
+   "timestamp": "2026-12-25T10:45:50.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "sAsnGOZRtg69Z0O_",
+   "headline": "Will Packers make the playoffs? Odds, remaining schedule, wild-card chances",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/betting/articles/packers-playoffs-odds-remaining-schedule-102918232.html",
+   "timestamp": "2026-12-25T10:29:18.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "O3CTpmosiLQYrSPN",
+   "headline": "Rams playoff picture: Odds, remaining schedule, wild-card chances",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-picture-odds-remaining-102628201.html",
+   "timestamp": "2026-12-25T10:26:28.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "EVMJHdupOz4HUg8i",
+   "headline": "What NFL games are on today? Channels, TV schedule for Week 16 games on Christmas",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-channels-tv-100310328.html",
+   "timestamp": "2026-12-25T10:03:10.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "P6OIF0pLKPk2wuOz",
+   "headline": "Chicago Bears' new 'Rivalries' uniforms a nod to 'Monsters of the Midway' era",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-rivalries-uniforms-nod-100257819.html",
+   "timestamp": "2026-12-25T10:02:57.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "tzt-nIC_kHCzCVt_",
+   "headline": "The Bear’s Den: Bears, Packers to play Christmas game today",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-packers-play-100000677.html",
+   "timestamp": "2026-12-25T10:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "GB"
+   ]
+  },
+  {
+   "id": "1kWlIEhsG0PfOd7j",
+   "headline": "Golden Nuggets: Merry Christmas y’all (and especially to the Packers)",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-merry-christmas-y-100000217.html",
+   "timestamp": "2026-12-25T10:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "yhdKXH5XLItC6mM8",
+   "headline": "NFL and NBA continue their Christmas TV battle. Who is winning?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-nba-continue-christmas-tv-093047910.html",
+   "timestamp": "2026-12-25T09:30:47.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "ixw1YVBmfV2YraU1",
+   "headline": "Zach Ertz was disrespected in what was likely his last home game with the Eagles",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-disrespected-likely-last-080039915.html",
+   "timestamp": "2026-12-25T08:00:39.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "tDcsexVUC6BuFx1Y",
+   "headline": "Eagles vs. Texans: The good, the bad, and the ugly",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-good-bad-064829684.html",
+   "timestamp": "2026-12-25T06:48:29.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "PHI"
+   ]
+  },
+  {
+   "id": "T3UtsjDXTihqTxEH",
+   "headline": "Eagles 2027 first-round pick tracker",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/eagles-2027-first-round-pick-194510753.html",
+   "timestamp": "2026-12-25T06:20:19.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "Fd_M84OtbSjeymNR",
+   "headline": "Eagles don't get Zach Ertz the ball with record in reach, and Tony Gonzalez wasn't happy about it",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/eagles-dont-get-zach-ertz-the-ball-with-record-in-reach-and-tony-gonzalez-wasnt-happy-about-it-060513062.html",
+   "timestamp": "2026-12-25T06:03:28.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "J84r-elw9hqRUm-j",
+   "headline": "Paulson Adebo plotting his Giants return — even if he doesn’t know when it’ll be",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/paulson-adebo-plotting-giants-return-054000426.html",
+   "timestamp": "2026-12-25T05:40:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "o63UkxTe9x8julLs",
+   "headline": "Bears’ Fan Confidence is High for Packers Week",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-fan-confidence-high-packers-053410382.html",
+   "timestamp": "2026-12-25T05:34:10.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "GB"
+   ]
+  },
+  {
+   "id": "PN8wIyigBsFvMB2b",
+   "headline": "Tony Gonzalez got 'sick feeling' over Eagles' 'disrespectful' Zach Ertz snub",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/tony-gonzalez-got-sick-feeling-053211711.html",
+   "timestamp": "2026-12-25T05:32:11.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "EzhIb4K9XlAOFXIc",
+   "headline": "Texans strike in final minute to beat Eagles in rainy Christmas Eve battle",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/texans-strike-final-minute-beat-044230647.html",
+   "timestamp": "2026-12-25T04:42:30.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "PHI"
+   ]
+  },
+  {
+   "id": "gyclgP0sFeUx8avo",
+   "headline": "Colts announce the waiving of former first round veteran backup defensive tackle",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/colts-announce-waiving-former-first-044207136.html",
+   "timestamp": "2026-12-25T04:42:07.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "IND"
+   ]
+  },
+  {
+   "id": "ZM4Ua5nG0j-0cjw2",
+   "headline": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-texans-score-043435016.html",
+   "timestamp": "2026-12-25T04:34:35.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "PHI"
+   ]
+  },
+  {
+   "id": "3tzeiDmZ4HgUaqOX",
+   "headline": "Eagles-Texans final score: Philly loses to Houston in Christmas Eve slopfest",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-live-score-010611341.html",
+   "timestamp": "2026-12-25T04:23:56.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "PHI"
+   ]
+  },
   {
    "id": "Suxp2urYdHPfr78u",
    "headline": "Cowboys reportedly leave game plan vs. Jaguars on bench ahead of Frisco Bowl at practice facility",
@@ -183,18 +499,6 @@
    "category": "breaking",
    "team_abbrs": [
     "NE"
-   ]
-  },
-  {
-   "id": "3tzeiDmZ4HgUaqOX",
-   "headline": "Eagles vs. Texans: Live score updates, highlights, injury news",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-live-score-010611341.html",
-   "timestamp": "2026-12-25T01:06:11.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
    ]
   },
   {
@@ -1128,6 +1432,17 @@
    ]
   },
   {
+   "id": "EBWynibsRR71udQz",
+   "headline": "Whether head coach Nick Sirianni deserves to be fired from Eagles is a different question than whether he will be",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/whether-head-coach-nick-sirianni-deserves-to-be-fired-from-eagles-is-a-different-question-than-whether-he-will-be-050515957.html",
+   "timestamp": "2026-12-24T19:06:06.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "PHI"
+   ]
+  },
+  {
    "id": "9avD9fZwAGG7k4hJ",
    "headline": "Rhamondre Stevenson: Misses practice Thursday",
    "source": "RotoWire",
@@ -1451,336 +1766,6 @@
    ],
    "team_abbrs": [
     "ATL"
-   ]
-  },
-  {
-   "id": "2aIiGU20i2bpiZCh",
-   "headline": "Use FanDuel promo code to get $150 in bonus bets on Texans vs. Eagles, UNLV-San Diego State on Christmas Eve",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-unlv-san-diego-state-christmas-eve/",
-   "timestamp": "2026-12-24T14:52:45.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "kmiMaHHncQSKlOjC",
-   "headline": "Use DraftKings promo code to get $150 bonus bets for Eagles-Texans, Thursday Night Football, NFL Christmas Eve",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-eagles-texans-thursday-night-football-nfl-christmas-eve/",
-   "timestamp": "2026-12-24T14:46:05.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "rPhbPnqEa5kN_CV_",
-   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans on Thursday Night Football",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-thursday-night-football/",
-   "timestamp": "2026-12-24T14:43:58.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "_ubGxRE2CA4miwL4",
-   "headline": "Eagles vs. Texans prediction: Will Houston or Philly snap three-game skid on Christmas Eve?",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/eagles-vs-texans-prediction-how-to-watch-preview-odds-spread/",
-   "timestamp": "2026-12-24T14:39:38.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "GEoi8LHzJ9SSU3PF",
-   "headline": "Seahawks vs. Rams where to watch: TV channel, streaming, prediction for Christmas showdown",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas/",
-   "timestamp": "2026-12-24T14:16:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR",
-    "SEA"
-   ]
-  },
-  {
-   "id": "dagxSOLHkePzguRy",
-   "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026/",
-   "timestamp": "2026-12-24T14:14:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ATL",
-    "CLE"
-   ]
-  },
-  {
-   "id": "XmzeyxLz8kj1cUQt",
-   "headline": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
-   "timestamp": "2026-12-24T14:13:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC",
-    "SF"
-   ]
-  },
-  {
-   "id": "qHdx0G3c8EBXidGd",
-   "headline": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
-   "timestamp": "2026-12-24T13:15:36.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "lamar-jackson"
-   ]
-  },
-  {
-   "id": "KXqjd9sbU63kMsXY",
-   "headline": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
-   "timestamp": "2026-12-24T13:11:57.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "An5547zTgbDbcb-e",
-   "headline": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-   "timestamp": "2026-12-24T12:53:37.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN",
-    "GB",
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "gC3vJ64cEBoVOYeJ",
-   "headline": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
-   "timestamp": "2026-12-24T12:40:12.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
-   "id": "F7QxVm4ZJaD6nyGN",
-   "headline": "POLL: Should the NFL have games on Christmas?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/poll-nfl-games-christmas-111532817.html",
-   "timestamp": "2026-12-24T11:15:32.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "67Qm9cYCVPismhTS",
-   "headline": "NFL playoff bracket, matchups entering Christmas week games",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-matchups-entering-110535763.html",
-   "timestamp": "2026-12-24T11:05:35.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "L9FoyNd_ti8K_Z82",
-   "headline": "Grading NFL's 10 first-year coaches: Who got tough marks in 2026?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/grading-nfls-10-first-coaches-110514503.html",
-   "timestamp": "2026-12-24T11:05:14.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "zw1AUdmF1slp_nse",
-   "headline": "Is there a 'Thursday Night Football' game tonight? NFL Christmas week schedule",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110244891.html",
-   "timestamp": "2026-12-24T11:02:44.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "4DK8AZlinMm-BvcU",
-   "headline": "NFL Week 16 picks: Seahawks defeat the Rams; Lions beat Giants",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-picks-seahawks-110000031.html",
-   "timestamp": "2026-12-24T11:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "LAR",
-    "NYG",
-    "SEA"
-   ]
-  },
-  {
-   "id": "YqN14B1tU7cHI581",
-   "headline": "Giants news: Key matchups for Giants-Lions, Arvell Reese, Jaxson Dart, more",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-news-key-matchups-giants-110000403.html",
-   "timestamp": "2026-12-24T11:00:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "jaxson-dart"
-   ],
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "p7SkmtuFBO-bzEr4",
-   "headline": "The Bear’s Den: Will the Green Bay Packers be Grinches?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bear-den-green-bay-packers-110000604.html",
-   "timestamp": "2026-12-24T11:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
-   "id": "B4QeUpcR0hHkvUMe",
-   "headline": "Cleveland Browns news: A tale of two teams headed in opposite directions",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-tale-two-110000584.html",
-   "timestamp": "2026-12-24T11:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CLE"
-   ]
-  },
-  {
-   "id": "Fyq3qRR0McGqkk-V",
-   "headline": "Cardinals Race to the Bottom 4.0: Can they achieve the first overall pick?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cardinals-race-bottom-4-0-110000651.html",
-   "timestamp": "2026-12-24T11:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ARI"
-   ]
-  },
-  {
-   "id": "4D1HnVn1oPDmTthy",
-   "headline": "NFL Christmas games 2026 schedule highlighted by Bills vs. Broncos showdown",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-games-2026-schedule-103055512.html",
-   "timestamp": "2026-12-24T10:30:55.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "DEN"
-   ]
-  },
-  {
-   "id": "CuTJqAQINXAand1k",
-   "headline": "Sick, short-handed and facing Josh Allen. Merry Christmas, Broncos defense | Opinion",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/sick-short-handed-facing-josh-101531124.html",
-   "timestamp": "2026-12-24T10:15:31.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "josh-allen"
-   ],
-   "team_abbrs": [
-    "DEN"
-   ]
-  },
-  {
-   "id": "Ai0-TURsW74MaD_e",
-   "headline": "Christian Gonzalez plans to appeal fine for hit on Patrick Mahomes",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/christian-gonzalez-plans-appeal-fine-100000802.html",
-   "timestamp": "2026-12-24T10:00:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "patrick-mahomes"
-   ]
-  },
-  {
-   "id": "R131BbGGZkaFrmgH",
-   "headline": "Josh Allen closing in on 6,000 career rushing yards",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html",
-   "timestamp": "2026-12-24T09:11:57.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "josh-allen"
-   ]
-  },
-  {
-   "id": "NPCy419E8Ql2Gpam",
-   "headline": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch Manning with the Saints",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
-   "timestamp": "2026-12-24T05:36:32.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
-   ]
-  },
-  {
-   "id": "GGBpYf39MGSDOQjv",
-   "headline": "Latest On Steelers, Mike McCarthy",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/latest-on-steelers-mike-mccarthy",
-   "timestamp": "2026-12-24T05:35:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "3I0sq9o9gocxSdz3",
-   "headline": "Jags ‘Prepared’ To Tag WR Parker Washington In Offseason",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jags-prepared-to-tag-wr-parker-washington-in-offseason",
-   "timestamp": "2026-12-24T05:00:44.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "parker-washington"
-   ]
-  },
-  {
-   "id": "A2dtvf-e8kfh7cT2",
-   "headline": "Are Commanders really over-achieving with a limited roster? – All aTwitter",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/commanders-really-over-achieving-limited-050000421.html",
-   "timestamp": "2026-12-24T05:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "WAS"
-   ]
-  },
-  {
-   "id": "EDnUC25jh8CiMpMQ",
-   "headline": "Buccaneers Hold ‘Optimism’ For Return Of RB Bucky Irving",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/buccaneers-hold-optimism-for-return-of-rb-bucky-irving",
-   "timestamp": "2026-12-24T04:12:46.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bucky-irving"
-   ],
-   "team_abbrs": [
-    "TB"
    ]
   }
  ]
