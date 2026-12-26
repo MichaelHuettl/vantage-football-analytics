@@ -1,8 +1,533 @@
 {
  "schema_version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "VIxoi08ifAt3wqpY",
+   "headline": "Bears seal play-off spot as Bills close in on AFC top seed",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-seal-play-off-spot-101354854.html",
+   "timestamp": "2026-12-26T10:13:54.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "CHI"
+   ]
+  },
+  {
+   "id": "jed6t1Bb9pa5LSnQ",
+   "headline": "Golden Nuggets: Can Commanders bring the Niners a W for Boxing Day?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-commanders-bring-niners-095700058.html",
+   "timestamp": "2026-12-26T09:57:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "WAS"
+   ]
+  },
+  {
+   "id": "Qh_xxBCFhnwUe3aX",
+   "headline": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-rams-loss-no-091702992.html",
+   "timestamp": "2026-12-26T09:17:02.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "xVYTnbCNhrD2-KCQ",
+   "headline": "How Jaxon Smith-Njigba made more NFL history against the Rams",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-made-more-073515987.html",
+   "timestamp": "2026-12-26T07:35:15.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ],
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "PAiHbCilr--8Pe03",
+   "headline": "Seahawks, on the verge of a playoff berth, relish in Christmas Day win over Rams: 'We're on a roll right now'",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/seahawks-on-the-verge-of-a-playoff-berth-relish-in-christmas-day-win-over-rams-were-on-a-roll-right-now-072230898.html",
+   "timestamp": "2026-12-26T07:13:19.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "hAQ4CqXZcSATrhCJ",
+   "headline": "Jaxon Smith-Njigba continues NFL record push with 121 yards in Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-continues-nfl-070139561.html",
+   "timestamp": "2026-12-26T07:01:39.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ]
+  },
+  {
+   "id": "EHhh7RXXcT2r8yOr",
+   "headline": "Winners and Losers from a glorious Seahawks win over the Rams: JSN is our MVP",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/winners-losers-glorious-seahawks-win-065611723.html",
+   "timestamp": "2026-12-26T06:56:11.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "8Xpqj7hF33S4GOLr",
+   "headline": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+   "timestamp": "2026-12-26T06:35:29.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC",
+    "NYG",
+    "SF"
+   ]
+  },
+  {
+   "id": "cL9VvHVdE5iEof-q",
+   "headline": "Is this the end for Matthew Stafford?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/end-matthew-stafford-061954757.html",
+   "timestamp": "2026-12-26T06:19:54.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ]
+  },
+  {
+   "id": "t12MbSkLf9qKqkeF",
+   "headline": "Matthew Stafford: Ragged performance in Week 16 loss",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+   "timestamp": "2026-12-26T06:16:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ]
+  },
+  {
+   "id": "jNLzrLsUpU7myQBv",
+   "headline": "Sam Darnold: Efficient performance in win",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
+   "timestamp": "2026-12-26T06:10:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "sam-darnold"
+   ]
+  },
+  {
+   "id": "7fnM5gIKYjfJO7qM",
+   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+   "timestamp": "2026-12-26T05:50:00.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "_H5UfiLnRZMbjlY-",
+   "headline": "Kyren Williams: Modest role again in Week 16",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+   "timestamp": "2026-12-26T05:47:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "kyren-williams"
+   ]
+  },
+  {
+   "id": "T0foSYSV_YUM2fW-",
+   "headline": "Controversial play call by Sean McVay for Matthew Stafford continues to age worse",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/controversial-play-call-sean-mcvay-053419317.html",
+   "timestamp": "2026-12-26T05:34:19.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ]
+  },
+  {
+   "id": "PRHuexqoJ4_PIyGz",
+   "headline": "Giants’ Matt Nagy, Texans’ Nick Caley Could Draw HC Interest",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/giants-matt-nagy-texans-nick-caley-could-draw-hc-interest",
+   "timestamp": "2026-12-26T05:29:07.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "HOU",
+    "NYG"
+   ]
+  },
+  {
+   "id": "GojIRv9wWU25M2iV",
+   "headline": "Sean McVay takes blame for Rams' loss after disastrous QB sneak on fourth down: 'This one's on me'",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/sean-mcvay-takes-blame-for-rams-loss-after-disastrous-qb-sneak-on-fourth-down-this-ones-on-me-051721588.html",
+   "timestamp": "2026-12-26T05:17:21.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "qpCUrTRe4tn2Ls3x",
+   "headline": "Seahawks’ pregame tradition goes horribly wrong with scary fan incident",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-pregame-tradition-goes-horribly-051523175.html",
+   "timestamp": "2026-12-26T05:15:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "GwV1iTZfqIswZBNM",
+   "headline": "Sean McVay’s 4th & 1 call haunts Rams in Christmas Day loss",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-4th-1-call-051500462.html",
+   "timestamp": "2026-12-26T05:15:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "AxSmz597FY-KWQj4",
+   "headline": "More On Rams HC Sean McVay’s Future",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/more-on-rams-hc-sean-mcvays-future",
+   "timestamp": "2026-12-26T05:10:44.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "T3cXT23sET03wrn9",
+   "headline": "Bills face down tortured past vs. Broncos – setting stage for bright playoff future",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-face-down-tortured-past-050632276.html",
+   "timestamp": "2026-12-26T05:06:32.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "BUF",
+    "DEN"
+   ]
+  },
+  {
+   "id": "wLDsaEnnnoogt5Ra",
+   "headline": "Winners & Losers: Matthew Stafford throws away Rams season",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/winners-losers-matthew-stafford-throws-045526726.html",
+   "timestamp": "2026-12-26T04:55:26.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ],
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "2FqF7mqEhj2KIc32",
+   "headline": "Rams’ Sean McVay reveals who’s to blame for game-changing sequence",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-reveals-blame-045319986.html",
+   "timestamp": "2026-12-26T04:53:19.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "3nXOXvzMVLyQionv",
+   "headline": "Where the Rams stand in the NFC playoff picture right now",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-rams-stand-nfc-playoff-044724305.html",
+   "timestamp": "2026-12-26T04:47:24.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "z_DwD7V4rFbpV0AB",
+   "headline": "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-seattle-needs-044207179.html",
+   "timestamp": "2026-12-26T04:42:07.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "CnoTDuxXLiJCQGy-",
+   "headline": "Here’s where the Vikings are in the NFC North race after Week 15",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-vikings-nfc-north-race-044146028.html",
+   "timestamp": "2026-12-26T04:41:46.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN"
+   ]
+  },
+  {
+   "id": "iUWZg1KJLTQCnoNf",
+   "headline": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-life-down-hope-043704343.html",
+   "timestamp": "2026-12-26T04:37:04.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR"
+   ]
+  },
+  {
+   "id": "V8SUzUsy1OKE2EDj",
+   "headline": "Sean McVay takes blame for controversial play in Rams' crushing loss to Seahawks",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-deal-rams-another-crushing-043623704.html",
+   "timestamp": "2026-12-26T04:36:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "wDBfhtCHaINBdKF-",
+   "headline": "Where are the Jaguars in the AFC playoff picture after Christmas?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-jaguars-afc-playoff-picture-043423333.html",
+   "timestamp": "2026-12-26T04:34:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "JAX"
+   ]
+  },
+  {
+   "id": "pU3iTLSrfbPxevFT",
+   "headline": "Packers By The Numbers: Stats from the Week 16 loss to the Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-numbers-stats-week-16-043355832.html",
+   "timestamp": "2026-12-26T04:33:55.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "GB"
+   ]
+  },
+  {
+   "id": "UnU35BYiLJnzbOVj",
+   "headline": "The 49ers are in first, but how did Christmas impact their ability to clinch the 1 seed?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-first-did-christmas-impact-215103819.html",
+   "timestamp": "2026-12-26T04:30:32.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SF"
+   ]
+  },
+  {
+   "id": "sig1_-jmLcPsAMPA",
+   "headline": "Where do the Bears stand in the NFC standings after Christmas?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-bears-stand-nfc-standings-220000365.html",
+   "timestamp": "2026-12-26T04:29:54.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "sRrVI9KLBABExQFa",
+   "headline": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-goes-off-042526209.html",
+   "timestamp": "2026-12-26T04:25:26.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ],
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "UBZeFUi2CV9D6aOv",
+   "headline": "Seahawks-Rams score: 10-5! Seahawks on cusp of playoffs after beating the Rams",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-rams-score-10-5-042043525.html",
+   "timestamp": "2026-12-26T04:20:43.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "SDPfOhZvRBnGmU49",
+   "headline": "Updated playoff picture: Lions clinch, Seahawks close in on WC spot",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-clinch-playoff-spot-211149830.html",
+   "timestamp": "2026-12-26T04:19:30.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "SEA"
+   ]
+  },
+  {
+   "id": "L8MWaacBiNsB7gmv",
+   "headline": "There is only one playoff path left for the Green Bay Packers",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/only-one-playoff-path-left-212013455.html",
+   "timestamp": "2026-12-26T04:19:06.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "zknECSTj5Ls7BTN2",
+   "headline": "Matthew Stafford struggles in Week 16 loss",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-struggles-week-16-041759774.html",
+   "timestamp": "2026-12-26T04:17:59.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ]
+  },
+  {
+   "id": "SlCerdTs_toDz6Ff",
+   "headline": "Rams vs. Seahawks final score: Playoff hopes all but crushed",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-vs-seahawks-final-score-041754857.html",
+   "timestamp": "2026-12-26T04:17:54.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "NMpHqA6L-2NzclQQ",
+   "headline": "What Seahawks win over Rams means for playoff picture in Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-win-over-rams-means-041734468.html",
+   "timestamp": "2026-12-26T04:17:34.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "0PJrdGm2-hXfT8h7",
+   "headline": "Rams studs and duds: Matthew Stafford, Sean McVay falter in crushing Christmas Day loss to Seahawks",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-studs-duds-matthew-stafford-041644567.html",
+   "timestamp": "2026-12-26T04:16:44.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "matthew-stafford"
+   ],
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "CANglWye3s-9qJ_R",
+   "headline": "Packers clinch last place in NFC North for the first time since 2005",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-clinch-last-place-nfc-034350384.html",
+   "timestamp": "2026-12-26T03:43:50.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "GB"
+   ]
+  },
+  {
+   "id": "rljH-Yl0zUHF5ZeY",
+   "headline": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/rams-failed-qb-sneak-jaxon-034031918.html",
+   "timestamp": "2026-12-26T03:40:31.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jaxon-smith-njigba"
+   ],
+   "team_abbrs": [
+    "LAR",
+    "SEA"
+   ]
+  },
+  {
+   "id": "CoiTFnM3HJ5YNpJt",
+   "headline": "Trevor Lawrence opens up on life with second child: ‘Got our boy’",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-opens-life-second-033253198.html",
+   "timestamp": "2026-12-26T03:32:53.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "trevor-lawrence"
+   ]
+  },
+  {
+   "id": "4b5eFwrhnzTM7Q9M",
+   "headline": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+   "timestamp": "2026-12-26T03:15:40.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN",
+    "WAS"
+   ]
+  },
+  {
+   "id": "198RTkdHeGo4qZBc",
+   "headline": "NFL predictions: Titans look to win second in a row against the Raiders",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-titans-look-win-030951794.html",
+   "timestamp": "2026-12-26T03:09:51.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "LV",
+    "TEN"
+   ]
+  },
+  {
+   "id": "6_NHHteaLhYmcsey",
+   "headline": "Micah Parsons didn't talk to reporters after loss to Bears",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/micah-parsons-didnt-talk-reporters-030757635.html",
+   "timestamp": "2026-12-26T03:07:57.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
   {
    "id": "uOWWzWiiE90TapOk",
    "headline": "Dalton Kincaid: Hauls in TD in win over Broncos",
@@ -371,14 +896,6 @@
    ]
   },
   {
-   "id": "7fnM5gIKYjfJO7qM",
-   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
-   "timestamp": "2026-12-26T00:50:00.000Z",
-   "category": "breaking"
-  },
-  {
    "id": "SvSLjzzaoeW3aekG",
    "headline": "Broncos vs. Bills: Week 16 Live Christmas Day Fan Discussion",
    "source": "Yahoo Sports",
@@ -478,17 +995,6 @@
    ]
   },
   {
-   "id": "AxSmz597FY-KWQj4",
-   "headline": "More On Rams HC Sean McVay’s Future",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/more-on-rams-hc-sean-mcvays-future",
-   "timestamp": "2026-12-26T00:10:44.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
    "id": "uWGICGqFFzIDxC4H",
    "headline": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
    "source": "Yahoo Sports",
@@ -509,14 +1015,13 @@
   },
   {
    "id": "-URdL2Pxos6zlryK",
-   "headline": "Rams vs. Seahawks score, live updates: Matthew Stafford, Sam Darnold close out Christmas Day slate in primetime; Joe Mixon to start",
+   "headline": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams on brink of elimination from postseason race",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/live/seahawks-rams-score-live-updates-highlights-stats-week-16-christmas-000506278.html",
    "timestamp": "2026-12-26T00:05:06.000Z",
    "category": "breaking",
    "player_ids": [
-    "matthew-stafford",
-    "sam-darnold"
+    "jaxon-smith-njigba"
    ],
    "team_abbrs": [
     "LAR",
@@ -909,17 +1414,6 @@
    ]
   },
   {
-   "id": "sig1_-jmLcPsAMPA",
-   "headline": "Where do the Bears stand in the NFC standings after Christmas?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/where-bears-stand-nfc-standings-220000365.html",
-   "timestamp": "2026-12-25T22:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
    "id": "PzfLpCr9gwGvUUoZ",
    "headline": "CeeDee Lamb keeps getting fined by the NFL and doesn’t know why",
    "source": "Yahoo Sports",
@@ -939,17 +1433,6 @@
    "category": "breaking",
    "player_ids": [
     "jordan-love"
-   ]
-  },
-  {
-   "id": "UnU35BYiLJnzbOVj",
-   "headline": "The 49ers are in first, but how did Christmas impact their ability to clinch the 1 seed?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-first-did-christmas-impact-215103819.html",
-   "timestamp": "2026-12-25T21:51:03.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "SF"
    ]
   },
   {
@@ -1097,17 +1580,6 @@
    ]
   },
   {
-   "id": "L8MWaacBiNsB7gmv",
-   "headline": "There is only one playoff path left for the Green Bay Packers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/only-one-playoff-path-left-212013455.html",
-   "timestamp": "2026-12-25T21:20:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
    "id": "N8f9yw6VT6M4k-bv",
    "headline": "Instant Recap: Packers’ late rally falls just short in 21-19 loss",
    "source": "Yahoo Sports",
@@ -1142,17 +1614,6 @@
    "category": "breaking",
    "team_abbrs": [
     "SF"
-   ]
-  },
-  {
-   "id": "SDPfOhZvRBnGmU49",
-   "headline": "Detroit Lions clinch playoff spot for 3rd time in 4 years",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-clinch-playoff-spot-211149830.html",
-   "timestamp": "2026-12-25T21:11:49.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET"
    ]
   },
   {
@@ -1325,474 +1786,6 @@
    "category": "breaking",
    "team_abbrs": [
     "NE"
-   ]
-  },
-  {
-   "id": "NpIGDE08jCqmgAR6",
-   "headline": "Bears vs. Packers live game message board and fan discussion",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bears-vs-packers-live-game-175638669.html",
-   "timestamp": "2026-12-25T17:56:38.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "JH28xrowZkeW9uJo",
-   "headline": "Steelers To Start Will Howard In Week 16; Mason Rudolph To Miss Rest Of Regular Season",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/steelers-to-start-will-howard-in-week-16",
-   "timestamp": "2026-12-25T17:55:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "ZDgBS2HHPTgLv5Ac",
-   "headline": "Packers vs. Bears Week 16 Live Game Discussion",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-vs-bears-week-16-174500855.html",
-   "timestamp": "2026-12-25T17:45:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "FN3yG1sRP_Umwxd9",
-   "headline": "NFL Christmas Football Triple Header",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-football-triple-header-174500231.html",
-   "timestamp": "2026-12-25T17:45:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "kuevYOJ1VLjxUE2a",
-   "headline": "10 Eagles things I think I think after Christmas Eve loss to Texans",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/10-eagles-things-think-think-174331880.html",
-   "timestamp": "2026-12-25T17:43:31.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "PHI"
-   ]
-  },
-  {
-   "id": "PRHuexqoJ4_PIyGz",
-   "headline": "Giants’ Matt Nagy, Texans’ Nick Caley Could Draw HC Interest",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/giants-matt-nagy-texans-nick-caley-could-draw-hc-interest",
-   "timestamp": "2026-12-25T17:29:07.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "HOU",
-    "NYG"
-   ]
-  },
-  {
-   "id": "An5547zTgbDbcb-e",
-   "headline": "NFL Week 16 picks: Our experts face off on Packers at Bears, Bills at Broncos and more",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
-   "timestamp": "2026-12-25T17:28:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN",
-    "GB"
-   ]
-  },
-  {
-   "id": "ge3C03tA3ObWj234",
-   "headline": "Drake Maye: Could practice during Week 17 prep",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/drake-maye-17673",
-   "timestamp": "2026-12-25T17:22:00.000Z",
-   "category": "practice",
-   "player_ids": [
-    "drake-maye"
-   ]
-  },
-  {
-   "id": "b-GHv8OrwzuSgwN3",
-   "headline": "Giants QB Jaxson Dart, Eagles’ Big Dom spotted together at NJ steakhouse",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-qb-jaxson-dart-eagles-171618673.html",
-   "timestamp": "2026-12-25T17:16:18.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "jaxson-dart"
-   ],
-   "team_abbrs": [
-    "NYG",
-    "PHI"
-   ]
-  },
-  {
-   "id": "4AW-W_rOeofmcIcP",
-   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/",
-   "timestamp": "2026-12-25T17:16:11.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN",
-    "GB"
-   ]
-  },
-  {
-   "id": "4TaC_xgC23mcg55q",
-   "headline": "Use DraftKings promo code to get $150 bonus bets for Packers-Bears, Bills-Broncos, Rams-Seahawks NFL Christmas",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-packers-bears-bills-broncos-rams-seahawks-nfl-christmas/",
-   "timestamp": "2026-12-25T17:14:53.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN",
-    "GB",
-    "LAR",
-    "SEA"
-   ]
-  },
-  {
-   "id": "iM6p--415OtOHK0D",
-   "headline": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Packers vs. Bears, NFL Christmas Day, Week 16",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-55-bonus-packers-vs-bears-nfl-christmas-day-week-16/",
-   "timestamp": "2026-12-25T17:10:04.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "jKO6h3mYPA2MO6g6",
-   "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-packers-bears-bills-broncos-seahawks-rams-nfl/",
-   "timestamp": "2026-12-25T17:07:37.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN",
-    "GB",
-    "LAR",
-    "SEA"
-   ]
-  },
-  {
-   "id": "GTOrPSzzl2oOj7Rs",
-   "headline": "Seahawks fan chat: Bears vs. Packers is massive for the Seahawks’ playoff hopes",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/seahawks-fan-chat-bears-vs-170000909.html",
-   "timestamp": "2026-12-25T17:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB",
-    "SEA"
-   ]
-  },
-  {
-   "id": "aQ2VJ9EESIPBsflP",
-   "headline": "How to watch Commanders vs Vikings: TV, radio, streaming, Week 16 injury report",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/watch-commanders-vs-vikings-tv-170000922.html",
-   "timestamp": "2026-12-25T17:00:00.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "MIN",
-    "WAS"
-   ]
-  },
-  {
-   "id": "NryQBfJ_Tar_Ufgw",
-   "headline": "NFL Christmas tripleheader live discussion, game chat",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-tripleheader-live-discussion-170000010.html",
-   "timestamp": "2026-12-25T17:00:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "g_NNK-UFVdM_x_n5",
-   "headline": "NFL playoff picture: Bears can clinch, Bills and Broncos fight for AFC's No. 1 seed",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bears-clinch-165525883.html",
-   "timestamp": "2026-12-25T16:55:25.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "CHI",
-    "DEN"
-   ]
-  },
-  {
-   "id": "O9A07wQ2pIpnbs8a",
-   "headline": "Packers vs. Bears picks, odds, prediction, time: Betting preview, best bets for Christmas Day NFL Week 16",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16/",
-   "timestamp": "2026-12-25T16:55:08.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "Y7ZFyGhmh-Bm-kje",
-   "headline": "Packers' Micah Parsons shows up to Christmas Day game in Grinch costume",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-micah-parsons-shows-christmas-164756428.html",
-   "timestamp": "2026-12-25T16:47:56.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
-   "id": "tNliwfMAAXKCNmq6",
-   "headline": "Week 16 inactives for Bears",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/week-16-inactives-bears-164523487.html",
-   "timestamp": "2026-12-25T16:45:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI"
-   ]
-  },
-  {
-   "id": "DB6qbjruF5q7aSPD",
-   "headline": "Packers DT Warren Brinson active for first time this season, will play vs. Bears",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-dt-warren-brinson-active-164405249.html",
-   "timestamp": "2026-12-25T16:44:05.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "EKwUrmIHE0qehx3J",
-   "headline": "Exorcising of “playoff” demons begins today for these Bills",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/exorcising-playoff-demons-begins-today-164107538.html",
-   "timestamp": "2026-12-25T16:41:07.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF"
-   ]
-  },
-  {
-   "id": "juY5pWkdvhKcF-fK",
-   "headline": "Packers Inactives: MarShawn Lloyd and Aaron Banks will play vs. the Bears",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/packers-inactives-marshawn-lloyd-aaron-163825655.html",
-   "timestamp": "2026-12-25T16:38:25.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "cGuVLlBM7MgrgREz",
-   "headline": "Bears clinch playoff spot as they hold on to beat Packers, whose postseason chances are dwindling",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/live/bears-packers-score-live-updates-highlights-stats-week-16-christmas-day-163759082.html",
-   "timestamp": "2026-12-25T16:37:59.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "6qY1x5z_A4YtmUbr",
-   "headline": "Week 16 inactives for Packers",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/week-16-inactives-packers-163722469.html",
-   "timestamp": "2026-12-25T16:37:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "GB"
-   ]
-  },
-  {
-   "id": "NDr1zCH5iK9mUfaW",
-   "headline": "Bears-Packers Inactives: Dillon Thieneman will play",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bears-packers-inactives-dillon-thieneman-163616542.html",
-   "timestamp": "2026-12-25T16:36:16.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "fXwaLzoArAaBoHyj",
-   "headline": "Commanders Christmas wishes: run the ball; score early; force turnovers - Daily Slop",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/commanders-christmas-wishes-run-ball-161500894.html",
-   "timestamp": "2026-12-25T16:15:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "WAS"
-   ]
-  },
-  {
-   "id": "de9ingl_8wnscy3g",
-   "headline": "Bills fans confident Buffalo will defeat Denver Broncos on Christmas Day",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-fans-confident-buffalo-defeat-161403827.html",
-   "timestamp": "2026-12-25T16:14:03.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "DEN"
-   ]
-  },
-  {
-   "id": "985v9-5z0wUTfPij",
-   "headline": "Pats’ Drake Maye Could Return In Week 18",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/pats-drake-maye-could-return-in-week-18",
-   "timestamp": "2026-12-25T16:09:15.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "drake-maye"
-   ]
-  },
-  {
-   "id": "CgOe09QE7ZtVqP9i",
-   "headline": "Raiders-Titans Week 16: 5 things to watch",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/raiders-titans-week-16-5-160100170.html",
-   "timestamp": "2026-12-25T16:01:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LV",
-    "TEN"
-   ]
-  },
-  {
-   "id": "jqtKfVyORAZhkRYT",
-   "headline": "10 Cowboys Christmas miracles we need to see",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/10-cowboys-christmas-miracles-see-160000245.html",
-   "timestamp": "2026-12-25T16:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "B6o051lyxavhiSJV",
-   "headline": "Week 16 NFL odds, lines, totals, spreads for every game, including Bears-Packers, Seahawks-Rams, and more",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-totals-spreads/",
-   "timestamp": "2026-12-25T15:41:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "GB",
-    "LAR",
-    "SEA"
-   ]
-  },
-  {
-   "id": "Ao1n19GB8yjjUz8w",
-   "headline": "Here’s how to catch Bills vs. Broncos in Week 16",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/catch-bills-vs-broncos-week-153555113.html",
-   "timestamp": "2026-12-25T15:35:55.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "DEN"
-   ]
-  },
-  {
-   "id": "tvqf761Wq5yeD-mq",
-   "headline": "NFL Christmas tripleheader expert picks",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-tripleheader-expert-picks-153000063.html",
-   "timestamp": "2026-12-25T15:30:00.000Z",
-   "category": "breaking"
-  },
-  {
-   "id": "iJ7351xqhe7KiWvh",
-   "headline": "Use FanDuel promo code to get $150 in bonus bets on Bills vs. Broncos, Rams vs. Seahawks, NFL Christmas Day",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-on-bills-vs-broncos-rams-vs-seahawks-nfl-christmas-day/",
-   "timestamp": "2026-12-25T15:29:20.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BUF",
-    "DEN",
-    "LAR",
-    "SEA"
-   ]
-  },
-  {
-   "id": "zWG9XX3ABLEH6T1x",
-   "headline": "Colston Loveland injury update: Bears TE's status vs. Packers on Christmas",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/colston-loveland-injury-bears-tes-152115688.html",
-   "timestamp": "2026-12-25T15:21:15.000Z",
-   "category": "injury",
-   "player_ids": [
-    "colston-loveland"
-   ],
-   "team_abbrs": [
-    "CHI",
-    "GB"
-   ]
-  },
-  {
-   "id": "PHobxc1V9hbRCRTj",
-   "headline": "Will Rams pull off a miracle on Christmas?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/rams-pull-off-miracle-christmas-151744303.html",
-   "timestamp": "2026-12-25T15:17:44.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "k1y7HwUla4uw4Fko",
-   "headline": "Furious Tony Gonzalez blasts Eagles over ‘disrespectful’ Zach Ertz snub: ‘Wife’s up in the stands’",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/furious-tony-gonzalez-blasts-eagles-151447491.html",
-   "timestamp": "2026-12-25T15:14:47.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "Mp8tswORuIucmFkf",
-   "headline": "Saints Draft Position: NFL Week 16",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/saints-draft-position-nfl-week-150000184.html",
-   "timestamp": "2026-12-25T15:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NO"
    ]
   }
  ]
