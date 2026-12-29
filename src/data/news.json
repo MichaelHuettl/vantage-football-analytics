@@ -1,8 +1,621 @@
 {
  "schema_version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "jjoi_3CUm7ND5A3B",
+   "headline": "Terps in the NFL Week 16: Nick Cross helps anchor Washington’s defense against Vikings",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/terps-nfl-week-16-nick-114000294.html",
+   "timestamp": "2026-12-29T11:40:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIN"
+   ]
+  },
+  {
+   "id": "DBkRvrppC4ZRN9Z7",
+   "headline": "The Dolphins playing spoilers in Week 18 just got harder. Maybe.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-playing-spoilers-week-18-111923063.html",
+   "timestamp": "2026-12-29T11:19:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIA"
+   ]
+  },
+  {
+   "id": "w40PAv1ZNVhEKyGo",
+   "headline": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-pop-tarts-110658125.html",
+   "timestamp": "2026-12-29T11:06:58.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "lEwisDqXA8jY8I_R",
+   "headline": "Ravens officially shut down Lamar Jackson rest of 2026 season",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-officially-shut-down-lamar-110000912.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "lamar-jackson"
+   ],
+   "team_abbrs": [
+    "BAL"
+   ]
+  },
+  {
+   "id": "FvUQyYZXHrtpRexo",
+   "headline": "The Bear’s Den: The Bears are back at practice following 3-day rest",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-back-practice-110000576.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "practice",
+   "team_abbrs": [
+    "CHI"
+   ]
+  },
+  {
+   "id": "q5pfgKQUelqNr_dE",
+   "headline": "Cleveland Browns news: Does anyone want the final AFC playoff spots?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-does-anyone-110000441.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CLE"
+   ]
+  },
+  {
+   "id": "aaC5zdtOPxsbP6pn",
+   "headline": "9 winners, 7 losers from Lions’ win over the Giants",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/9-winners-7-losers-lions-110000448.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "VOYRz3JJfYQ8v95R",
+   "headline": "NY Giants news: Giants fall to Lions, await word on McCarthy’s injury, more",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-fall-110000634.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "Op70JfVJRii57RVx",
+   "headline": "Bengals News: Bud Dupree happy to join Cincinnati",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-news-bud-dupree-happy-110000902.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN"
+   ]
+  },
+  {
+   "id": "l2zXFO8YbavJqc3Q",
+   "headline": "Should Mike LaFleur be one and done as the Cardinals head coach?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/mike-lafleur-one-done-cardinals-110000994.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "ARI"
+   ]
+  },
+  {
+   "id": "UUcIjneQqv6_vNLZ",
+   "headline": "Chiefs News: Arrowhead field to be replaced before season finale",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-arrowhead-field-replaced-110000248.html",
+   "timestamp": "2026-12-29T11:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "KC"
+   ]
+  },
+  {
+   "id": "jQcyj3fqbLbVjK8V",
+   "headline": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-cant-clinch-no-1-103449966.html",
+   "timestamp": "2026-12-29T10:34:49.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "DET",
+    "SF"
+   ]
+  },
+  {
+   "id": "O660-VZLL50Ey-si",
+   "headline": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/articles/bill-belichicks-north-carolina-disaster-094021484.html",
+   "timestamp": "2026-12-29T09:40:21.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "68xjDHbiUlX6Ik9V",
+   "headline": "4 things we learned from the Giants’ loss to the Lions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/4-things-learned-giants-loss-090000469.html",
+   "timestamp": "2026-12-29T09:00:00.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "LFyd6CmizNrJOtD9",
+   "headline": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-bounce-back-against-49ers-071522255.html",
+   "timestamp": "2026-12-29T08:53:32.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL",
+    "KC",
+    "SF"
+   ]
+  },
+  {
+   "id": "C8iBUP-jaSZSyVoZ",
+   "headline": "John Harbaugh defends bypassing field goals in loss to Lions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-defends-bypassing-field-071626839.html",
+   "timestamp": "2026-12-29T07:16:26.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "_AcO4CBaDkKD434t",
+   "headline": "Malik Nabers left frustrated by brutal drops against Lions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/malik-nabers-left-frustrated-brutal-064053503.html",
+   "timestamp": "2026-12-29T06:40:53.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "malik-nabers"
+   ],
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "azeXDnwOOxHq4dcF",
+   "headline": "Giants’ Cam Skattebo brushes off lack of usage after viral sideline incident with John Harbaugh",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-cam-skattebo-brushes-off-064051378.html",
+   "timestamp": "2026-12-29T06:40:51.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ],
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "mIlbr_z0eRyZs5vU",
+   "headline": "Dan Campbell provides injury updates on Jahmyr Gibbs, Brian Branch",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-injury-updates-054820899.html",
+   "timestamp": "2026-12-29T06:37:26.000Z",
+   "category": "injury",
+   "player_ids": [
+    "jahmyr-gibbs"
+   ]
+  },
+  {
+   "id": "p-yY3KSjaw_buVI0",
+   "headline": "Giants-Lions ‘Kudos & Wet Willies’ review: Late rally not enough for New York",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-lions-kudos-wet-willies-063152599.html",
+   "timestamp": "2026-12-29T06:31:52.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "dC1TXajb7BW18L-S",
+   "headline": "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-tight-lipped-063121005.html",
+   "timestamp": "2026-12-29T06:31:21.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "tjxBLrtLJ139jLPd",
+   "headline": "Joe Burrow got swallowed up by giant American flag prior to Bengals' win vs. Colts",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-got-swallowed-giant-061145136.html",
+   "timestamp": "2026-12-29T06:11:45.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "joe-burrow"
+   ],
+   "team_abbrs": [
+    "CIN",
+    "IND"
+   ]
+  },
+  {
+   "id": "Uh6EarsjTIYUu3t_",
+   "headline": "Isaiah Likely becomes the latest tight end to torch the Lions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/isaiah-likely-becomes-latest-tight-061038510.html",
+   "timestamp": "2026-12-29T06:10:38.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "isaiah-likely"
+   ],
+   "team_abbrs": [
+    "DET"
+   ]
+  },
+  {
+   "id": "Hz7p_J1LmVV5TwkF",
+   "headline": "NFL Playoff Picture Week 17: NFC North showdown looming and QB questions in the AFC",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-17-nfc-north-showdown-looming-and-qb-questions-in-the-afc-054746188.html",
+   "timestamp": "2026-12-29T05:47:46.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "jkfbKcGppAR3vk8r",
+   "headline": "Jahmyr Gibbs dealing with bone contusion following the Lions' 17-10 win over the Giants on MNF",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-dealing-with-bone-contusion-following-the-lions-17-10-win-over-the-giants-on-mnf-054737988.html",
+   "timestamp": "2026-12-29T05:47:37.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "jahmyr-gibbs"
+   ],
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "y800aDUf5hPYPd-I",
+   "headline": "Pair of NFL brothers both tear ACLs in Week 16 in brutal family blow",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/pair-nfl-brothers-both-tear-054724484.html",
+   "timestamp": "2026-12-29T05:47:24.000Z",
+   "category": "injury"
+  },
+  {
+   "id": "L-Sn8qszBuZ_uglo",
+   "headline": "Giants-Lions: Instant grades from Monday night loss",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-lions-instant-grades-monday-054517931.html",
+   "timestamp": "2026-12-29T05:45:17.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "_fiCIHWxPYk-HSgD",
+   "headline": "Ben Sauls’ fourth quarter buys him another week as Giants kicker after early miss",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/ben-sauls-fourth-quarter-buys-054323694.html",
+   "timestamp": "2026-12-29T05:43:23.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "7fnM5gIKYjfJO7qM",
+   "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+   "timestamp": "2026-12-29T05:40:00.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "W2fljrYHiYfNaAQs",
+   "headline": "Sam LaPorta: Three catches in Week 16 win",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/sam-laporta-17033",
+   "timestamp": "2026-12-29T05:35:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "sam-laporta"
+   ]
+  },
+  {
+   "id": "DQZAfUH3jA8aiwgX",
+   "headline": "Giants ‘don’t know’ severity of J.J. McCarthy’s hand injury yet",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-don-t-know-severity-053211025.html",
+   "timestamp": "2026-12-29T05:32:11.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "ESjGQLqerEx-LeJy",
+   "headline": "Giants’ Malik Nabers furious as refs appear to miss game-changing pass interference call on Lions",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-furious-refs-052828627.html",
+   "timestamp": "2026-12-29T05:28:28.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "malik-nabers"
+   ],
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "7ZWucrsQYJBDPqQN",
+   "headline": "Cam Skattebo: Minimal role in loss",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/cam-skattebo-18514",
+   "timestamp": "2026-12-29T05:27:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ]
+  },
+  {
+   "id": "k1MO-ggKaSlEbiCi",
+   "headline": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/second-quarter-sideline-exchange-john-052525302.html",
+   "timestamp": "2026-12-29T05:25:25.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ]
+  },
+  {
+   "id": "LdivxVFchJRICa7t",
+   "headline": "Malik Nabers: Frustrating night in loss",
+   "source": "RotoWire",
+   "url": "https://www.rotowire.com//football/player/malik-nabers-17704",
+   "timestamp": "2026-12-29T05:22:00.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "malik-nabers"
+   ]
+  },
+  {
+   "id": "_lyTXmyzG8AqjTnN",
+   "headline": "Giants’ lead in the NFC East shrinks with loss, Washington victory",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-lead-nfc-east-shrinks-052130022.html",
+   "timestamp": "2026-12-29T05:21:30.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "YyxzR4iT28c4yt4w",
+   "headline": "5 takeaways from Lions’ sloppy win against Giants",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-lions-sloppy-win-051533145.html",
+   "timestamp": "2026-12-29T05:15:33.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "yFqGXAK6t3OTpVeO",
+   "headline": "Washington isn’t just winning—Commanders are finally playing complementary football - All aTwitter",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/washington-isn-t-just-winning-050514669.html",
+   "timestamp": "2026-12-29T05:05:14.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "WAS"
+   ]
+  },
+  {
+   "id": "75xK94Us9Rt6SA3N",
+   "headline": "Heroes, zeros from Giants’ loss to Lions: John Harbaugh’s decisions were questionable",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/heroes-zeros-giants-loss-lions-050436904.html",
+   "timestamp": "2026-12-29T05:04:36.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "QXBmG0KVxAd1LSOW",
+   "headline": "Giants’ J.J. McCarthy exits game in final seconds with concerning hand injury to end rough night",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-j-j-mccarthy-exits-050014262.html",
+   "timestamp": "2026-12-29T05:00:14.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "NYG"
+   ]
+  },
+  {
+   "id": "fZ97ZFcu7mM6JYJu",
+   "headline": "49ers injury update: Mykel Williams concussed, De'Zhaun Stribling could return",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-injury-mykel-williams-concussed-045719316.html",
+   "timestamp": "2026-12-29T04:57:19.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "SF"
+   ]
+  },
+  {
+   "id": "fSVU-xPB1zipVHs1",
+   "headline": "Seven touches for Cam Skattebo",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/seven-touches-cam-skattebo-045539647.html",
+   "timestamp": "2026-12-29T04:55:39.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "cam-skattebo"
+   ]
+  },
+  {
+   "id": "wVqapb1h9cR1xwAF",
+   "headline": "Bengals QB Joe Burrow says he got trapped under giant American flag before Saturday's win over Colts: 'I just took a squat and accepted my fate'",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/article/bengals-qb-joe-burrow-says-he-got-trapped-under-giant-american-flag-before-saturdays-win-over-colts-i-just-took-a-squat-and-accepted-my-fate-045312445.html",
+   "timestamp": "2026-12-29T04:53:12.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "joe-burrow"
+   ],
+   "team_abbrs": [
+    "CIN",
+    "IND"
+   ]
+  },
+  {
+   "id": "QrEWQTLnyCw-eFUW",
+   "headline": "Where are the Seahawks in the NFC playoff picture after Monday’s night’s big game?",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-seahawks-nfc-playoff-picture-045224674.html",
+   "timestamp": "2026-12-29T04:52:24.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SEA"
+   ]
+  },
+  {
+   "id": "I41w0vV2fd3AAdRa",
+   "headline": "Bengals playoff picture: How Cincinnati can clinch; Chiefs rematch is likeliest result",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-playoff-picture-cincinnati-clinch-045143778.html",
+   "timestamp": "2026-12-29T04:51:43.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "dlUh79M6iHjnl7KJ",
+   "headline": "Where the Dolphins stand right now in the 2027 NFL Draft order after Week 16",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/where-dolphins-stand-now-2027-214811609.html",
+   "timestamp": "2026-12-29T04:51:35.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIA"
+   ]
+  },
+  {
+   "id": "tckXpBvYFjfadzOk",
+   "headline": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+   "timestamp": "2026-12-29T04:50:33.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DET",
+    "NE",
+    "NYG"
+   ]
+  },
+  {
+   "id": "xMxGiDbRs8Qt0pm0",
+   "headline": "Ravens QB Lamar Jackson Will Not Return This Season",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/ravens-qb-lamar-jackson-will-not-return-this-season",
+   "timestamp": "2026-12-29T04:46:56.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "lamar-jackson"
+   ],
+   "team_abbrs": [
+    "BAL"
+   ]
+  },
+  {
+   "id": "436v-pmt2UqNj8ay",
+   "headline": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+   "timestamp": "2026-12-29T04:38:39.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "CHI",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "YXsiBSoJMrlI3TAZ",
+   "headline": "Updated 2027 NFL Draft Order",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/updated-2027-nfl-draft-order-5",
+   "timestamp": "2026-12-29T04:35:54.000Z",
+   "category": "breaking"
+  },
+  {
+   "id": "hzH8wHms3bHYZz7f",
+   "headline": "J.J. McCarthy leaves Giants' loss to Lions late with hand injury, will undergo MRI",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/jj-mccarthy-leaves-giants-loss-to-lions-late-with-hand-injury-will-undergo-mri-051812526.html",
+   "timestamp": "2026-12-29T04:30:58.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
+   "id": "A8GHpjKpubnkKzb4",
+   "headline": "Dolphins To Shut Down QB Malik Willis",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/dolphins-to-shut-down-qb-malik-willis",
+   "timestamp": "2026-12-29T04:25:41.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "MIA"
+   ]
+  },
+  {
+   "id": "zzmUiG70tNvyJjGX",
+   "headline": "Panthers LG Damien Lewis “Week To Week” With Knee Sprain",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2026/12/panthers-lg-damien-lewis-week-to-week-with-knee-sprain",
+   "timestamp": "2026-12-29T04:18:36.000Z",
+   "category": "injury",
+   "team_abbrs": [
+    "CAR"
+   ]
+  },
   {
    "id": "p0CiI_r3O68HhIfk",
    "headline": "Why the Bengals signed Bud Dupree",
@@ -538,6 +1151,22 @@
    ]
   },
   {
+   "id": "CiP1skD-uAByolsi",
+   "headline": "Amon-Ra St. Brown shines with 104 Yards playing with a broken rib as Lions beat Giants on MNF",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/amon-ra-st-brown-shines-with-104-yards-playing-with-a-broken-rib-as-lions-beat-giants-on-mnf-044509855.html",
+   "timestamp": "2026-12-28T23:50:15.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "amon-ra-st-brown",
+    "aj-brown"
+   ],
+   "team_abbrs": [
+    "DET",
+    "NYG"
+   ]
+  },
+  {
    "id": "wKtK6kZXA98kiKXy",
    "headline": "Lions inactives: Amon-Ra St. Brown IN, Isaac TeSlaa OUT vs. Giants",
    "source": "Yahoo Sports",
@@ -561,20 +1190,6 @@
    "category": "breaking",
    "team_abbrs": [
     "PIT"
-   ]
-  },
-  {
-   "id": "xMxGiDbRs8Qt0pm0",
-   "headline": "Ravens QB Lamar Jackson Will Not Return This Season",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/ravens-qb-lamar-jackson-will-not-return-this-season",
-   "timestamp": "2026-12-28T23:46:56.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "lamar-jackson"
-   ],
-   "team_abbrs": [
-    "BAL"
    ]
   },
   {
@@ -676,17 +1291,6 @@
    "category": "injury",
    "team_abbrs": [
     "GB"
-   ]
-  },
-  {
-   "id": "A8GHpjKpubnkKzb4",
-   "headline": "Dolphins To Shut Down QB Malik Willis",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/dolphins-to-shut-down-qb-malik-willis",
-   "timestamp": "2026-12-28T22:05:41.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIA"
    ]
   },
   {
@@ -1145,14 +1749,6 @@
    ]
   },
   {
-   "id": "YXsiBSoJMrlI3TAZ",
-   "headline": "Updated 2027 NFL Draft Order",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/updated-2027-nfl-draft-order-5",
-   "timestamp": "2026-12-28T18:52:54.000Z",
-   "category": "breaking"
-  },
-  {
    "id": "9ZwL0jylFq2UBBEP",
    "headline": "Mike McCarthy has another big Steelers question to answer",
    "source": "Yahoo Sports",
@@ -1161,605 +1757,6 @@
    "category": "breaking",
    "team_abbrs": [
     "PIT"
-   ]
-  },
-  {
-   "id": "vaIxXc6rGL8dJz-2",
-   "headline": "Panthers call LG Damien Lewis week-to-week with knee injury",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/panthers-call-lg-damien-lewis-184257484.html",
-   "timestamp": "2026-12-28T18:42:57.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "CAR"
-   ]
-  },
-  {
-   "id": "uOWWzWiiE90TapOk",
-   "headline": "Dalton Kincaid: Managing hip issue",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/dalton-kincaid-16697",
-   "timestamp": "2026-12-28T18:40:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "dalton-kincaid"
-   ]
-  },
-  {
-   "id": "B3BuRNn7z4SyNvDZ",
-   "headline": "Problems in Pittsburgh: Are Steelers in worse shape than some of the NFL's worst teams?",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/problems-pittsburgh-are-steelers-worse-shape-than-nfls-worst-teams/",
-   "timestamp": "2026-12-28T18:33:55.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "J372U_fcUrJkBaC9",
-   "headline": "Joe Brady: Nothing but good news on DJ Moore, Dalton Kincaid injuries",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/joe-brady-nothing-good-news-183011698.html",
-   "timestamp": "2026-12-28T18:30:11.000Z",
-   "category": "injury",
-   "player_ids": [
-    "dalton-kincaid",
-    "dj-moore"
-   ]
-  },
-  {
-   "id": "8WfejQyu7CPnItVf",
-   "headline": "Who were the Titans’ best players in Week 16 loss to Raiders?",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/were-titans-best-players-week-183000421.html",
-   "timestamp": "2026-12-28T18:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LV",
-    "TEN"
-   ]
-  },
-  {
-   "id": "tZRE_AGoUB448Ih0",
-   "headline": "When will Drake Maye return? Mike Vrabel says QB won't practice Week 17",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/drake-maye-return-mike-vrabel-182926583.html",
-   "timestamp": "2026-12-28T18:29:26.000Z",
-   "category": "practice",
-   "player_ids": [
-    "drake-maye"
-   ]
-  },
-  {
-   "id": "Qlf02PE93Z8mCfd8",
-   "headline": "DJ Moore: Gets positive news on knee issue",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/dj-moore-12477",
-   "timestamp": "2026-12-28T18:29:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "dj-moore"
-   ]
-  },
-  {
-   "id": "lFyX6sWydNISqT55",
-   "headline": "Drake London: Day-to-day, per coach",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/drake-london-15868",
-   "timestamp": "2026-12-28T18:27:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "drake-london"
-   ]
-  },
-  {
-   "id": "Vx9sh5MhPn1TUoWX",
-   "headline": "Top pick nearly secured, Dolphins consider shutting down Malik Willis, who needs surgery",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/top-pick-nearly-secured-dolphins-182515361.html",
-   "timestamp": "2026-12-28T18:25:15.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "snBK6G-Ty4ai8lzd",
-   "headline": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/",
-   "timestamp": "2026-12-28T18:24:53.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "WAS"
-   ]
-  },
-  {
-   "id": "3IE6qvjyrt0iYKOK",
-   "headline": "Chiefs will replace field at Arrowhead Stadium before Week 18 game vs. Raiders",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-replace-field-arrowhead-stadium-182230957.html",
-   "timestamp": "2026-12-28T18:22:30.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC",
-    "LV"
-   ]
-  },
-  {
-   "id": "G1q9GYh5V2RhU3VK",
-   "headline": "Dolphins QB Malik Willis will need offseason surgery, could get shut down for final 2 games, says head coach Jeff Hafley",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-will-need-offseason-surgery-could-get-shut-down-for-final-2-games-says-head-coach-jeff-hafley-181832531.html",
-   "timestamp": "2026-12-28T18:18:32.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "MIA"
-   ]
-  },
-  {
-   "id": "Et9ivQDfd8UYtFml",
-   "headline": "Sunday Aftermath: Spencer Rattler's big day, the Steelers' woes, and more",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/articles/sunday-aftermath-spencer-rattlers-big-181223973.html",
-   "timestamp": "2026-12-28T18:12:23.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "b_1tfIETIFkRx-Il",
-   "headline": "Aaron Glenn reveals Jets’ quarterback plan as they await Geno Smith injury update",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/aaron-glenn-reveals-jets-quarterback-180553634.html",
-   "timestamp": "2026-12-28T18:05:53.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "k8AbGQvC6qtEqkXY",
-   "headline": "2027 NFL mock draft: Dolphins take Jeremiah Smith with top pick, Austin Simmons first QB off board to Jets",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-dolphins-take-jeremiah-smith-with-top-pick/",
-   "timestamp": "2026-12-28T18:03:44.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "MIA",
-    "NYJ"
-   ]
-  },
-  {
-   "id": "_wy8DfOvDh_jxwXt",
-   "headline": "Detroit Lions updated depth chart: Week 16 vs. Giants",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-updated-depth-chart-180000935.html",
-   "timestamp": "2026-12-28T18:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "IcPb9rpMdOyTFD5W",
-   "headline": "13 mistakes that the Rams made in 2026",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/13-franchise-flaws-rams-2026-180000617.html",
-   "timestamp": "2026-12-28T18:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "vh3iJbq67g9hBj_B",
-   "headline": "Commanders To Sign WR Jauan Jennings",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/commanders-to-sign-wr-jauan-jennings",
-   "timestamp": "2026-12-28T17:51:35.000Z",
-   "category": "transaction",
-   "team_abbrs": [
-    "WAS"
-   ]
-  },
-  {
-   "id": "h_wZoqA0uafo2uGq",
-   "headline": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Giants-Lions, MNF",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-giants-lions-mnf/",
-   "timestamp": "2026-12-28T17:30:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "Viy8qo0QxIxyqIbE",
-   "headline": "CeeDee Lamb in concussion protocol: What Cowboys injury means for Week 17, NFC East race",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/ceedee-lamb-concussion-protocol-cowboys-injury-means-week-17-nfc-east/",
-   "timestamp": "2026-12-28T17:25:53.000Z",
-   "category": "injury",
-   "player_ids": [
-    "ceedee-lamb"
-   ],
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "taKC7oSZoVP1n0kY",
-   "headline": "Mike Vrabel provides update on Drake Maye as Patriots QB continues to recover from fibula injury",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/mike-vrabel-update-drake-maye-patriots-qb-fibula-injury/",
-   "timestamp": "2026-12-28T17:07:10.000Z",
-   "category": "injury",
-   "player_ids": [
-    "drake-maye"
-   ],
-   "team_abbrs": [
-    "NE"
-   ]
-  },
-  {
-   "id": "njqNOFg01Gw8p7hB",
-   "headline": "Eagles LB Jeremiah Trotter Jr. Suffers ACL Tear",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/eagles-lb-jeremiah-trotter-jr-suffers-acl-tear",
-   "timestamp": "2026-12-28T17:03:49.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "PHI"
-   ]
-  },
-  {
-   "id": "649Mg8zoOUdgcMrV",
-   "headline": "Pick Six: Giants-Lions picks for 'MNF,' breaking down playoff picture, plus 13 crazy stats from Week 16",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/pick-six-giants-lions-picks-mnf-playoff-picture-plus-13-crazy-stats-week-16/",
-   "timestamp": "2026-12-28T16:47:09.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "QE4jyFoBnw2E5Xi2",
-   "headline": "Browns' Maliek Collins suffers season-ending Achilles tear with Cleveland one game back of wild card spot",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/browns-maliek-collins-suffers-season-ending-achilles-tear/",
-   "timestamp": "2026-12-28T16:25:56.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "CLE"
-   ]
-  },
-  {
-   "id": "Emn2EbnqY6xTvRP_",
-   "headline": "Jets QB Geno Smith Suffers MCL Injury",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/jets-qb-geno-smith-suffers-mcl-injury",
-   "timestamp": "2026-12-28T16:18:47.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "NYJ"
-   ]
-  },
-  {
-   "id": "ht3jntUNZsA3vjae",
-   "headline": "Use FanDuel promo code to get $150 in bonus bets for Giants vs. Lions, Monday Night Football",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-giants-vs-lions-monday-night-football/",
-   "timestamp": "2026-12-28T16:02:54.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "-6b8UKKU_mL7qKZe",
-   "headline": "Browns DT Maliek Collins Suffers Torn Achilles",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/browns-dt-maliek-collins-suffers-torn-achilles",
-   "timestamp": "2026-12-28T15:31:29.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "CLE"
-   ]
-  },
-  {
-   "id": "Bt-I-oQoBBDSqiVK",
-   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Giants-Lions, Monday Night Football, NFL betting",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-giants-lions-monday-night-football-nfl-betting/",
-   "timestamp": "2026-12-28T15:20:22.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "_TZa8mWPTaWuOeSR",
-   "headline": "Use DraftKings promo code to get $150 in bonus bets for Giants vs. Lions on Monday Night Football, NFL betting",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-giants-vs-lions-monday-night-football-nfl-betting/",
-   "timestamp": "2026-12-28T15:11:05.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "3lYbZogU74cElLnD",
-   "headline": "Cowboys CB Shavon Revel Suffers Dislocated Ankle",
-   "source": "Pro Football Rumors",
-   "url": "https://www.profootballrumors.com/2026/12/cowboys-cb-shavon-revel-suffers-dislocated-ankle",
-   "timestamp": "2026-12-28T14:59:25.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "_iSeNZDjbK_dEqvp",
-   "headline": "Jerry Jones says Bill Parcells-like hire may be 'great idea:' 7 coaches Cowboys should consider",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates/",
-   "timestamp": "2026-12-28T14:35:37.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL"
-   ]
-  },
-  {
-   "id": "n9gwhVrLj1T0a_yW",
-   "headline": "NFL news, live updates: Steelers to start rookie QB Drew Allar in Week 17, CeeDee Lamb dealing with concussion",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html",
-   "timestamp": "2026-12-28T14:02:06.000Z",
-   "category": "injury",
-   "player_ids": [
-    "ceedee-lamb"
-   ],
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "waqJTwTY2SZP_D4L",
-   "headline": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos/",
-   "timestamp": "2026-12-28T13:45:36.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "CHI",
-    "DET",
-    "NE"
-   ]
-  },
-  {
-   "id": "bkOrSLujesn42kt2",
-   "headline": "Steelers' frustrations boil over; NFL Week 16 grades, winners and losers",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/steelers-frustrations-boil-over-nfl-week-16-grades-winners-and-losers/",
-   "timestamp": "2026-12-28T13:29:45.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "PIT"
-   ]
-  },
-  {
-   "id": "toikuRgMD7tjWMX9",
-   "headline": "Giants vs. Lions odds, NFL Week 16 MNF prediction: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/prediction/news/giants-vs-lions-odds-nfl-week-16-mnf-prediction-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
-   "timestamp": "2026-12-28T13:18:08.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "VSoAhRRIj1i3hh_9",
-   "headline": "The Rams went all in on a Super Bowl run. Was drafting Ty Simpson their biggest mistake?",
-   "source": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-draft-rams-went-all-in-super-bowl-drafting-ty-simpson-biggest-mistake/",
-   "timestamp": "2026-12-28T12:55:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "LAR"
-   ]
-  },
-  {
-   "id": "jY6j3XQOWguMYg99",
-   "headline": "New York Giants vs. Detroit Lions: How to watch Monday Night Football tonight, start time and where to stream",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/new-york-giants-vs-detroit-lions-how-to-watch-monday-night-football-tonight-start-time-and-where-to-stream-123000594.html",
-   "timestamp": "2026-12-28T12:30:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DET",
-    "NYG"
-   ]
-  },
-  {
-   "id": "l2Su0qSVDLrAcZy4",
-   "headline": "9 winners and losers from the Patriots’ loss to the Jets",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/9-winners-losers-patriots-loss-100000563.html",
-   "timestamp": "2026-12-28T10:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NE",
-    "NYJ"
-   ]
-  },
-  {
-   "id": "gCePg7k7r34zoTEZ",
-   "headline": "Cardinals 2027 first-round pick tracker: Where things stand right now",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/cardinals-2027-first-round-pick-100000550.html",
-   "timestamp": "2026-12-28T10:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "ARI"
-   ]
-  },
-  {
-   "id": "gZzRHCGdDqyKi4c-",
-   "headline": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-remain-kyle-shanahan-49ers-091333643.html",
-   "timestamp": "2026-12-28T09:13:33.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC",
-    "SF"
-   ]
-  },
-  {
-   "id": "UHoBN6lZkVb-TDn7",
-   "headline": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/brian-schottenheimer-says-ceedee-lamb-090946721.html",
-   "timestamp": "2026-12-28T09:09:46.000Z",
-   "category": "injury",
-   "player_ids": [
-    "ceedee-lamb",
-    "aaron-jones"
-   ]
-  },
-  {
-   "id": "LFyd6CmizNrJOtD9",
-   "headline": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-bounce-back-against-49ers-071522255.html",
-   "timestamp": "2026-12-28T07:32:17.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "KC",
-    "SF"
-   ]
-  },
-  {
-   "id": "bEWbB1PfxaN2PTJ0",
-   "headline": "Injury Concerns Linger as the Jaguars Survive in Dallas",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/injury-concerns-linger-jaguars-survive-072503253.html",
-   "timestamp": "2026-12-28T07:25:03.000Z",
-   "category": "injury",
-   "team_abbrs": [
-    "JAX"
-   ]
-  },
-  {
-   "id": "3zzNMzMgzqoZZETw",
-   "headline": "Did the Chiefs expose the 49ers? Who is the REAL MVP this season? 6 INSTANT takeaways from NFL Week 16",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/article/did-the-chiefs-expose-the-49ers-who-is-the-real-mvp-this-season-6-instant-takeaways-from-nfl-week-16-071113857.html",
-   "timestamp": "2026-12-28T07:11:13.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "KC",
-    "SF"
-   ]
-  },
-  {
-   "id": "4Is1WmE-VqvgRvAs",
-   "headline": "Fifty-five yards for Bhayshul Tuten on SNF",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/fifty-five-yards-bhayshul-tuten-054449574.html",
-   "timestamp": "2026-12-28T06:47:16.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "bhayshul-tuten"
-   ]
-  },
-  {
-   "id": "Z9hir1kX3ddBnMF0",
-   "headline": "Dak Prescott: Three TDs, two INTs in Week 16 loss",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/dak-prescott-11008",
-   "timestamp": "2026-12-28T06:09:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "dak-prescott"
-   ]
-  },
-  {
-   "id": "xhVxk7SWarSVYA_s",
-   "headline": "3 things we learned about the Cowboys versus the Jaguars",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/3-things-learned-cowboys-versus-060000913.html",
-   "timestamp": "2026-12-28T06:00:00.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "DAL",
-    "JAX"
-   ]
-  },
-  {
-   "id": "x8ZgcTirA0ldE58B",
-   "headline": "Trevor Lawrence looks for more consistency from offense",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-looks-more-consistency-055702168.html",
-   "timestamp": "2026-12-28T05:57:02.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "trevor-lawrence"
-   ]
-  },
-  {
-   "id": "lZr08y3eI_f7kfjX",
-   "headline": "Jaguars hold off Cowboys to keep slim hope for playoff bye alive in Trevor Lawrence’s return",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-hold-off-cowboys-keep-055409813.html",
-   "timestamp": "2026-12-28T05:54:09.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "trevor-lawrence"
-   ],
-   "team_abbrs": [
-    "DAL",
-    "JAX"
-   ]
-  },
-  {
-   "id": "NaH-fAJK6eKm7yL1",
-   "headline": "Cowboys WR CeeDee Lamb in concussion protocol after leaving loss to Jaguars",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-wr-ceedee-lamb-in-concussion-protocol-after-leaving-loss-to-jaguars-060924623.html",
-   "timestamp": "2026-12-28T05:53:38.000Z",
-   "category": "injury",
-   "player_ids": [
-    "ceedee-lamb"
-   ],
-   "team_abbrs": [
-    "DAL",
-    "JAX"
-   ]
-  },
-  {
-   "id": "IW5yQEUbT6O5t0ZP",
-   "headline": "Parker Washington: One catch on seven targets in Week 16",
-   "source": "RotoWire",
-   "url": "https://www.rotowire.com//football/player/parker-washington-16690",
-   "timestamp": "2026-12-28T05:46:00.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "parker-washington"
    ]
   }
  ]
