@@ -1,8 +1,93 @@
 {
  "schema_version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Headlines pulled from publisher RSS by scripts/fetch-news.mjs. Headline, source, timestamp and link only — no article body text (§2). Follow the link to read the piece. The news page also pulls these feeds live; this file is the archive it merges over and falls back to.",
  "data": [
+  {
+   "id": "TwkaXjcuxSqvTtR0",
+   "headline": "Falcons coach remains cagey about release of James Pearce Jr. after reported fight",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/falcons-coach-remains-cagey-release-042352748.html",
+   "timestamp": "2027-01-02T04:23:52.000Z",
+   "category": "transaction",
+   "team_abbrs": [
+    "ATL"
+   ]
+  },
+  {
+   "id": "ebpJnS7M32iaKXbf",
+   "headline": "Dak Prescott wants to remain a Cowboy",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-wants-remain-cowboy-032548927.html",
+   "timestamp": "2027-01-02T03:25:48.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "dak-prescott"
+   ]
+  },
+  {
+   "id": "84UgZI79rFPh9UIP",
+   "headline": "NFL Mailbag: HC Trends, Cowboys, Seeding Realignment, QB Prospects",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2027/01/nfl-mailbag-hc-trends-cowboys-seeding-realignment-qb-prospects",
+   "timestamp": "2027-01-02T02:59:42.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "DAL"
+   ]
+  },
+  {
+   "id": "cx0T8eBUzRHEOpza",
+   "headline": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+   "timestamp": "2027-01-02T02:55:17.000Z",
+   "category": "injury",
+   "player_ids": [
+    "christian-mccaffrey"
+   ],
+   "team_abbrs": [
+    "LAR",
+    "SF"
+   ]
+  },
+  {
+   "id": "tmP848ANM3pzQ4mR",
+   "headline": "Josh Hines-Allen on a roll",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/josh-hines-allen-roll-024529011.html",
+   "timestamp": "2027-01-02T02:45:29.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "josh-allen"
+   ]
+  },
+  {
+   "id": "SROcM7mB8rM2Ts3O",
+   "headline": "49ers Short-Handed For Week 17",
+   "source": "Pro Football Rumors",
+   "url": "https://www.profootballrumors.com/2027/01/49ers-short-handed-for-week-17",
+   "timestamp": "2027-01-02T02:09:26.000Z",
+   "category": "breaking",
+   "team_abbrs": [
+    "SF"
+   ]
+  },
+  {
+   "id": "fdpQGPTpRFaVMbg3",
+   "headline": "Giants could catch huge break in NFC East title chase with Cowboys’ CeeDee Lamb doubtful",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-could-catch-huge-break-012543737.html",
+   "timestamp": "2027-01-02T01:25:43.000Z",
+   "category": "breaking",
+   "player_ids": [
+    "ceedee-lamb"
+   ],
+   "team_abbrs": [
+    "DAL",
+    "NYG"
+   ]
+  },
   {
    "id": "ebcdLCURmUgZyp0e",
    "headline": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
@@ -50,7 +135,7 @@
   },
   {
    "id": "ZM5lBCDb1E1jmMZ_",
-   "headline": "Rams lose defensive superstar with season on the line",
+   "headline": "Rams lose defensive superstar Myles Garrett with season on the line",
    "source": "Yahoo Sports",
    "url": "https://sports.yahoo.com/nfl/articles/rams-lose-defensive-superstar-season-003552647.html",
    "timestamp": "2027-01-02T00:35:52.000Z",
@@ -1688,95 +1773,6 @@
    "team_abbrs": [
     "DET",
     "NYG"
-   ]
-  },
-  {
-   "id": "JzHSP-FRNW8hzjjW",
-   "headline": "Giants using Pro Bowl shutout as extra motivation: ‘Go take the respect’",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-using-pro-bowl-shutout-032721908.html",
-   "timestamp": "2027-01-01T03:27:21.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "NYG"
-   ]
-  },
-  {
-   "id": "u6ju04ccB5gMx9Bs",
-   "headline": "Ravens take 24-20 lead on Bengals",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/ravens-24-20-lead-bengals-032052149.html",
-   "timestamp": "2027-01-01T03:20:52.000Z",
-   "category": "breaking",
-   "team_abbrs": [
-    "BAL",
-    "CIN"
-   ]
-  },
-  {
-   "id": "FKCYJJStfGV2KTor",
-   "headline": "Bengals safety exits early after a scary collision with Derrick Henry",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-safety-leaves-game-early-031921985.html",
-   "timestamp": "2027-01-01T03:19:21.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "derrick-henry"
-   ],
-   "team_abbrs": [
-    "CIN"
-   ]
-  },
-  {
-   "id": "HxwhQhN6YpDCzza3",
-   "headline": "Full practice for Matthew Stafford Thursday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/full-practice-matthew-stafford-thursday-030923827.html",
-   "timestamp": "2027-01-01T03:09:23.000Z",
-   "category": "practice",
-   "player_ids": [
-    "matthew-stafford"
-   ]
-  },
-  {
-   "id": "0BNn48Y8jQpfA4WM",
-   "headline": "Jaxon Smith-Njigba back at practice Thursday",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-back-practice-025535248.html",
-   "timestamp": "2027-01-01T02:55:35.000Z",
-   "category": "practice",
-   "player_ids": [
-    "jaxon-smith-njigba"
-   ]
-  },
-  {
-   "id": "IdSh9S0zzGeaJS6i",
-   "headline": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-saints-injury-report-025452131.html",
-   "timestamp": "2027-01-01T02:54:52.000Z",
-   "category": "injury",
-   "player_ids": [
-    "bijan-robinson",
-    "drake-london"
-   ],
-   "team_abbrs": [
-    "ATL",
-    "NO"
-   ]
-  },
-  {
-   "id": "ENPLQwEFTky2BDI-",
-   "headline": "George Pickens gives two-word answer when asked about relationship with Cowboys coach",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/george-pickens-gives-two-word-024929488.html",
-   "timestamp": "2027-01-01T02:49:29.000Z",
-   "category": "breaking",
-   "player_ids": [
-    "george-pickens"
-   ],
-   "team_abbrs": [
-    "DAL"
    ]
   }
  ]
